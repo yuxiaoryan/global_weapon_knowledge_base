@@ -1,0 +1,157 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+韩国,"061 Chang Bogo [Type 209-1200] - 1994, KSS-1", SSK - Hunter-Killer Submarine ,33,21,240,55.9,6.3,5.5,1180, Electric Motors,1994,"PRS 3-15 - (Passive Ranging for CSU 83/93) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+CSU 83 - (DBQS-21) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Generic Navigation Radar - (Submarine) Radar -  Radar, Navigation Max Range: 37 km
+IPS CSU 83 - (Assoc w CSU 83) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+FMS 52 - (Assoc w CSU 83) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+Generic Submarine Periscope, Optical - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+韩国,"061 Chang Bogo [Type 209-1200] - 2001, KSS-1", SSK - Hunter-Killer Submarine ,33,21,240,55.9,6.3,5.5,1180, Electric Motors,2001,"PRS 3-15 - (Passive Ranging for CSU 83/93) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+CSU 83 - (DBQS-21) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Generic Navigation Radar - (Submarine) Radar -  Radar, Navigation Max Range: 37 km
+IPS CSU 83 - (Assoc w CSU 83) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+FMS 52 - (Assoc w CSU 83) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Generic Submarine Periscope, Optical - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+"," UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+韩国,"061 Chang Bogo [Type 209-1200] - 2004, KSS-1", SSK - Hunter-Killer Submarine ,33,21,240,55.9,6.3,5.5,1180, Electric Motors,2004,"PRS 3-15 - (Passive Ranging for CSU 83/93) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+CSU 83 - (DBQS-21) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Generic Navigation Radar - (Submarine) Radar -  Radar, Navigation Max Range: 37 km
+IPS CSU 83 - (Assoc w CSU 83) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+FMS 52 - (Assoc w CSU 83) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Generic Submarine Periscope, Optical - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+"," UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+韩国,"072 Son Won-Il [Type 214] - 2008, KSS-2", SSK - Hunter-Killer Submarine ,27,20,250,65,6.3,6,1690, AIP Motor,2008,"SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+FL 1800U - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+DBQS-40 Flank [CSU 90] - (FAS 1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+DBQS-40 Hull [CSU 90] - (FAS 1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+DTA-50 [TAS 90] - (CSU 90 Clip-On TASS) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Sphynx - (CSU 90 Clip-On TASS) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+DBQS-40 Intercept [IPS CSU 90] - (Assoc w CSU 90) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+FMS 52 - (Assoc w CSU 90) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+","White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+韩国,"072 Son Won-Il [Type 214] - 2015, KSS-2", SSK - Hunter-Killer Submarine ,27,20,250,65,6.3,6,1690, AIP Motor,2015,"SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+FL 1800U - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+DBQS-40 Flank [CSU 90] - (FAS 1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+DBQS-40 Hull [CSU 90] - (FAS 1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+DTA-50 [TAS 90] - (CSU 90 Clip-On TASS) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Sphynx - (CSU 90 Clip-On TASS) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+DBQS-40 Intercept [IPS CSU 90] - (Assoc w CSU 90) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+FMS 52 - (Assoc w CSU 90) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+","White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+韩国,"072 Son Won-Il [Type 214] - 2020, KSS-2", SSK - Hunter-Killer Submarine ,27,20,250,65,6.3,6,1690, AIP Motor,2020,"SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+FL 1800U - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+DBQS-40 Flank [CSU 90] - (FAS 1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+DBQS-40 Hull [CSU 90] - (FAS 1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+DTA-50 [TAS 90] - (CSU 90 Clip-On TASS) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Sphynx - (CSU 90 Clip-On TASS) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+DBQS-40 Intercept [IPS CSU 90] - (Assoc w CSU 90) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+FMS 52 - (Assoc w CSU 90) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+","Tiger Shark - -  (2020) Torpedo -  Surface Max: 50 km. Subsurface Max: 50 km. 
+White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+韩国,"072 Son Won-Il [Type 214] - 2023, KSS-2", SSK - Hunter-Killer Submarine ,27,20,250,65,6.3,6,1690, AIP Motor,2023,"SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+FL 1800U - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+DBQS-40 Flank [CSU 90] - (FAS 1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+DBQS-40 Hull [CSU 90] - (FAS 1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+DTA-50 [TAS 90] - (CSU 90 Clip-On TASS) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Sphynx - (CSU 90 Clip-On TASS) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+DBQS-40 Intercept [IPS CSU 90] - (Assoc w CSU 90) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+FMS 52 - (Assoc w CSU 90) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+","Tiger Shark - -  (2020) Torpedo -  Surface Max: 50 km. Subsurface Max: 50 km. 
+White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+韩国,"Cosmos SX-506 Class - 1985, 2x", SSM - Midget Submarine ,5,7,40,23,2.02,4,75, Electric Motors,1985,"Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+",
+韩国,"Cosmos SX-756/K Class - 1989, 5x", SSM - Midget Submarine ,6,7,40,25.2,2.1,4,80, Electric Motors,1989,"Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+",
+韩国,"Pluto Giga ROV - 0, Yang Yang Class, Mine Disposal Vehicle", ROV - Remotely Operated Vehicle,0,7,1000,3.3,0.6,0.6,1, Batteries,0,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic ROV Mine Hunting Sonar - (Submarine) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.9 km
+",
+韩国,"Pluto ROV - 0, SK5000 Class, Mine Disposal Vehicle", ROV - Remotely Operated Vehicle,0,4,400,1.7,0.6,0.6,1, Batteries,0,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+",
+韩国,"SS 083 Dosan Ahn Changho - 2021, KSS-3", SSK - Hunter-Killer Submarine ,50,20,250,83.5,9.6,7.62,3358, 4x PH1 PEM Fuel Cells,2021,"Series 30 SMS TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+Series 30 SMS LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+Sphynx - (1x/2x Zoom) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Pegaso RESM - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+MOAS - (Thales) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+KSS-3 Hull Sonar - (LIG Nex1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+KSS-3 Flank Array - (LIG Nex1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+KSS-3 Intercept Array - (LIG Nex1) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+KSS-3 TASS - (LIG Nex1) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+","Tiger Shark - -  (2020) Torpedo -  Surface Max: 50 km. Subsurface Max: 50 km. 
+White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Hyunmoo 3A - -  (South Korea, Not deployed?) Guided Weapon -  Land Max: 1018.6 km. 
+Hyunmoo 3B - -  (South Korea, 2008) Guided Weapon -  Land Max: 1018.6 km. 
+ Hyunmoo 3C - -  (South Korea, 2015, Xuanwu 3) Guided Weapon -  Land Max: 1481.6 km. 
+Hyunmoo 2B [NHK-2 PIP-B] - -  (2010) Guided Weapon -  Land Max: 500 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+韩国,"SS 087 Lee Bong-chang [Dosan Ahn Changho Class, Batch 2] - 2022, KSS-3", SSK - Hunter-Killer Submarine ,50,20,250,89.5,9.6,7.62,3358, 4x PH1 PEM Fuel Cells,2022,"SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+Series 30 SMS TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+Series 30 SMS LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+Sphynx - (1x/2x Zoom) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Pegaso RESM - (KSS-III, Upgraded) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+MOAS - (Thales) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 0.9 km
+KSS-3 Hull Sonar - (LIG Nex1) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 44.4 km
+KSS-3 Flank Array - (LIG Nex1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+KSS-3 Intercept Array - (LIG Nex1) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 127.8 km
+KSS-3 TASS - (LIG Nex1) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+","Tiger Shark - -  (2020) Torpedo -  Surface Max: 50 km. Subsurface Max: 50 km. 
+White Shark - -  (South Korea, 2002, K731, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Hyunmoo 3A - -  (South Korea, Not deployed?) Guided Weapon -  Land Max: 1018.6 km. 
+Hyunmoo 3B - -  (South Korea, 2008) Guided Weapon -  Land Max: 1018.6 km. 
+ Hyunmoo 3C - -  (South Korea, 2015, Xuanwu 3) Guided Weapon -  Land Max: 1481.6 km. 
+Hyunmoo 2B [NHK-2 PIP-B] - -  (2010) Guided Weapon -  Land Max: 500 km. 
+CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"

@@ -1,0 +1,395 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),长度(m),宽度(m),吃水(m),满载排水量(t),排水量(t),操作者,推进系统,服役时间,传感器/电子战系统,武器/搭载
+菲律宾,"901 [Shaldag Mk5] - 2022, 4x", PCF - Fast Patrol Craft,14,40,32.65,6.2,1.25,0,95, Navy," 2x MTU 12V 396 TE Diesels, 2x Ka Me Wa Waterjets",2022,"Decca 1229 - (BPS-02) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Toplite EOS [IR] - (BPS-02) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Toplite EOS [TV Camera] - (BPS-02) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 185.2 km
+Toplite EOS [Laser Designator/Rangefinder] - (BPS-02) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 14.8 km
+Toplite EOS [Laser Spot Tracker] - (BPS-02) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 14.8 km
+","12.7mm/50 Mini-Typhoon Burst [10 rnds] - -   Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+25mm/75 Typhoon Burst [10 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+Spike NLOS - -   Guided Weapon -  Surface Max: 30 km. Land Max: 30 km. 
+"
+菲律宾,"905 [Shaldag Mk5] - 2022, 4x, FFBNW Typhoon MLS-NLOS", PCF - Fast Patrol Craft,14,40,32.65,6.2,1.25,0,95, Navy," 2x MTU 12V 396 TE Diesels, 2x Ka Me Wa Waterjets",2022,"Decca 1229 - (BPS-02) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Toplite EOS [IR] - (BPS-02) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Toplite EOS [TV Camera] - (BPS-02) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 185.2 km
+Toplite EOS [Laser Designator/Rangefinder] - (BPS-02) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 14.8 km
+Toplite EOS [Laser Spot Tracker] - (BPS-02) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 14.8 km
+","12.7mm/50 Mini-Typhoon Burst [10 rnds] - -   Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+25mm/75 Typhoon Burst [10 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+菲律宾,9701 Teresa Magbanua - 2022, OPV - Offshore Patrol Vessel,67,24,96.6,11.5,5.3,0,2260, Coast Guard, 2x Diesels,2022,"Furuno FAR-2127 -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+",
+菲律宾,"AT 298 Ivatan [Balikpapan] - 2015, Ex AU. X2, +3", LCU - Utility Landing Craft,14,11,44.5,10.1,1.9,503,316, Navy, 2x General Motors 6-71 Diesels,2015,"Decca 916 -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+菲律宾,"FF 150 Jose Rizal [Modified Incheon Class] - 2020, Initial Agreement", FFG - Guided Missile Frigate,65,25,107.5,13.8,6.9,3300,2600, Navy, 4× MTU-STX 12V1163-TB93 Diesels,2020,"NS100 -  Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 277.8 km
+SharpEye [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+STIR 1.2 Mk2 [IR] - (Group, Ex-STING-EO Gun) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+STIR 1.2 Mk2 [Radar] - (Group, Ex-STING-EO Gun) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+STIR 1.2 Mk2 [Visual Camera] - (Group, Ex-STING-EO Gun) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+STIR 1.2 Mk2 [Laser Rangefinder] - (Group, Ex-STING-EO Gun) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+BlueWatcher - (Group, Ex-STING-EO Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 20 km
+Paseo NS [MWIR] - (Basic) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo NS [TV Camera] - (Basic) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo NS [Laser Rangefinder] - (Basic) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+Vigile 100 - (Sabre, Assoc w Scorpion 2) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm/75 DS30M Mk2 APDS Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+30mm/75 DS30M Mk3 HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ SSM-700K Hae Sung I - -  (2007, South Korea) Guided Weapon -  Surface Max: 148.2 km. 
+Mistral 3 - -  (2019, Director) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"FF 150 Jose Rizal [Modified Incheon Class] - 2020, Initial Delivery, FFBNW VLS / CIWS / CAPTAS-2", FFG - Guided Missile Frigate,65,25,107.5,13.8,6.9,3300,2600, Navy, 4× MTU-STX 12V1163-TB93 Diesels,2020,"TRS-3D/32 - (Naval TRM-S 3D) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 185.2 km
+SharpEye [S-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+RTN-25X (Orion 25X) [Radar] - (Group, NA-25X FCS) Radar -  Radar, FCR, Weapon Director Max Range: 37 km
+RTN-25X (Orion 25X) [TV Camera] - (Group, NA-25X FCS) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+RTN-25X (Orion 25X) [IR] - (Group, NA-25X FCS) Infrared -  Infrared, Weapon Director Camera Max Range: 0 km
+RTN-25X (Orion 25X) [Laser Rangefinder] - (Group, NA-25X FCS) Laser Rangefinder -  Laser Rangefinder Max Range: 20 km
+Model 997 - (Harris) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Paseo NS [MWIR] - (Basic) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo NS [TV Camera] - (Basic) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo NS [Laser Rangefinder] - (Basic) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+NS-9300A - (Basic) ESM -  ELINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Bushmaster II HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,FF 150 Jose Rizal [Modified Incheon Class] - 2020, FFG - Guided Missile Frigate,65,25,107.5,13.8,6.9,3300,2600, Navy, 4× MTU-STX 12V1163-TB93 Diesels,2020,"TRS-3D/32 - (Naval TRM-S 3D) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 185.2 km
+SharpEye [S-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+RTN-25X (Orion 25X) [Radar] - (Group, NA-25X FCS) Radar -  Radar, FCR, Weapon Director Max Range: 37 km
+RTN-25X (Orion 25X) [TV Camera] - (Group, NA-25X FCS) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+RTN-25X (Orion 25X) [IR] - (Group, NA-25X FCS) Infrared -  Infrared, Weapon Director Camera Max Range: 0 km
+RTN-25X (Orion 25X) [Laser Rangefinder] - (Group, NA-25X FCS) Laser Rangefinder -  Laser Rangefinder Max Range: 20 km
+Model 997 - (Harris) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Type 2087 [CAPTAS Mk2, Towed Body] - (UMS 4229) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 129.6 km
+Paseo NS [MWIR] - (Basic) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo NS [TV Camera] - (Basic) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo NS [Laser Rangefinder] - (Basic) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+NS-9300A - (Basic) ESM -  ELINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Bushmaster II HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+40mm/70 Twin Breda Compact Burst [32 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ SSM-700K Hae Sung I - -  (2007, South Korea) Guided Weapon -  Surface Max: 148.2 km. 
+Mistral 3 - -  (2019, Director) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RUM-139C VLA [Mk54] - -  (2008) Guided Weapon -  Subsurface Max: 16.7 km. 
+RIM-162F ESSM Blk II - -  (2021, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+"
+菲律宾,"FF 150 Jose Rizal [Modified Incheon Class] - 2021, Project Lot 2B, Mistral SAMs Installed", FFG - Guided Missile Frigate,65,25,107.5,13.8,6.9,3300,2600, Navy, 4× MTU-STX 12V1163-TB93 Diesels,2021,"TRS-3D/32 - (Naval TRM-S 3D) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 185.2 km
+SharpEye [S-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+RTN-25X (Orion 25X) [Radar] - (Group, NA-25X FCS) Radar -  Radar, FCR, Weapon Director Max Range: 37 km
+RTN-25X (Orion 25X) [TV Camera] - (Group, NA-25X FCS) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+RTN-25X (Orion 25X) [IR] - (Group, NA-25X FCS) Infrared -  Infrared, Weapon Director Camera Max Range: 0 km
+RTN-25X (Orion 25X) [Laser Rangefinder] - (Group, NA-25X FCS) Laser Rangefinder -  Laser Rangefinder Max Range: 20 km
+Model 997 - (Harris) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Paseo NS [MWIR] - (Basic) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo NS [TV Camera] - (Basic) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo NS [Laser Rangefinder] - (Basic) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+NS-9300A - (Basic) ESM -  ELINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Bushmaster II HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+Mistral 3 - -  (2019, Director) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"FF 150 Jose Rizal [Modified Incheon Class] - 2022, Project Lot 2A, C-Star SSMs Installed", FFG - Guided Missile Frigate,65,25,107.5,13.8,6.9,3300,2600, Navy, 4× MTU-STX 12V1163-TB93 Diesels,2022,"TRS-3D/32 - (Naval TRM-S 3D) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 185.2 km
+SharpEye [S-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] - (Naval TRM-S 3D) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+RTN-25X (Orion 25X) [Radar] - (Group, NA-25X FCS) Radar -  Radar, FCR, Weapon Director Max Range: 37 km
+RTN-25X (Orion 25X) [TV Camera] - (Group, NA-25X FCS) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+RTN-25X (Orion 25X) [IR] - (Group, NA-25X FCS) Infrared -  Infrared, Weapon Director Camera Max Range: 0 km
+RTN-25X (Orion 25X) [Laser Rangefinder] - (Group, NA-25X FCS) Laser Rangefinder -  Laser Rangefinder Max Range: 20 km
+Model 997 - (Harris) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Paseo NS [MWIR] - (Basic) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo NS [TV Camera] - (Basic) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo NS [Laser Rangefinder] - (Basic) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+NS-9300A - (Basic) ESM -  ELINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Bushmaster II HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ SSM-700K Hae Sung I - -  (2007, South Korea) Guided Weapon -  Surface Max: 148.2 km. 
+Mistral 3 - -  (2019, Director) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"HDC-3100 - 2026, Future Corvette", FFL - Corvette,84,25,118.4,14.9,3.7,0,3200, Navy, 4x MTU-STX diesel engines,2026,"SharpEye [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Paseo XLR [MWIR] - (Extended) Infrared -  Infrared, Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo XLR [SWIR] - (Optional) Infrared -  Infrared, Target Search, Tracking and Identification Camera Max Range: 185.2 km
+Paseo XLR [TV Camera] - (Optional) Visual -  Visual, Target Search, Tracking and Identification TV Camera Max Range: 97.2 km
+Paseo XLR [Laser Rangefinder] - (Optional) Laser Rangefinder -  Laser Rangefinder Max Range: 14.8 km
+EL/M-2258 ALPHA - (Rotating EL/M-2248) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 222.2 km
+Generic ESM [Advanced] - (2020s, DF, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+35mm/79 Oerlikon Millennium GDM-008 AHEAD Burst [24 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+30mm Rafael Typhoon HE Burst [20 rnds] - -  (Remote weapon stations) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ SSM-700K Hae Sung I - -  (2007, South Korea) Guided Weapon -  Surface Max: 148.2 km. 
+"
+菲律宾,"HDP-2200+ - 2025, Future OPV", OPV - Offshore Patrol Vessel,84,22,94.4,14.3,3,0,2200, Navy, 4x MTU-STX diesel engines,2025,"SharpEye [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic 2D Air Search Radar [Long-Range] - (3rd Gen, Surveillance, Surface Only) Radar -  Radar, Air Search, 2D Long-Range Max Range: 370.4 km
+Generic ESM [Advanced] - (2020s, DF, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Rafael Typhoon HE Burst [20 rnds] - -  (Remote weapon stations) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"LC 550 Bacolod City [Besson] - 1993, 2x", LSV - Vehicle Landing Ship ,44,13,83,18.28,1.75,4199,1612, Navy, 2x EMD 16-64E2 Diesels,1993,"AN/SPS-64(V)2 [RM 1220 6X] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+20mm/70 Oerlikon Mk10 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"LD 601 Tarlac [Makassar Class] - 2017, SSV Program, 2x LCU,", LPD - Amphibious Transport Dock Vessel,120,16,122,22,4.9,0,11580, Navy, 2x MAN B&W 8L28/32A CODAD,2017,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Binoculars - (Anti-Air & Surface) Visual -  Visual, Binoculars Max Range: 33.3 km
+","25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+菲律宾,"MRRV 4401 Tubbataha [Parola Class] - 2016, 10x", PC - Coastal Patrol Boat,25,25,44.5,7.5,4,0,321, Coast Guard, 2x MTU 12V 4000 M93 Diesels,2016,"Furuno FAR-2817 [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Furuno FAR-2837 [F-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Comms Monitor [Advanced] - (2010s) ESM -  COMINT Max Range: 926 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"MRRV 4401 Tubbataha [Parola Class] - 2019, 6-8x Ships Equipped, 12.7mm RWS", PC - Coastal Patrol Boat,25,25,44.5,7.5,4,0,321, Coast Guard, 2x MTU 12V 4000 M93 Diesels,2019,"Furuno FAR-2817 [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Furuno FAR-2837 [F-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Comms Monitor [Advanced] - (2010s) ESM -  COMINT Max Range: 926 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"OPV 8301 Gabriela Silang - 2020, OPV-270 Mk2", OPV - Offshore Patrol Vessel,35,22,84,16,3.5,0,1500, Coast Guard," 2x MTU 16V 4000 M73 Diesels, 2x Leroy-Somer Electric Motors",2020,"SharpEye [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+",
+菲律宾,"PF 11 Rajah Humabon [Cannon Class] - 1977, Renamed, PF 6 until 1995", DE - Destroyer Escort,165,18,93.3,11.2,3.6,1750,1390, Navy, 4x General Motors 16-278A Diesels,1977,"AN/SPS-5C - (1962) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Mk51 - (1962) Visual -  Visual, Optical Sight Max Range: 27.8 km
+AN/SQS-17B - (1962) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Attack Max Range: 11.1 km
+","Mk6/9/14 Depth Charge Mortar - -   Gun -  Subsurface Max: 0.2 km. 
+Mk11 Hedgehog ASW Mortar Salvo [24 rnds] - -   Gun -  Subsurface Max: 0.4 km. 
+76mm/50 Mk22 Bofors HE - -   Gun -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/70 Oerlikon Mk4 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+40mm/56 Mk1 Twin Bofors DP Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PF 15 Gregorio del Pilar [Hamilton Class] - 2012, OPV - Offshore Patrol Vessel,177,29,115.4,13.1,4.3,3050,2716, Navy," 2x Fairbanks-Morse 38TD8-1/8 Diesels, 2x Pratt & Whitney FT4-A6 Gas Turbines, CODOG",2012,"AN/WLR-1H(V)7 -  ESM -  ELINT Max Range: 926 km
+AN/SPS-73 - (2001) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+AN/SPS-64(V)6 [RM 1250 6X] - (50kW, USCG, 1x 50kW + 1x 60kW antenna) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+Mk92 Mod 1 CAS - (GFCS, WM.28) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"PF 15 Gregorio del Pilar [Hamilton Class] - 2014, Mk38 Mod 2", OPV - Offshore Patrol Vessel,177,29,115.4,13.1,4.3,3050,2716, Navy," 2x Fairbanks-Morse 38TD8-1/8 Diesels, 2x Pratt & Whitney FT4-A6 Gas Turbines, CODOG",2014,"AN/WLR-1H(V)7 -  ESM -  ELINT Max Range: 926 km
+AN/SPS-73 - (2001) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+AN/SPS-64(V)6 [RM 1250 6X] - (50kW, USCG, 1x 50kW + 1x 60kW antenna) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+Mk92 Mod 1 CAS - (GFCS, WM.28) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 25mm/75 Bushmaster Mod 2 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+菲律宾,"PF 15 Gregorio del Pilar [Hamilton Class] - 2025, DPCF Upgrade Project", OPV - Offshore Patrol Vessel,177,29,115.4,13.1,4.3,3050,2716, Navy," 2x Fairbanks-Morse 38TD8-1/8 Diesels, 2x Pratt & Whitney FT4-A6 Gas Turbines, CODOG",2025,"NS-9300A -  ESM -  ELINT Max Range: 926 km
+Mk92 Mod 1 CAS - (GFCS, WM.28) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+SharpEye [S-Band] - (GFCS, WM.28) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+SharpEye [X-Band] - (GFCS, WM.28) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Sea Giraffe AMB 3D - (2005, AN/SPS-77(V)1) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 148.2 km
+SeaFLIR 230 SeaFLIR II [TV Camera] - (Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+SeaFLIR 230 SeaFLIR II [IR] - (Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 111.1 km
+SeaFLIR 230 SeaFLIR II [Laser Rangefinder] - (Surveillance) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Hunter 2.0 - (Elac) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 63.9 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 25mm/75 Bushmaster Mod 2 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+菲律宾,PF 6 Rajah Humabon [Cannon Class] - 1997, DE - Destroyer Escort,165,18,93.3,11.2,3.6,1750,1390, Navy, 4x General Motors 16-278A Diesels,1997,"AN/SPS-5C - (1962) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+","20mm/70 Oerlikon Mk4 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+40mm/56 Mk1 Twin Bofors DP Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"PG 110 Tomas Batillo [Sea Dolphin] - 1996, 8x", PG - Patrol Gunboat,31,32,33.1,6.9,1.8,144,113, Navy, 2x MTU 16V 538 TB90 Diesels,1996,"Raytheon 1645 -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","20mm/80 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+30mm/75 Twin Oerlikon APDS Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+30mm/75 Twin Oerlikon HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+40mm/60 Mk3 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+菲律宾,PG 140 General Emilio Aguinaldo - 1990, PC - Coastal Patrol Boat,58,18,44,6.2,1.6,279,215, Navy, 4x General Motors 12 V-92TA Diesels,1990,"AN/SPS-64(V)2 [RM 1220 6X] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPS-64(V)2 [RM 1620] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Mk7 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PG 370 Jose Andrada - 1991, PG - Patrol Gunboat,10,28,23.7,6.1,1,56,51, Navy, 2x General Motors 16 V-92TAB Diesels,1991,"AN/SPS-64(V)2 [RM 1620] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPS-64(V)2 [RM 1220 6X] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PG 370 Jose Andrada - 1998, PG - Patrol Gunboat,10,28,23.7,6.1,1,56,51, Navy, 2x General Motors 16 V-92TAB Diesels,1998,"AN/SPS-64(V)2 [RM 1620] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPS-64(V)2 [RM 1220 6X] - (20kW, USCG, 2x antenna, RM 1220 6X + RM 1620) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"PG 61 Agusan [PGM 39 Class] - 1960, ex-US PGM 39", PG - Patrol Gunboat,15,17,30.6,6.4,2.1,0,122, Navy, 2x MTU 12V 493 TY57 Diesels,1960,"Raytheon 1500 -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","20mm/70 Oerlikon Mk10 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"PS 177 Valentin Diaz [Cyclone Class] - 2023, Ex-USS Hurricane", PC - Coastal Patrol Boat,28,35,52.8,7.6,2.4,336,280, Navy, 4x Paxman-Valenta 16RP200M Diesels,2023,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Sperry RASCAR 2500-F [F-Band] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Sperry RASCAR 2500-I [I-Band] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Wesmar Sidescanning - (20kW, USN, 1x antenna) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search & Track Max Range: 0.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ FIM-92C Stinger RMP - -  (1992, MANPADS) Guided Weapon -  Air Max: 5.6 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,PS 19 Miguel Malvar [PCE(R)-848] - 1976, FFL - Corvette,77,15,56.2,10,3,914,640, Navy, 2x General Motors 12-278A Diesels,1976,"AN/SPS-21D -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPN-18 -  Radar -  Radar, Navigation Max Range: 37 km
+AN/SQS-17 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 11.1 km
+","76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/60 Mk3 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Mk16 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+Mk11 Hedgehog ASW Mortar Salvo [24 rnds] - -   Gun -  Subsurface Max: 0.4 km. 
+"
+菲律宾,PS 19 Miguel Malvar [PCE(R)-848] - 1992, FFL - Corvette,77,15,56.2,10,3,914,640, Navy, 2x General Motors 12-278A Diesels,1992,"AN/SPS-21D -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPN-18 -  Radar -  Radar, Navigation Max Range: 37 km
+","76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PS 20 Magat Salamat [Admirable] - 1976, FFL - Corvette,85,15,56.2,10,3,914,640, Navy, 2x General Motors 12-278A Diesels,1976,"AN/SPS-53 - (1967, AN/SPS-60) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPN-18 - (1967, AN/SPS-60) Radar -  Radar, Navigation Max Range: 37 km
+","76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Mk16 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PS 20 Magat Salamat [Admirable] - 1993, FFL - Corvette,77,15,56.2,10,3,914,640, Navy, 2x General Motors 12-278A Diesels,1993,"AN/SPS-53 - (1967, AN/SPS-60) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPN-18 - (1967, AN/SPS-60) Radar -  Radar, Navigation Max Range: 37 km
+","76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,PS 35 Emilio Jacinto [Peacock] - 1998, PB - Patrol Boat,31,25,62.6,10,2.7,763,690, Navy, 1x SEMT-Pielstick 18 PA6 V280 Diesel,1998,"GSA.7 Sea Archer [TV] - (Group, 1987) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+GSA.7 Sea Archer [Laser Rangefinder] - (Group, 1987) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+GSA.7 Sea Archer [IR] - (Group, 1987) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Type 1006(2) [KH 19/9A] - (Surface Ships) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+菲律宾,PS 35 Emilio Jacinto [Peacock] - 2006, PB - Patrol Boat,31,25,62.6,10,2.7,763,690, Navy, 1x SEMT-Pielstick 18 PA6 V280 Diesel,2006,"Radamec 2500 [EO] -  Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 55.6 km
+Radamec 2500 [IR] -  Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+Radamec 2500 [Laser Rangefinder] -  Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+Bridgemaster E -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+菲律宾,"PS 38 General Mariano Alvarez [Cyclone Class] - 2001, Ex-USS Cyclone", PC - Coastal Patrol Boat,28,35,52.8,7.6,2.4,336,280, Navy, 4x Paxman-Valenta 16RP200M Diesels,2001,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic IR Camera - (2nd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic LLTV - (2nd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Sperry RASCAR 2500-F [F-Band] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Sperry RASCAR 2500-I [I-Band] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Wesmar Sidescanning - (20kW, USN, 1x antenna) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search & Track Max Range: 0.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ FIM-92C Stinger RMP - -  (1992, MANPADS) Guided Weapon -  Air Max: 5.6 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"PS 39 Conrado Yap [Flight III, Po Hang Class] - 2019", FFL - Corvette,95,31,88.3,10,3,1220,950, Navy," 2x MTU 12V 956 TB82 Diesels, 1x General Electric LM-2500 Gas Turbine, CODOG",2019,"AN/SPS-64(V)5 [TM 1620 6X] - (20kW, USA, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Generic Navigation Radar - (20kW, USA, 1x antenna) Radar -  Radar, Navigation Max Range: 37 km
+Mk92 Mod 1 CAS - (GFCS, WM.28) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+PHS-32 - (GFCS, WM.28) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 7.4 km
+LIOD Mk.2 [IR] - (Group) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+LIOD Mk.2 [Laser Rangefinder] - (Group) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+LIOD Mk.2 [Optronic] - (Group) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Twin Breda Compact Burst [32 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+Mk9 Depth Charge - -  (1943) Depth Charge -  Subsurface Max: 0.2 km. 
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Mk171 RBOC Chaffstar Chaff - -  (112mm, Seduction) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RBOC HIRAM Flare - -  (112mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+菲律宾,"PS 69 Rizal [Auk Class] - 1966, Renamed PS 70 after upgrade", FFL - Corvette,100,18,67.4,9.8,3.3,1250,890, Navy, 4x General Motors 12-278 Diesels,1966,"AN/SPS-5C - (1962) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+AN/SQS-17 - (1962) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 11.1 km
+","Mk9 Depth Charge - -  (1943) Depth Charge -  Subsurface Max: 0.2 km. 
+Mk11 Hedgehog ASW Mortar Salvo [24 rnds] - -   Gun -  Subsurface Max: 0.4 km. 
+76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/80 Twin Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+40mm/56 Mk1 Twin Bofors DP Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+菲律宾,"PS 70 Rizal [Auk Class, Upgrade] - 1997, Ex-PS 69", FFL - Corvette,100,18,67.4,9.8,3.3,1250,890, Navy, 4x General Motors 12-278 Diesels,1997,"AN/SPS-5C - (1962) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+AN/SQS-17 - (1962) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 11.1 km
+","Mk9 Depth Charge - -  (1943) Depth Charge -  Subsurface Max: 0.2 km. 
+Mk11 Hedgehog ASW Mortar Salvo [24 rnds] - -   Gun -  Subsurface Max: 0.4 km. 
+76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/80 Twin Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+40mm/56 Mk1 Twin Bofors DP Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+菲律宾,"SARV 001 San Juan - 2000, 4x", PB - Patrol Boat,37,26,56,10.55,2.5,0,540, Coast Guard, 2x Caterpillar 3612 Diesels,2000,"Furuno FAR-2817 [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Furuno FAR-2837 [F-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"Small Unit Riverine Craft (SURC) - 2013, 6x", Small Watercraft,2,40,12,3.1,0.6,0,10, Navy," 2x Yanmar 6LY2A-STP Diesels, 2x Hamilton HJ292 Waterjets",2013,"Raymarine SL72 -  Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"

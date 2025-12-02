@@ -1,0 +1,1348 @@
+国家/地区,装备型号,类型,机组,最小速度(kt),最大速度(kt),翼展(m),高度(m),长度(m),空重(kg),最大载荷(kg),最大重量(kg),服役时间,推进系统,传感器/电子战系统,武器/搭载
+印度,"A-50E/I Mainstay - 2010, 3x, Il-76 Mod", Airborne Early Warning (AEW),15,250,470,50.5,14.8,46.6,88000,50000,195000,2010, 4x D-30KP,"Generic ESM [Average] - (1980s) ESM -  ELINT Max Range: 926 km
+Phalcon AEWR - (1980s) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 648.2 km
+",
+印度,"AH-64E Apache Guardian - 2020, 22x", Attack,2,55,160,4.9,4.9,14.96,5360,0,10450,2020, 2x T700-GE-701D,"AN/ALQ-212 ATIRCM - (Assoc w AN/AAR-57) ECM -  IRCM Max Range: 0 km
+AN/AVR-2A(V) - (Assoc w AN/AAR-57) ESM -  LWR, Laser Warning Receiver Max Range: 18.5 km
+AN/APG-78 Longbow MMR - (Assoc w AN/AAR-57) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Short-Range Max Range: 8 km
+AN/AAQ-11 PNVS - (Assoc w AN/ASQ-170) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+AN/ALQ-136(V)5 - (Assoc w AN/ASQ-170) ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/APR-48A - (Assoc w AN/ASQ-170) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+PAWS - (Elbit) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+ASQ-170 TADS/PNVS - (Elbit) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","230 USG Drop Tank - -   Drop Tank -  
+ AGM-114R Hellfire II - -  (2012) Guided Weapon -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,"Airbus A.330-200 MRTT - 2022, 1-6x Leased From France", Tanker (Air Refueling),2,230,520,60.3,17.4,58.8,125000,0,230000,2022, 2x CF6-80E1,"Generic Doppler Navigation/Weather -  Radar -  Radar, Weather and Navigation Max Range: 64.8 km
+","Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Cargo [No Drop, 45 tons] - -   Cargo -  
+Passenger - -  (Incl luggage) Cargo -  
+Cargo [No Drop, 12 tons] - -   Cargo -  
+"
+印度,Ajeet Mk1 - 1978, Attack,1,350,570,6.7,2.5,9,2307,900,4173,1978, 1x Orpheus BOr.2 Mk701-01,,"250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+30 ImpG Drop Tank - -   Drop Tank -  
+"
+印度,An-12B Cub A - 1962, Transport,6,210,410,38,10.5,33.1,28000,20000,61000,1962, 4x AI-20M [WJ-6],"Toad Stool [RBP-2] - (An-12) Radar -  Radar, Weather and Navigation Max Range: 64.8 km
+Generic Tail Gun Director [TV Camera] - (1st Gen) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Paratrooper - -   Paratroops -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 7 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+印度,"BR.1050 Alize - 1962, 12x + 5x, Shore-Based from 1987", Maritime Patrol Aircraft (MPA),3,140,240,15.6,5,13.8,5700,0,8200,1962, 1x Dart RDa.7 Mk.21,"DRAA-10A Iguane - (TMV-118) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+ARAR 12 - (DR 3000A) ESM -  ELINT Max Range: 926 km
+","Depth Charge [Aerial] - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+DSTA 2 Active Range-Only - -   Sonobuoy -  
+AS.12 - -  (Air Launched) Guided Weapon -  Surface Max: 8 km. Land Max: 8 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk44 Mod 1 - -  (1959, Major version) Torpedo -  Subsurface Max: 3.7 km. 
+"
+印度,"Boeing 707-337C(EW/ELINT) - 1987, 1x", Electronic Intelligence (ELINT),5,230,520,44.4,12.9,46.6,66406,0,151320,1987, 4x JT3D-3,"Generic Doppler Navigation/Weather -  Radar -  Radar, Weather and Navigation Max Range: 64.8 km
+Generic ESM [Advanced] - (1990s, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Generic Comms Monitor [Advanced] - (2000s) ESM -  COMINT Max Range: 926 km
+Generic Comms Jammer - (2000s) ECM -  Communications Jammer Max Range: 0 km
+",
+印度,Bombardier Global 5000 - 2015, Signals Intelligence (SIGINT),4,220,520,28.65,7.8,29.5,23691,2617,45132,2015, 2x BR710A2-20,"Generic SIGINT - (2020s) ESM -  SIGINT (ELINT & COMINT) Max Range: 926 km
+Generic DECM [Advanced] - (2020s) ECM -  DECM, Defensive ECM Max Range: 0 km
+Kalaetron [RWR] - (2020s) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+",
+印度,"C-130J-30 Hercules - 2013, 6x", Transport,5,210,350,40.4,11.8,29.8,34200,20000,79200,2013, 4x AE2100D3,"AN/APN-242 -  Radar -  Radar, Weather and Navigation Max Range: 92.6 km
+","Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 16 tons] - -   Cargo -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+Trooper - -   Troops -  
+"
+印度,"C-17A Globemaster III - 2014, 10x", Transport,3,250,480,51.8,16.8,53,128100,77500,265350,2014, 4x F117-PW-100,"AN/APS-133 - (Mercury) Radar -  Radar, Ground Mapping Max Range: 463 km
+","Cargo [No Drop, 40 tons] - -   Cargo -  
+Cargo [No Drop, 72 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+Cargo [Air Drop, 8 tons] - -   Cargo -  
+"
+印度,"C-295MW - 2025, 56x", Transport,3,185,310,25.8,8.6,24.5,9600,9250,23200,2025, 2x PW127G,"RDR-1400C -  Radar -  Radar, Surface Search, Medium-Range Max Range: 148.2 km
+Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+","Cargo [No Drop, 4 tons] - -   Cargo -  
+Cargo [No Drop, 9 tons] - -   Cargo -  
+"
+印度,"CH-47F(I) Chinook - 2019, 15x", Transport,3,55,155,3.8,5.8,15.9,10615,10896,22668,2019, 2x T55-L-714A,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+PAWS - (Elbit) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+"
+印度,"Canberra PR.57 - 1964, 11x", Recon,1,250,500,19.5,4.8,20,11350,0,21790,1964, 2x Avon RA.3 Mk.109,"Generic Visual Reconnaissance Camera - (4x Magnification) Visual -  Visual, Reconnaissance Frame Camera Max Range: 9.3 km
+ARI.18228/6 [Sky Guardian] - (4x Magnification) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","545 ImpG Ferry Tank - -   Ferry Tank -  
+250 ImpG Wingtip Tank - -  (300 USG, Canberra) Ferry Tank -  
+"
+印度,"Canberra PR.67 - 1971, 2x", Recon,1,250,500,19.5,4.8,20,11280,0,21790,1971, 2x Avon RA.3 Mk.109,"Generic Visual Reconnaissance Camera - (4x Magnification) Visual -  Visual, Reconnaissance Frame Camera Max Range: 9.3 km
+ARI.18228/6 [Sky Guardian] - (4x Magnification) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","545 ImpG Ferry Tank - -   Ferry Tank -  
+250 ImpG Wingtip Tank - -  (300 USG, Canberra) Ferry Tank -  
+"
+印度,Dhruv Mk I/II - 2006, Transport,2,55,155,3.15,4.98,15.87,2502,1500,5500,2006, 1x TM333-2B2,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,Dhruv Mk1/2 - 2021, Transport,2,55,155,3.15,4.98,15.87,2502,1000,5500,2021, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,Dhruv Mk1/2 - 2006, Transport,2,55,155,3.15,4.98,15.87,2502,1500,5500,2006, 1x TM333-2B2,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,Dhruv Mk1/2 - 2006, Transport,2,55,155,3.15,4.98,15.87,2502,1500,5500,2006, 1x TM333-2B2,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,Dhruv Mk1/2 - 2008, Transport,2,55,155,3.15,4.98,15.87,2502,1500,5500,2008, 1x TM333-2B2,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,Dhruv Mk1/2 - 2006, Transport,2,55,155,3.15,4.98,15.87,2502,1500,5500,2006, 1x TM333-2B2,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,"Dhruv Mk3 - 2011, Rudra", Transport,2,55,155,3.15,4.98,15.87,2502,1000,5500,2011, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,"Dhruv Mk3 - 2012, Rudra", Transport,2,55,155,3.15,4.98,15.87,2502,1000,5500,2012, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,"Dhruv Mk3 - 2021, Rudra", Transport,2,55,155,3.15,4.98,15.87,2502,1000,5500,2021, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+RWS-300 [IDAS-3] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+"
+印度,"Do 228-101 - 1997, Upgrade, Marec II radar", Maritime Patrol Aircraft (MPA),4,140,230,17,4.9,15,3235,1917,5700,1997, 2x TPE331-5-252D,"Generic Searchlight -  Visual -  Visual, Searchlight Max Range: 0.9 km
+Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+Super Searcher - (1987, MAREC II) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+","7.62mm MG Burst [20 rnds] - -  (Aircraft) Gun -  Surface Max: 1.1 km. Land Max: 1.1 km. 
+"
+印度,"Do 228-101 - 1989, No radar", Maritime Patrol Aircraft (MPA),4,140,230,17,4.9,15,3235,1917,5700,1989, 2x TPE331-5-252D,"Generic Searchlight -  Visual -  Visual, Searchlight Max Range: 0.9 km
+Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+",
+印度,"Do 228-101 - 2007, Upgrade, EL/M-2022", Maritime Patrol Aircraft (MPA),4,140,230,17,4.9,15,3235,1917,5700,2007, 2x TPE331-5-252D,"Generic Searchlight -  Visual -  Visual, Searchlight Max Range: 0.9 km
+Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+EL/M-2022A(V)3 -  Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+CoMPASS [FLIR] - (Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+CoMPASS [EO] - (Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+CoMPASS [Laser Rangefinder] - (Plain vanilla) Laser Rangefinder -  Laser Rangefinder Max Range: 0 km
+Generic ESM [Advanced] - (1990s, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+","7.62mm MG Burst [20 rnds] - -  (Aircraft) Gun -  Surface Max: 1.1 km. Land Max: 1.1 km. 
+"
+印度,"EL/M-2083 Aerostat - 2006, 3x", Aerostat,0,0,0,10,10,70,0,0,0,2006, Aerostat Cable,"EL/M-2083 Aerostat - (Green Pine Mod) Radar -  Radar, Air Search, 3D Long-Range Max Range: 500 km
+",
+印度,"EMB-145I AEWC - 2015, 3x", Airborne Early Warning (AEW),5,220,470,20,6.8,29.9,11740,0,24000,2015, 2x AE3007A,"PS-890 Erieye -  Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 453.7 km
+DR 3000A - (ARAR 12) ESM -  ELINT Max Range: 926 km
+",
+印度,HAL Light Combat Helicopter - 2021, Attack,2,55,145,4.6,4.7,15.8,2250,700,5800,2021, 2x Turbomeca Shakti-1H1,"Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+CoMPASS [FLIR] - (Group, Weapon Director) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CoMPASS [EO] - (Group, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CoMPASS [Laser Rangefinder] - (Group, Weapon Director) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","FZ 275 70mm Rocket - -   Guided Weapon -  Surface Max: 8 km. Land Max: 8 km. 
+Mistral 2 ATAM - -  (2002, AAM) Guided Weapon -  Air Max: 6.5 km. 
+"
+印度,Hermes 900 UAV - 2023, Unmanned Aerial Vehicle (UAV),0,70,125,15,1.2,8.3,0,0,970,2023, 1x Rotax 914 UL,"Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+印度,Hermes 900 UAV - 2023, Unmanned Aerial Vehicle (UAV),0,70,125,15,1.2,8.3,0,0,970,2023, 1x Rotax 914 UL,"Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+印度,Heron UAV - 2006, Unmanned Aerial Vehicle (UAV),0,70,115,16.6,0,8.5,725,0,1150,2006, 1x Rotax 914 UL,"Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+EL/M-2022U - (UAV Variant) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+",
+印度,"Il-38 May - 1977, Upgr to Il-38SD", Maritime Patrol Aircraft (MPA),8,215,410,37.4,10.7,39.6,33700,0,63500,1977, 4x AI-20M,"Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+Wet Eye [Berkut] -  Radar -  Radar, Surface Search, Medium-Range Max Range: 277.8 km
+MAD [APM-60] - (Berkut/Kalmar System, Ka-25, Mi-14, 1st Gen) MAD -  MAD Max Range: 1.9 km
+SPO-10 Sirena-3M - (Berkut/Kalmar System, Ka-25, Mi-14, 1st Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic FLIR - (DEPRECATED - 1st Gen, Surveillance & Periscope Search) Infrared -  Infrared, Surveillance Camera Max Range: 27.8 km
+","AT-2M - -  (1975?) Torpedo -  Subsurface Max: 1.9 km. 
+RGB-2 [NATO BM-2, Track, Passive Bearing-Only] - -  (Berkut System, 1969, 20m, 45min) Sonobuoy -  
+ RGB-1 [NATO BM-1, Search, Passive Omni] - -  (Berkut System, 1969, 35/70m, 3hr) Sonobuoy -  
+RGB-3 [Track, Active-Only] - -  (Berkut System, 5min) Sonobuoy -  
+"
+印度,"Il-38SD May - 2009, Sea Dragon/Novella Suite", Maritime Patrol Aircraft (MPA),8,215,410,37.4,10.7,39.6,33700,0,63500,2009, 4x AI-20M,"Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+Sea Dragon - (Il-38N/SD, Morskoi Zmei) Radar -  Radar, Air & Surface Search, 2D Long-Range Max Range: 333.4 km
+Generic MAD - (Il-38N/SD, Morskoi Zmei) MAD -  MAD Max Range: 1.9 km
+SPO-10 Sirena-3M - (Il-38N/SD, Morskoi Zmei) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance & Periscope Search) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+"," AS-20 Kayak [Kh-35U Star] - -  (2013, GLONASS) Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+AT-2M - -  (1975?) Torpedo -  Subsurface Max: 1.9 km. 
+RGB-2 [NATO BM-2, Track, Passive Bearing-Only] - -  (Berkut System, 1969, 20m, 45min) Sonobuoy -  
+ RGB-1 [NATO BM-1, Search, Passive Omni] - -  (Berkut System, 1969, 35/70m, 3hr) Sonobuoy -  
+RGB-3 [Track, Active-Only] - -  (Berkut System, 5min) Sonobuoy -  
+"
+印度,Il-76MD Candid B - 1987, Transport,7,250,470,50.5,14.8,46.6,88000,50000,195000,1987, 4x D-30KP,"Generic DECM [Average] - (1980s) ECM -  DECM, Defensive ECM Max Range: 0 km
+Generic Weather Radar - (1980s) Radar -  Radar, Weather Max Range: 64.8 km
+Generic RWR - (1980s) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic Tail Gun Director [TV Camera] - (2nd Gen) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+","Paratrooper - -   Paratroops -  
+Cargo [No Drop, 50 tons] - -   Cargo -  
+Trooper - -   Troops -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Cargo [Air Drop, 50 tons] - -   Cargo -  
+Cargo [Air Drop, 20 tons] - -   Cargo -  
+"
+印度,"Il-78MKI Midas - 2004, Il-76 Mod", Tanker (Air Refueling),6,250,470,50.5,14.8,46.6,88000,50000,195000,2004, 4x D-30KP-2,"Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+",
+印度,Jaguar IM - 1986, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,1986, 2x Adour RT.172 Mk.102,"Sky Guardian 200 - (Fighter) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Agave - (Fighter) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 157.4 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Jaguar IM - 2000, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,2000, 2x Adour RT.172 Mk.102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Sky Guardian 200 - (Fighter) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Jaguar IM - 2013, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,2013, 2x Adour RT.172 Mk.102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Sky Guardian 200 - (Fighter) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+"
+印度,Jaguar IM [Darin 3] - 2017, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,2017, 2x Adour RT.172 Mk.102,"EL/M-2052 - (AESA) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 222.2 km
+Generic RWR - (AESA) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AIM-132A ASRAAM - -   Guided Weapon -  Air Max: 46.3 km. 
+1200 liter Drop Tank - -   Drop Tank -  
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+"
+印度,Jaguar IS - 1999, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,1999, 2x Adour RT.172 Mk.102,"Ferranti ARI23231 [Laser Rangefinder] - (Laser Ranger & Marked Target Seeker) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Ferranti ARI23231 [Laser Spot Tracker] - (Laser Ranger & Marked Target Seeker) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 37 km
+ARI.18223 - (Laser Ranger & Marked Target Seeker) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ CPU-123 Paveway II LGB - -  (1982) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Jaguar IS - 1980, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,1980, 2x Adour RT.172 Mk.102,"Ferranti ARI23231 [Laser Rangefinder] - (Laser Ranger & Marked Target Seeker) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Ferranti ARI23231 [Laser Spot Tracker] - (Laser Ranger & Marked Target Seeker) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 37 km
+ARI.18223 - (Laser Ranger & Marked Target Seeker) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Jaguar IS [Darin 2] - 2007, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,2007, 2x Adour RT.172 Mk.102,"TMV-36 [Laser Rangefinder] - (Laser Ranger & Marked Target Seeker) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+TMV-36 [Laser Spot Tracker] - (Laser Ranger & Marked Target Seeker) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 37 km
+Tarang Mk.2 - (India, Sea Harrier, Roshni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+EL/L-8222 ASPP - (India, Sea Harrier, Roshni) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+"
+印度,Jaguar IS [Darin 3] - 2017, Attack,1,350,750,8.7,4.9,15.5,6985,0,15500,2017, 2x Adour RT.172 Mk.102,"EL/M-2052 - (AESA) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 222.2 km
+Generic RWR - (AESA) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","Litening 4 Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AIM-132A ASRAAM - -   Guided Weapon -  Air Max: 46.3 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1200 liter Drop Tank - -   Drop Tank -  
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"Ka-226T Hoodlum - 2015, 200x Ordered, Deal Floundered", Utility,2,55,135,13,4.15,8.1,1950,1300,3400,2015, 2x Arrius 2G1,"Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+Generic IR Camera - (2nd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 46.3 km
+","Passenger - -  (Incl luggage) Cargo -  
+Cargo [No Drop, 1 ton] - -   Cargo -  
+"
+印度,"Ka-25BSh Hormone A - 1981, ASW, Ka-25PL", Anti-Submarine Warfare (ASW),2,55,115,3.8,5.4,9.8,4765,600,7100,1981, 2x GTD-3F,"Elk Tail [Oka-2] -  Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+MAD [APM-60] - (Berkut/Kalmar System, Ka-25, Mi-14, 1st Gen) MAD -  MAD Max Range: 1.9 km
+Tie Rod - (Berkut/Kalmar System, Ka-25, Mi-14, 1st Gen) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Mushroom [RPB-2K Initsiativa] - (Ka-25) Radar -  Radar, FCR, Air-to-Surface, Long-Range Max Range: 240.8 km
+","VTT-1 Strizh - -  (1975?, Helo, Wire, AT-1M) Torpedo -  Subsurface Max: 3.7 km. 
+ RGB-1 [NATO BM-1, Search, Passive Omni] - -  (Berkut System, 1969, 35/70m, 3hr) Sonobuoy -  
+PLAB-250 Depth Charge - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+"
+印度,Ka-27PL Helix A - 1985, Anti-Submarine Warfare (ASW),3,55,135,3.65,5.4,11.3,6800,12000,1800,1985, 2x TV3-117KM,"Hot Brick [L-166 Espanka] -  ECM -  IRCM Max Range: 0 km
+Lamb Tail [VGS-3 Ros-V] - (Helicopter) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+MAD [APM-73B] - (Korshun System, Ka-27) MAD -  MAD Max Range: 1.9 km
+Mushroom [RPB-2KM Initsiativa] - (Ka-27) Radar -  Radar, FCR, Air-to-Surface, Long-Range Max Range: 240.8 km
+","APR-2 Orlan-M - -  (1982, Aircraft & Helos) Torpedo -  Subsurface Max: 0.9 km. 
+RGB-NM-1 [Passive Omni] - -  (Baku System, 1973, 20/40/100m, 6hr?) Sonobuoy -  
+PLAB-250 Depth Charge - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+"
+印度,Ka-28 Helix A - 1994, Anti-Submarine Warfare (ASW),3,55,135,3.65,5.4,11.3,6500,12000,1800,1994, 2x TV3-117VK,"Splash Drop -  Radar -  Radar, Surface Search, Medium-Range Max Range: 166.7 km
+Hot Brick [L-166 Espanka] -  ECM -  IRCM Max Range: 0 km
+Lamb Tail [VGS-3 Ros-V] - (Helicopter) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+MAD [APM-73B] - (Korshun System, Ka-27) MAD -  MAD Max Range: 1.9 km
+","APR-2 Orlan-M - -  (1982, Aircraft & Helos) Torpedo -  Subsurface Max: 0.9 km. 
+RGB-NM-1 [Passive Omni] - -  (Baku System, 1973, 20/40/100m, 6hr?) Sonobuoy -  
+PLAB-250 Depth Charge - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+"
+印度,Ka-31 Helix - 2003, Airborne Early Warning (AEW),3,55,135,3.65,5.4,11.3,6500,12000,1800,2003, 2x TV3-117VMA,"Hot Brick [L-166 Espanka] -  ECM -  IRCM Max Range: 0 km
+E-801 Oko -  Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 250 km
+",
+印度,"LCA Tejas Mk1 - 2016, 16x, IOC-2", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2016, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"LCA Tejas Mk1 - 2021, 16x, IOC-2, Python 5", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2021, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+ Python 5 - -  (2005) Guided Weapon -  Air Max: 27.8 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"LCA Tejas Mk1 - 2020, FOC", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2020, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,"LCA Tejas Mk1 - 2021, FOC, Python 5", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2021, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+ Python 5 - -  (2005) Guided Weapon -  Air Max: 27.8 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"LCA Tejas Mk1 Navy [NP-1] - 2012, 1x, Single-Seat Prototype, Cancelled 2016", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2012, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"LCA Tejas Mk1 Navy [NP-2] - 2015, 1x, Two-Seat Prototype, Cancelled 2016", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2015, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"LCA Tejas Mk1A - 2024, EL/M-2052 AESA", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2024, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2052 - (AESA) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 222.2 km
+Generic RWR - (AESA) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+ Python 5 - -  (2005) Guided Weapon -  Air Max: 27.8 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+"
+印度,"LCA Tejas Mk1A - 2024, Uttam AESA", Multirole (Fighter/Attack),1,350,920,8.2,4.4,13.2,6560,5300,13500,2024, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+Uttam Mk1 AESA - (India, Tejas Mk1A) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (India, Tejas Mk1A) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+ Python 5 - -  (2005) Guided Weapon -  Air Max: 27.8 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+"
+印度,LCA Tejas Mk2 - 2026, Multirole (Fighter/Attack),1,350,920,8.5,4.86,14.55,7850,6500,17500,2026, 1x F414-GE-400,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+Uttam Mk2 AESA - (India, Tejas Mk2) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic IRST - (3rd Gen Imaging) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Generic RWR - (3rd Gen Imaging) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic MAWS - (3rd Gen Imaging) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic DECM [Advanced] - (2020s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+ AIM-132A ASRAAM - -   Guided Weapon -  Air Max: 46.3 km. 
+Litening 4 Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142A Raptor EO [Unitary] - -  (1996, Have Nap) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+PJ-10 BrahMos-A - -  (Air-Launched) Guided Weapon -  Land Max: 800.1 km. 
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+"
+印度,"LCA Tejas Mk2 Navy - 2026, Cancelled 2016", Multirole (Fighter/Attack),1,350,920,8.5,4.86,14.55,7850,6500,17500,2026, 1x F414-GE-400,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+Uttam Mk2 AESA - (India, Tejas Mk2) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic IRST - (3rd Gen Imaging) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Generic RWR - (3rd Gen Imaging) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic MAWS - (3rd Gen Imaging) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic DECM [Advanced] - (2020s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+720 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+ AIM-132A ASRAAM - -   Guided Weapon -  Air Max: 46.3 km. 
+Litening 4 Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142A Raptor EO [Unitary] - -  (1996, Have Nap) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+PJ-10 BrahMos-A - -  (Air-Launched) Guided Weapon -  Land Max: 800.1 km. 
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+"
+印度,"LCA Tejas Trainer - 2009, 2x, Mk1, IOC-2", Trainer,2,350,920,8.2,4.4,13.2,6560,5300,13500,2009, 1x F404-GE-IN20,"Generic Night Vision Goggles - (3rd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+EL/M-2032 - (3rd Gen) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Generic RWR - (3rd Gen) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+","1200 liter Drop Tank - -   Drop Tank -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AS-18 Kazoo A [Kh-59M] - -  (1993) Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+ AS-18 Kazoo B [Kh-59MK] - -  (Anti-Ship) Guided Weapon -  Surface Max: 296.3 km. 
+AS-20 Kayak [Kh-35UE] - -   Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+SPICE 1000 GPS/EO [Mk83] - -  (Israel, 2005) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"MH-60R Seahawk - 2024, GAU-21", Anti-Submarine Warfare (ASW),4,55,155,2.2,5.2,15.2,6190,0,9927,2024, 2x T700-GE-401C,"AN/APN-217 - (1983) Radar -  Radar, Navigation Max Range: 64.8 km
+AN/APS-153(V) MMR - (1983) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/AQS-22 ALFS - (FLASH) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Shallow Water Search & Track Max Range: 14.8 km
+AN/AAS-44C(V) - (FLASH) Infrared -  Infrared, Target Search, Tracking and Identification Camera Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Mk54 LHT Mod 0 - -  (2004) Torpedo -  Subsurface Max: 7.4 km. 
+120 USG Drop Tank - -   Drop Tank -  
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+ AN/SSQ-53F DIFAR - -  (2002, A-Size, 99 Chn, 27/60/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+ AGM-114M Hellfire II - -   Guided Weapon -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+Cargo [Air Drop, 2 tons] - -   Cargo -  
+Cargo [Air Drop, 3 tons] - -   Cargo -  
+ HYDRA APKWS II 70mm Rocket [WGU-59/B, Rotary Wing Launch] - -  (2012) Guided Weapon -  Surface Max: 5 km. Land Max: 5 km. 
+Trooper - -   Troops -  
+ RGM-184A NSM Block 1 - -  (2013, Naval Strike Missile) Guided Weapon -  Surface Max: 200 km. Land Max: 200 km. 
+"
+印度,"MH-60R Seahawk - 2024, M240D", Anti-Submarine Warfare (ASW),4,55,155,2.2,5.2,15.2,6190,0,9927,2024, 2x T700-GE-401C,"AN/APN-217 - (1983) Radar -  Radar, Navigation Max Range: 64.8 km
+AN/APS-153(V) MMR - (1983) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/AQS-22 ALFS - (FLASH) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Shallow Water Search & Track Max Range: 14.8 km
+AN/AAS-44C(V) - (FLASH) Infrared -  Infrared, Target Search, Tracking and Identification Camera Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Mk54 LHT Mod 0 - -  (2004) Torpedo -  Subsurface Max: 7.4 km. 
+120 USG Drop Tank - -   Drop Tank -  
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+ AN/SSQ-53F DIFAR - -  (2002, A-Size, 99 Chn, 27/60/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+ AGM-114M Hellfire II - -   Guided Weapon -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+Cargo [Air Drop, 2 tons] - -   Cargo -  
+Cargo [Air Drop, 3 tons] - -   Cargo -  
+ HYDRA APKWS II 70mm Rocket [WGU-59/B, Rotary Wing Launch] - -  (2012) Guided Weapon -  Surface Max: 5 km. Land Max: 5 km. 
+Trooper - -   Troops -  
+ RGM-184A NSM Block 1 - -  (2013, Naval Strike Missile) Guided Weapon -  Surface Max: 200 km. Land Max: 200 km. 
+"
+印度,"MQ-9A Reaper UAV - 2019, Unarmed, 22x Ordered", Unmanned Aerial Vehicle (UAV),0,120,260,20,3.6,11,2223,1700,4760,2019, 1x TPE331-10T,"AN/APY-8 Lynx -  Radar -  Radar, Surface Search, Short-Range Max Range: 83.3 km
+AN/AAS-52 MTS [Laser Designator] - (AN/AAS-53) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+AN/AAS-52 MTS [IR/EO] - (AN/AAS-53) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+",
+印度,"MQ-9B SeaGuardian UAV - 2020, 2x Leased 2020, 15x Ordered 2023", Unmanned Aerial Vehicle (UAV),0,120,210,24,3.6,11.7,2223,2155,5670,2020, 1x TPE331-10T,"AN/APY-8 Lynx -  Radar -  Radar, Surface Search, Short-Range Max Range: 83.3 km
+Sea Spray 7500E - (AESA) Radar -  Radar, Surface Search, Long-Range Max Range: 592.6 km
+AN/AAS-52 MTS [Laser Designator] - (AN/AAS-53) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+AN/AAS-52 MTS [IR/EO] - (AN/AAS-53) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+",
+印度,"MQ-9B SkyGuardian UAV - 2023, 8x Ordered", Unmanned Aerial Vehicle (UAV),0,120,210,24,3.6,11.7,2223,2155,5670,2023, 1x TPE331-10T,"AN/APY-8 Lynx -  Radar -  Radar, Surface Search, Short-Range Max Range: 83.3 km
+AN/AAS-52 MTS [Laser Designator] - (AN/AAS-53) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+AN/AAS-52 MTS [IR/EO] - (AN/AAS-53) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+",
+印度,"MQ-9B SkyGuardian UAV - 2023, 8x Ordered", Unmanned Aerial Vehicle (UAV),0,120,210,24,3.6,11.7,2223,2155,5670,2023, 1x TPE331-10T,"AN/APY-8 Lynx -  Radar -  Radar, Surface Search, Short-Range Max Range: 83.3 km
+AN/AAS-52 MTS [Laser Designator] - (AN/AAS-53) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+AN/AAS-52 MTS [IR/EO] - (AN/AAS-53) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+",
+印度,Mi-17 Hip H - 1985, Transport,2,55,135,5.7,5.7,18.2,7160,0,12000,1985, 2x TV3-117MT,,"Trooper - -   Troops -  
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+900 liter Ferry Tank - -   Ferry Tank -  
+"
+印度,"Mi-17V5 Hip H - 2008, 151x", Transport,2,55,135,5.7,5.7,18.2,7160,0,12000,2008, 2x TV3-117VMA,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic Navigation Radar - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Radar -  Radar, Navigation Max Range: 37 km
+Generic MAWS - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic IRCM - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) ECM -  IRCM Max Range: 0 km
+Generic LWR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+","Trooper - -   Troops -  
+57mm Rocket - -  (Generic) Rocket -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+900 liter Ferry Tank - -   Ferry Tank -  
+"
+印度,Mi-25 Hind D - 1983, Attack,2,55,180,1.7,4.4,17.5,8200,1480,11500,1983, 2x TV3-117V,"Generic LLTV - (1st Gen, Weapon Director & Target Search, Tracking and Identification) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 55.6 km
+Hot Brick [L-166 Espanka] - (1st Gen, Weapon Director & Target Search, Tracking and Identification) ECM -  IRCM Max Range: 0 km
+SPO-10 Sirena-3M - (1st Gen, Weapon Director & Target Search, Tracking and Identification) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic FLIR - (DEPRECATED - 1st Gen, Weapon Director & Target Search, Tracking and Identification FLIR) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+","AT-2 Swatter C [9M17P Skorpion-P] - -   Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Trooper - -   Troops -  
+1250 liter Ferry Tank - -   Drop Tank -  
+"
+印度,"Mi-26 Halo - 1987, 4x", Transport,5,55,155,6.2,8.1,33.7,28600,20000,56000,1987, 2x D-136,,"Trooper - -   Troops -  
+Cargo [Air Drop, 20 tons] - -   Cargo -  
+Cargo [No Drop, 12 tons] - -   Cargo -  
+"
+印度,Mi-35M Hind - 2018, Attack,2,55,180,1.7,0,17.5,8200,1480,11500,2018, 2x TV3-117V,"Generic LLTV - (2nd Gen, Weapon Director & Target Search, Tracking and Identification) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 55.6 km
+SPO-15LM Beryoza - (2nd Gen, Weapon Director & Target Search, Tracking and Identification) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Hot Brick [L-166 Espanka] - (2nd Gen, Weapon Director & Target Search, Tracking and Identification) ECM -  IRCM Max Range: 0 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic FLIR - (DEPRECATED - 2nd Gen, Weapon Director & Target Search, Tracking and Identification FLIR) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+","1250 liter Ferry Tank - -   Drop Tank -  
+AT-9 Spiral-2 [9M120 Ataka-V] - -   Guided Weapon -  Surface Max: 5.9 km. Land Max: 5.9 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Trooper - -   Troops -  
+"
+印度,Mi-8T Hip C - 1973, Transport,2,55,135,5.7,5.7,18.2,7160,0,12000,1973, 2x TV2-117A,,"900 liter Ferry Tank - -   Ferry Tank -  
+Cargo [Air Drop, 3 tons] - -   Cargo -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+印度,"MiG-21FL Fishbed F [Trishul] - 1968, 205x, Export Mod MiG-21PFM", Fighter,1,350,920,7.2,4.1,14.1,5256,0,8770,1968, 1x R-11F2S-300,"High Fix [SRD-5ND Kvant] -  Radar -  Radar, Range-Only (RO) Max Range: 7.4 km
+SPO-2 Sirena-2 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","490 liter Drop Tank - -   Drop Tank -  
+ AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+23mm Gsh-23 Burst [GP-9 Pod, 40 rnds] - -  (Aircraft, Early MiG-21) Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"MiG-21M Fishbed J - 1973, 65x", Fighter,1,350,920,7.2,4.1,14.1,5950,0,9400,1973, 1x R-11F2SK-300,"Spin Scan [RP-21MA] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 19.8 km
+SPO-3 Sirena-3 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","490 liter Drop Tank - -   Drop Tank -  
+800 liter Drop Tank - -   Drop Tank -  
+ AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"MiG-21MF Fishbed J - 1975, 158x, Type 88", Fighter,1,350,920,7.2,4.1,14.1,5350,0,9661,1975, 1x R-13F-300,"Jay Bird [RP-22M Sapfir-21] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","490 liter Drop Tank - -   Drop Tank -  
+800 liter Drop Tank - -   Drop Tank -  
+ AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"MiG-21bis Fishbed L - 1978, 75x+220x", Fighter,1,350,920,7.2,4.1,14.1,5895,0,10420,1978, 1x R-25-300,"Jay Bird [RP-22M Sapfir-21] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-2c Advanced Atoll [R-13M] - -  (Mid-1970s) Guided Weapon -  Air Max: 7.4 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ AA-8 Aphid [R-60] - -  (1974) Guided Weapon -  Air Max: 9.3 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+490 liter Drop Tank - -   Drop Tank -  
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"MiG-21bis UPG Fishbed N [Bison] - 2002, 94x, MiG-21-93", Fighter,1,350,920,7.2,4.1,14.1,5895,0,10420,2002, 1x R-25-300,"Slot Back [N-011R Koypo] - (MiG-21Bis UPG) Radar -  Radar, FCR, Air-to-Air, Medium-Range Max Range: 111.1 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+490 liter Drop Tank - -   Drop Tank -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ EL/L-8202 DECM Pod - -   Sensor Pod -  
+"
+印度,MiG-23BN Flogger H - 1982, Attack,1,350,920,14,4.4,15.3,10440,3000,20000,1982, 1x R-29B-300,"SPS-141/142/143 Gvozdika -  ECM -  DECM, Defensive ECM Max Range: 0 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Laser Rangefinder [Fone] - (MiG-27) Laser Designator -  Laser Rangefinder Max Range: 18.5 km
+"," AS-7 Kerry [Kh-23] - -  (1971) Guided Weapon -  Surface Max: 10 km. Land Max: 10 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+"
+印度,MiG-23MF Flogger B - 1983, Fighter,1,350,920,14,4.8,16.7,10890,2000,18400,1983, 1x R-29-300,"SPO-3 Sirena-3 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+High Lark 1 [Sapfir-23E] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 55.6 km
+IRST [TP-23-1] - (Export MiG-23MF/ML) Infrared -  IRST, Non-Imaging Infrared Search and Track Max Range: 37 km
+"," AA-7 Apex A [R-23R, SARH] - -  (1974, Izdeliye 340) Guided Weapon -  Air Max: 27 km. 
+ AA-8 Aphid [R-60] - -  (1974) Guided Weapon -  Air Max: 9.3 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"MiG-25RB Foxbat B - 1984, 6x", Recon,1,350,1350,13.4,6.3,21.6,20755,4000,41200,1984, 2x R-15BD-300,"SLAR [Kub-3M] - (MiG-25, NATO Name?) Radar -  SLAR, Side-Looking Airborne Radar Max Range: 74.1 km
+SPO-3 Sirena-3 - (MiG-25, NATO Name?) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic Visual Reconnaissance Camera - (4x Magnification) Visual -  Visual, Reconnaissance Frame Camera Max Range: 9.3 km
+SRS-4B Romb - (MiG-25RB, Izdeliyie 30) ESM -  ELINT Max Range: 926 km
+","5280 liter Drop Tank - -   Drop Tank -  
+ FAB-500M-62T GPB - -  (Heat-Insulated) Bomb -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,"MiG-27M Flogger J - 2002, Avionics Upgrade, Paveway Integration", Attack,1,350,920,14,4.4,15.5,11910,35000,20670,2002, 1x R-29B-300,"SPO-15L Beryoza -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+SPS-141/142/143 Gvozdika -  ECM -  DECM, Defensive ECM Max Range: 0 km
+TMV-36 [Laser Rangefinder] - (Laser Ranger & Marked Target Seeker) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+TMV-36 [Laser Spot Tracker] - (Laser Ranger & Marked Target Seeker) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 37 km
+Laser Designator [Klen-PM] - (MiG-27D/K) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ CPU-123 Paveway II LGB - -  (1982) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AS-10 Karen [Kh-25L] - -  (1974, Laser) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,MiG-27M Flogger J - 1986, Attack,1,350,920,14,4.4,15.5,11910,35000,20670,1986, 1x R-29B-300,"SPO-15L Beryoza -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+SPS-141/142/143 Gvozdika -  ECM -  DECM, Defensive ECM Max Range: 0 km
+Laser Designator [Klen-PM] - (MiG-27D/K) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+"," AS-10 Karen [Kh-25L] - -  (1974, Laser) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,MiG-27M Flogger J - 2006, Attack,1,350,920,14,4.4,15.5,11910,35000,20670,2006, 1x R-29B-300,"SPO-15L Beryoza -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+SPS-141/142/143 Gvozdika -  ECM -  DECM, Defensive ECM Max Range: 0 km
+TMV-36 [Laser Rangefinder] - (Laser Ranger & Marked Target Seeker) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+TMV-36 [Laser Spot Tracker] - (Laser Ranger & Marked Target Seeker) Laser Spot Tracker (LST) -  LST, Laser Spot Tracker Max Range: 37 km
+Laser Designator [Klen-PM] - (MiG-27D/K) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ CPU-123 Paveway II LGB - -  (1982) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AS-10 Karen [Kh-25L] - -  (1974, Laser) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Griffin LGB [1000lb GPB] - -  (Israel, 2003, India) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+印度,MiG-29 Fulcrum A - 1987, Multirole (Fighter/Attack),1,350,920,11.4,4.73,17.3,10200,0,18500,1987, 2x RD-33,"OLS-K [IRST] - (OEPS-29, Izdeliye 13Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 74.1 km
+SPO-15 Beryoza [L-006] - (OEPS-29, Izdeliye 13Sh) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-019EB Rubin] - (General Export) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 74.1 km
+OLS-K [Laser Rangefinder] - (General Export) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ AA-10 Alamo A [R-27R, MR TSARH] - -  (1987, Izdeliye 470-1) Guided Weapon -  Air Max: 59.3 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,MiG-29K Fulcrum D - 2014, Multirole (Fighter/Attack),1,350,920,12,4.7,17.3,12000,0,18500,2014, 2x RD-33MK,"OLS-M [IRST] - (OEPS-29, Izdeliye 13Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 74.1 km
+L-203 Gardenya - (OEPS-29, Izdeliye 13Sh) ECM -  DECM, Defensive ECM Max Range: 0 km
+Slot Back [N-010 Zhuk-M] - (MiG-29M) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 203.7 km
+SPO-15 Beryoza [L-006] - (MiG-29M) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-M [Laser Rangefinder] - (MiG-29M) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ 1500 liter Drop Tank - -   Drop Tank -  
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1150 liter Drop Tank - -   Drop Tank -  
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-20 Kayak [Kh-35U Star] - -  (2013, GLONASS) Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+"
+印度,MiG-29KUB Fulcrum D - 2014, Multirole (Fighter/Attack),1,350,920,12,4.7,17.3,12000,0,18500,2014, 2x RD-33MK,"OLS-M [IRST] - (OEPS-29, Izdeliye 13Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 74.1 km
+L-203 Gardenya - (OEPS-29, Izdeliye 13Sh) ECM -  DECM, Defensive ECM Max Range: 0 km
+Slot Back [N-010 Zhuk-M] - (MiG-29M) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 203.7 km
+SPO-15 Beryoza [L-006] - (MiG-29M) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-M [Laser Rangefinder] - (MiG-29M) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ 1500 liter Drop Tank - -   Drop Tank -  
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1150 liter Drop Tank - -   Drop Tank -  
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-20 Kayak [Kh-35U Star] - -  (2013, GLONASS) Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+"
+印度,MiG-29KUB Fulcrum D - 2014, Multirole (Fighter/Attack),1,350,920,12,4.7,17.3,12000,0,18500,2014, 2x RD-33MK,"OLS-M [IRST] - (OEPS-29, Izdeliye 13Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 74.1 km
+L-203 Gardenya - (OEPS-29, Izdeliye 13Sh) ECM -  DECM, Defensive ECM Max Range: 0 km
+Slot Back [N-010 Zhuk-M] - (MiG-29M) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 203.7 km
+SPO-15 Beryoza [L-006] - (MiG-29M) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-M [Laser Rangefinder] - (MiG-29M) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ 1500 liter Drop Tank - -   Drop Tank -  
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1150 liter Drop Tank - -   Drop Tank -  
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-20 Kayak [Kh-35U Star] - -  (2013, GLONASS) Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+"
+印度,"MiG-29UPG Fulcrum A - 2013, 62x, MLU", Multirole (Fighter/Attack),1,350,920,11.4,4.73,17.3,10200,0,18500,2013, 2x RD-33.3,"OLS-M [IRST] - (OEPS-29, Izdeliye 13Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 74.1 km
+L-203 Gardenya - (OEPS-29, Izdeliye 13Sh) ECM -  DECM, Defensive ECM Max Range: 0 km
+Slot Back [N-010 Zhuk-M] - (MiG-29M) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 203.7 km
+SPO-15 Beryoza [L-006] - (MiG-29M) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-M [Laser Rangefinder] - (MiG-29M) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ 1500 liter Drop Tank - -   Drop Tank -  
+ AS-20 Kayak [Kh-35U Star] - -  (2013, GLONASS) Guided Weapon -  Surface Max: 259.3 km. Land Max: 259.3 km. 
+ AA-10 Alamo A [R-27R, MR TSARH] - -  (1987, Izdeliye 470-1) Guided Weapon -  Air Max: 59.3 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1150 liter Drop Tank - -   Drop Tank -  
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+"
+印度,Mirage 2000H - 1996, Attack,1,350,920,9.1,5.2,14.4,7500,6300,17000,1996, 1x M53-5,"ABD 2000 -  ECM -  DECM, Defensive ECM Max Range: 0 km
+RDM - (1986, Super R.530D/F, Exportable) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 120.4 km
+Serval - (1986, Super R.530D/F, Exportable) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ R.550 Magic 2 Mk1 - -  (1986) Guided Weapon -  Air Max: 14.8 km. 
+1300 liter Drop Tank - -   Drop Tank -  
+ BGL-1000 Arcole LGB - -  (1993) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1700 liter Drop Tank - -   Drop Tank -  
+ARMAT [ARM] - -  (1984-1999) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ TMV-004 Caiman DECM Pod - -   Sensor Pod -  
+ Durandal [BLU-107] - -  (1978) Bomb -  Land Max: 1.9 km. 
+BLG.66 Belouga CB [151 x Anti-Tank Bomblets] - -  (1980) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Super R.530F - -  (1981, SARH) Guided Weapon -  Air Max: 40.7 km. 
+"
+印度,Mirage 2000H - 1987, Attack,1,350,920,9.1,5.2,14.4,7500,6300,17000,1987, 1x M53-5,"ABD 2000 -  ECM -  DECM, Defensive ECM Max Range: 0 km
+RDM - (1986, Super R.530D/F, Exportable) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 120.4 km
+Serval - (1986, Super R.530D/F, Exportable) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," R.550 Magic 2 Mk1 - -  (1986) Guided Weapon -  Air Max: 14.8 km. 
+250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1700 liter Drop Tank - -   Drop Tank -  
+ARMAT [ARM] - -  (1984-1999) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ TMV-004 Caiman DECM Pod - -   Sensor Pod -  
+ Durandal [BLU-107] - -  (1978) Bomb -  Land Max: 1.9 km. 
+BLG.66 Belouga CB [151 x Anti-Tank Bomblets] - -  (1980) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1300 liter Drop Tank - -   Drop Tank -  
+ Super R.530F - -  (1981, SARH) Guided Weapon -  Air Max: 40.7 km. 
+"
+印度,"Mirage 2000H - 2006, Popeye", Attack,1,350,920,9.1,5.2,14.4,7500,6300,17000,2006, 1x M53-5,"ABD 2000 -  ECM -  DECM, Defensive ECM Max Range: 0 km
+RDM - (1986, Super R.530D/F, Exportable) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 120.4 km
+Serval - (1986, Super R.530D/F, Exportable) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Litening Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ R.550 Magic 2 Mk1 - -  (1986) Guided Weapon -  Air Max: 14.8 km. 
+1300 liter Drop Tank - -   Drop Tank -  
+ BGL-1000 Arcole LGB - -  (1993) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+1700 liter Drop Tank - -   Drop Tank -  
+ARMAT [ARM] - -  (1984-1999) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ TMV-004 Caiman DECM Pod - -   Sensor Pod -  
+ Durandal [BLU-107] - -  (1978) Bomb -  Land Max: 1.9 km. 
+BLG.66 Belouga CB [151 x Anti-Tank Bomblets] - -  (1980) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Super R.530F - -  (1981, SARH) Guided Weapon -  Air Max: 40.7 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142A Raptor EO [Unitary] - -  (1996, Have Nap) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+ MICA EM - -  (2000) Guided Weapon -  Air Max: 83.3 km. 
+"
+印度,Mirage 2000H-5 - 2016, Fighter,1,350,920,9.1,5.2,14.4,7500,6300,17000,2016, 1x M53-P2,"Sabre -  ECM -  DECM, Defensive ECM Max Range: 0 km
+RDY-3 - (RC400) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Serval - (RC400) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+DDM - (Mirage 2000, ICMS Mk2) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","1700 liter Drop Tank - -   Drop Tank -  
+1300 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening 4 Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ARMAT [ARM] - -  (1984-1999) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ TMV-004 Caiman DECM Pod - -   Sensor Pod -  
+ BGL-1000 Arcole LGB - -  (1993) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Durandal [BLU-107] - -  (1978) Bomb -  Land Max: 1.9 km. 
+ MICA EM - -  (2000) Guided Weapon -  Air Max: 83.3 km. 
+2000 liter Drop Tank - -   Drop Tank -  
+BLG.66 Belouga CB [151 x Anti-Tank Bomblets] - -  (1980) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142A Raptor EO [Unitary] - -  (1996, Have Nap) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+"
+印度,"Mirage 2000H-5 - 2019, SPICE-2000", Fighter,1,350,920,9.1,5.2,14.4,7500,6300,17000,2019, 1x M53-P2,"Sabre -  ECM -  DECM, Defensive ECM Max Range: 0 km
+RDY-3 - (RC400) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+Serval - (RC400) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+DDM - (Mirage 2000, ICMS Mk2) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","1700 liter Drop Tank - -   Drop Tank -  
+1300 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+250kg GPB - -  (Generic) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Litening 4 Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+ARMAT [ARM] - -  (1984-1999) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ TMV-004 Caiman DECM Pod - -   Sensor Pod -  
+ BGL-1000 Arcole LGB - -  (1993) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Durandal [BLU-107] - -  (1978) Bomb -  Land Max: 1.9 km. 
+ MICA EM - -  (2000) Guided Weapon -  Air Max: 83.3 km. 
+2000 liter Drop Tank - -   Drop Tank -  
+BLG.66 Belouga CB [151 x Anti-Tank Bomblets] - -  (1980) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142A Raptor EO [Unitary] - -  (1996, Have Nap) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+印度,"P-8I Neptune [Poseidon] - 2014, 8x", Maritime Patrol Aircraft (MPA),10,180,520,37.6,12.5,39.5,46606,19830,77565,2014, 2x CFM56-7B27A,"AN/AAR-54 -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+AN/APY-10(I) - (Air Search Capable) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 370.4 km
+AN/APR-39D(V)2 - (Air Search Capable) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+MX-20 Hi-Mag [FLIR] - (Group, MX-20) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+MX-20 3-CCD [CCD] - (Group, MX-20) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-20 1-CCD [CCD] - (Group, MX-20) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-20 [Laser Rangefinder] - (Group, MX-20) Laser Rangefinder -  Laser Rangefinder Max Range: 0 km
+AN/ALQ-218(V)2 - (E-8A) ESM -  ELINT Max Range: 926 km
+CA/ASQ-508(V) - (E-8A) MAD -  MAD Max Range: 1.9 km
+AN/APS-143C(V)3 Ocean Eye - (E-8A) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+","Mk54 LHT Mod 0 - -  (2004) Torpedo -  Subsurface Max: 7.4 km. 
+ AN/SSQ-77B VLAD - -  (1994, A-Size, 99 Chn, 152/305m, 1/4/8hrs) Sonobuoy -  
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+ AN/SSQ-53F DIFAR - -  (2002, A-Size, 99 Chn, 27/60/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+"
+印度,"Rafale B - 2020, F3R", Multirole (Fighter/Attack),2,350,920,10.8,5.28,15.3,9500,0,24500,2020, 2x SNECMA M88-2/3/4,"SPECTRA [RWR/ELINT, F3R Std] -  ESM -  ELINT Max Range: 222.2 km
+SPECTRA [DECM, F3R Std] -  ECM -  DECM, Defensive ECM Max Range: 0 km
+OSF-IT [CCD] - (Rafale, FSO-IT) Visual -  LLTV, Attack Max Range: 55.6 km
+DDM-NG - (2013, Rafale F3) Infrared -  MAWS, Missile Approach Warning System & Infrared Spherical Situational Awareness Max Range: 27.8 km
+SPECTRA [LWR, F3R Std] - (2013, Rafale F3) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+RBE-2AA AESA - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 259.3 km
+AN/AVS-9 Night Vision Goggles - (LPI) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+OSF-IT [Laser Rangefinder] - (LPI) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+OSF-IT [FLIR / IRST] - (Rafale F3R Re-Introduction, FSO-IT) Infrared -  Infrared, Navigation / Attack Camera & Air-to-Air Tracking Max Range: 185.2 km
+"," SCALP EG - -  (2004, Storm Shadow) Guided Weapon -  Land Max: 398.2 km. 
+2000 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+ Meteor - -  (2016) Guided Weapon -  Air Max: 185.2 km. 
+ MICA EM - -  (2000) Guided Weapon -  Air Max: 83.3 km. 
+ AN/AAQ-33 Sniper XR Pod [FLIR + LRMTS, 40k ft] - -  (2005) Sensor Pod -  
+SPICE 250 GPS/EO - -  (Israel, 2015) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ AM.39 Exocet Blk II - -  (1995) Guided Weapon -  Surface Max: 66.7 km. 
+1250 liter Drop Tank - -   Drop Tank -  
+"
+印度,"Rafale C - 2020, F3R, 36x total (inc. B model)", Multirole (Fighter/Attack),1,350,920,10.8,5.28,15.3,9500,0,24500,2020, 2x SNECMA M88-2/3/4,"SPECTRA [RWR/ELINT, F3R Std] -  ESM -  ELINT Max Range: 222.2 km
+SPECTRA [DECM, F3R Std] -  ECM -  DECM, Defensive ECM Max Range: 0 km
+OSF-IT [CCD] - (Rafale, FSO-IT) Visual -  LLTV, Attack Max Range: 55.6 km
+DDM-NG - (2013, Rafale F3) Infrared -  MAWS, Missile Approach Warning System & Infrared Spherical Situational Awareness Max Range: 27.8 km
+SPECTRA [LWR, F3R Std] - (2013, Rafale F3) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+RBE-2AA AESA - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 259.3 km
+AN/AVS-9 Night Vision Goggles - (LPI) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+OSF-IT [Laser Rangefinder] - (LPI) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+OSF-IT [FLIR / IRST] - (Rafale F3R Re-Introduction, FSO-IT) Infrared -  Infrared, Navigation / Attack Camera & Air-to-Air Tracking Max Range: 185.2 km
+"," SCALP EG - -  (2004, Storm Shadow) Guided Weapon -  Land Max: 398.2 km. 
+2000 liter Drop Tank - -   Drop Tank -  
+ MICA IR - -   Guided Weapon -  Air Max: 83.3 km. 
+ Meteor - -  (2016) Guided Weapon -  Air Max: 185.2 km. 
+ MICA EM - -  (2000) Guided Weapon -  Air Max: 83.3 km. 
+ AN/AAQ-33 Sniper XR Pod [FLIR + LRMTS, 40k ft] - -  (2005) Sensor Pod -  
+SPICE 250 GPS/EO - -  (Israel, 2015) Guided Weapon -  Surface Max: 101.9 km. Land Max: 101.9 km. 
+ AM.39 Exocet Blk II - -  (1995) Guided Weapon -  Surface Max: 66.7 km. 
+1250 liter Drop Tank - -   Drop Tank -  
+"
+印度,"Rudra - 2013, Dhruv Mk4, Dhruv-WSI", Transport,2,55,155,3.15,4.98,15.87,2502,1000,5800,2013, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+CoMPASS [FLIR] - (Group, Weapon Director) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CoMPASS [EO] - (Group, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CoMPASS [Laser Rangefinder] - (Group, Weapon Director) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+RWS-300 [IDAS-3] - (Group, Weapon Director) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] - (Group, Weapon Director) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] - (Group, Weapon Director) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+FZ 70 70mm Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Dhruvastra - -  (India, 2021, HELINA, Helicopter-Launched Nag) Guided Weapon -  Land Max: 7 km. 
+"
+印度,"Rudra - 2013, Dhruv Mk4, Dhruv-WSI", Transport,2,55,155,3.15,4.98,15.87,2502,1000,5800,2013, 1x Shakti-1H,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+CoMPASS [FLIR] - (Group, Weapon Director) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CoMPASS [EO] - (Group, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CoMPASS [Laser Rangefinder] - (Group, Weapon Director) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+RWS-300 [IDAS-3] - (Group, Weapon Director) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+LWS-300 [IDAS-3] - (Group, Weapon Director) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+MAW-300 [IDAS-3] - (Group, Weapon Director) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Trooper - -   Troops -  
+Cargo [No Drop, 1.5 tons] - -   Cargo -  
+Mistral 1 - -  (1991, Director) Guided Weapon -  Air Max: 5.9 km. 
+FZ 70 70mm Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Dhruvastra - -  (India, 2021, HELINA, Helicopter-Launched Nag) Guided Weapon -  Land Max: 7 km. 
+"
+印度,"Rustom II MALE UAV - 2025, TAPAS-BH-201", Unmanned Aerial Vehicle (UAV),0,120,150,20.6,4,9.5,1800,350,2150,2025, 2x Saturn 36T Turboprops,"Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","Sea Spray 7500E Pod - -  (MQ-9) Sensor Pod -  
+Generic ESM Pod [Advanced] - -  (2010s) Sensor Pod -  
+"
+印度,"SA.316B Chetak MATCH [ASW, Alouette III] - 1974", Anti-Submarine Warfare (ASW),2,55,115,3,3,10,1143,750,2200,1974, 1x Astazou XIVA,"ORB 31S2 Heracles I - (Alouette III) Radar -  Radar, Surface Search, Medium-Range Max Range: 111.1 km
+"," Mk44 Mod 1 - -  (1959, Major version) Torpedo -  Subsurface Max: 3.7 km. 
+Generic MAD Pod - -   Sensor Pod -  
+Cargo [Air Drop, 0.5 tons] - -   Cargo -  
+"
+印度,"SA.316B Chetak MATCH [ASW, Alouette III] - 1990", Anti-Submarine Warfare (ASW),2,55,115,3,3,10,1143,750,2200,1990, 1x Astazou XIVA,"ORB 31S2 Heracles I - (Alouette III) Radar -  Radar, Surface Search, Medium-Range Max Range: 111.1 km
+","Cargo [Air Drop, 0.5 tons] - -   Cargo -  
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+Generic MAD Pod - -   Sensor Pod -  
+"
+印度,"SA.316B Chetak [SAR, Alouette III] - 1962", Search And Rescue (SAR),2,55,115,3,3,10,1143,750,2200,1962, 1x Astazou XIVA,"ORB 31S2 Heracles I - (Alouette III) Radar -  Radar, Surface Search, Medium-Range Max Range: 111.1 km
+","Cargo [Air Drop, 0.5 tons] - -   Cargo -  
+"
+印度,Sea Harrier Mk51 - 1984, Attack,1,350,540,7.7,3.7,14.2,5942,0,11168,1984, 1x Pegasus 11 Mk.104,"ARI.18228 [Sky Guardian] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Blue Fox -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 55.6 km
+"," R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+190 ImpG Drop Tank - -   Drop Tank -  
+Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+CRV-7 C16 70mm Rocket - -  (1992) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Sea Harrier Mk51 - 2009, Attack,1,350,540,7.7,3.7,14.2,5942,0,11168,2009, 1x Pegasus 11 Mk.104,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+ARI.18228 [Sky Guardian] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+190 ImpG Drop Tank - -   Drop Tank -  
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+CRV-7 C16 70mm Rocket - -  (1992) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+Derby - -  (2002) Guided Weapon -  Air Max: 74.1 km. 
+Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Sea Harrier Mk51 - 2005, Attack,1,350,540,7.7,3.7,14.2,5942,0,11168,2005, 1x Pegasus 11 Mk.104,"Tarang Mk.2 - (India, Sea Harrier, Roshni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Blue Fox - (India, Sea Harrier, Roshni) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 55.6 km
+"," R.550 Magic 1 - -  (1976) Guided Weapon -  Air Max: 9.3 km. 
+190 ImpG Drop Tank - -   Drop Tank -  
+Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+Mk13 1000lb GPB - -  (RAF, Low Drag) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+BL.755 No.1 CB [147 x GP Anti-Armor Bomblets] - -  (1973) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+CRV-7 C16 70mm Rocket - -  (1992) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ BAP.100 Anti-Runway - -  (France) Bomb -  Land Max: 1.9 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+印度,Sea King Mk42 [HAS.1] - 1972, Anti-Submarine Warfare (ASW),4,55,135,5.1,5.1,16.5,5340,381,10000,1972, 2x Gnome H.1400,"HS 12 - (HS 312) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+ARI.5955 - (AWS.391) Radar -  Radar, Surface Search, Short-Range Max Range: 92.6 km
+"," Mk44 Mod 1 - -  (1959, Major version) Torpedo -  Subsurface Max: 3.7 km. 
+"
+印度,Sea King Mk42A [HAS.2] - 1981, Anti-Submarine Warfare (ASW),4,55,140,5.1,5.1,16.5,5340,381,10000,1981, 2x Gnome H.1400-1,"HS 12 - (HS 312) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+ARI.5955 - (AWS.391) Radar -  Radar, Surface Search, Short-Range Max Range: 92.6 km
+"," Mk44 Mod 1 - -  (1959, Major version) Torpedo -  Subsurface Max: 3.7 km. 
+"
+印度,"Sea King Mk42B [HAS.2] - 1989, ASM", Anti-Submarine Warfare (ASW),4,55,140,5.1,5.1,16.5,5340,381,10000,1989, 2x Gnome H.1400-1,"Hermes RHWR - (ARI.18241) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+HS 312 - (HS 12) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+Super Searcher - (1987, MAREC II) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+","Sea Eagle - -  (1986) Guided Weapon -  Surface Max: 111.1 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+"
+印度,Sea King Mk42C [HAS.2] - 1987, Utility,4,55,140,5.1,5.1,16.5,5340,381,10000,1987, 2x Gnome H.1400-1,"RDR-1400C -  Radar -  Radar, Surface Search, Medium-Range Max Range: 148.2 km
+","Cargo [Air Drop, 4 tons] - -   Cargo -  
+"
+印度,Searcher II UAV - 2004, Unmanned Aerial Vehicle (UAV),0,70,105,8.5,1.3,5.9,0,120,436,2004, 1x Limbach L 550,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+",
+印度,Su-30MK Flanker G - 1998, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,1998, 2x AL-37FU,"Slot Back [N-011M Bars Mk1] - (Zhuk-27, Su-30MK) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-27 [IRST] - (Izdeliye 36Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 100 km
+SPO-15 Beryoza [L-006] - (Izdeliye 36Sh) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-27 [Laser Rangefinder] - (Izdeliye 36Sh) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+"," EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,Su-30MKI Flanker H - 2003, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2003, 2x AL-37FU,"OLS-27 [IRST] - (Izdeliye 36Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 100 km
+Slot Back [N-011M Bars Mk2] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+SPO-15 Beryoza [L-006] - (Zhuk-27, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-27 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,Su-30MKI Flanker H - 2006, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2006, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,Su-30MKI Flanker H - 2016, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2016, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"Su-30MKI Flanker H - 2022, Brahmos-A, Astra Mk1, I-Derby ER", Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2022, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+PJ-10 BrahMos-A - -  (Air-Launched) Guided Weapon -  Land Max: 800.1 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+"
+印度,Su-30MKI Mk2 Flanker H - 2016, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2016, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+"
+印度,Su-30MKI Mk2 Flanker H - 2018, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2018, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+Griffin LGB [Mk82] - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [Mk84] - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+KH-29L - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"Su-30MKI Mk2 Flanker H - 2022, Brahmos-A, Astra Mk1, I-Derby ER", Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2022, 2x AL-37FU,"OLS-30 [IRST] - (Izdeliye 52Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+Tarang Mk.2 - (India, Su-30MKI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Slot Back [N-011M Bars Mk3] - (Zhuk-27, Su-30MKI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+OLS-30 [Laser Rangefinder] - (Zhuk-27, Su-30MKI) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ EL/L-8222 ASSP DECM Pod - -   Sensor Pod -  
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AA-12 Adder A [R-77, RVV-AE] - -  (1994, Izdeliye 170) Guided Weapon -  Air Max: 80 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+PJ-10 BrahMos-A - -  (Air-Launched) Guided Weapon -  Land Max: 800.1 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ KAB-1500Kr TV/EO - -  (1996) Guided Weapon -  Surface Max: 12 km. Land Max: 12 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ AS-17 Krypton C [Kh-31P, ARM] - -   Guided Weapon -  Surface Max: 111.1 km. Land Max: 111.1 km. 
+Griffin LGB [Mk82] - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+Litening III Pod [FLIR + LRMTS, 40k ft] - -   Sensor Pod -  
+Griffin LGB [Mk84] - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+KH-29L - -  (India, 2003) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Astra Mk1 - -  (2019, India) Guided Weapon -  Air Max: 100 km. 
+I-Derby ER - -   Guided Weapon -  Air Max: 101.9 km. 
+"
+印度,Tu-142MK-E Bear F Mod 3 - 1989, Maritime Patrol Aircraft (MPA),11,250,470,53.1,12.2,49.5,91800,15000,155000,1989, 4x NK-12MA,"Wet Eye [Korshun-K] -  Radar -  Radar, Surface Search, Medium-Range Max Range: 277.8 km
+MAD [MMS-106 Ladoga] - (Tu-142MK) MAD -  MAD Max Range: 1.9 km
+ELINT [Kvadrat-2] - (Il-20M, Tu-95RT, Fine Analysis) ESM -  ELINT Max Range: 926 km
+Box Tail [PRS-4 Krypton] - (Il-20M, Tu-95RT, Fine Analysis) Radar -  TWR, Tail Warning Radar & Tail Gun Director Max Range: 18.5 km
+DECM [Sayany-M] - (Tu-142) ECM -  DECM, Defensive ECM Max Range: 0 km
+SPO-10 Sirena-3M - (Tu-142) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic Tail Gun Director [TV Camera] - (2nd Gen) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+","APR-2 Orlan-M - -  (1982, Aircraft & Helos) Torpedo -  Subsurface Max: 0.9 km. 
+AT-3 [UMGT-1 Orlan, NATO E40-79A] - -  (1982) Torpedo -  Subsurface Max: 1.9 km. 
+RGB-75 [Basic Search, Passive Omni] - -  (Korshun System, 150m, 5hr, Primary Type, LOFAR) Sonobuoy -  
+RGB-15 [Refined Search, Passive Omni] - -  (Korshun System, 20/150/400m, 2hr, Straight/Curved Barrier) Sonobuoy -  
+RGB-25 [Track, Passive Directional] - -  (Korshun System, 20/150m, 45min) Sonobuoy -  
+RGB-55A [Track, Active/Passive] - -  (Korshun System, 20/200m, 2hr) Sonobuoy -  
+"
+印度,Tu-142MK-E Bear F Mod 3 - 2011, Maritime Patrol Aircraft (MPA),11,250,470,53.1,12.2,49.5,91800,15000,155000,2011, 4x NK-12MA,"EL/M-2022A(V)3 -  Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+MAD [MMS-106 Ladoga] - (Tu-142MK) MAD -  MAD Max Range: 1.9 km
+Box Tail [PRS-4 Krypton] - (Tu-142MK) Radar -  TWR, Tail Warning Radar & Tail Gun Director Max Range: 18.5 km
+Generic Tail Gun Director [TV Camera] - (2nd Gen) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic ESM [Advanced] - (1990s, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Generic RWR - (1990s, Precise Emitter ID) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic COMINT - (1970s, 300Hz-300KHz) ESM -  COMINT Max Range: 926 km
+Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance & Periscope Search) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+","APR-2 Orlan-M - -  (1982, Aircraft & Helos) Torpedo -  Subsurface Max: 0.9 km. 
+AT-3 [UMGT-1 Orlan, NATO E40-79A] - -  (1982) Torpedo -  Subsurface Max: 1.9 km. 
+RGB-75 [Basic Search, Passive Omni] - -  (Korshun System, 150m, 5hr, Primary Type, LOFAR) Sonobuoy -  
+RGB-15 [Refined Search, Passive Omni] - -  (Korshun System, 20/150/400m, 2hr, Straight/Curved Barrier) Sonobuoy -  
+RGB-25 [Track, Passive Directional] - -  (Korshun System, 20/150m, 45min) Sonobuoy -  
+RGB-55A [Track, Active/Passive] - -  (Korshun System, 20/200m, 2hr) Sonobuoy -  
+"

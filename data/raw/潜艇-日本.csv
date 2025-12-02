@@ -1,0 +1,266 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+日本,"OZZ-5 UUV - 2022, Mine Search/Classification Vehicle", UUV - Unmanned Underwater Vehicle,0,7,200,4,0.5,0.5,1, Batteries,2022,"SAMDIS - (OOZ-5 UUV, HF High-Resolution Mine-Hunting Sonar) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.7 km
+OOZ-5 LF Sonar - (OOZ-5 UUV, LF High-Resolution Mine-Hunting Sonar) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.7 km
+",
+日本,"PAP 104 Mk5 ROV - 1999, Sugashima Class, Mine Hunting/Killing Vehicle", ROV - Remotely Operated Vehicle,0,6,300,2.7,1.2,1.2,1, Batteries,1999,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Mechanical Cable Cutter Mine Sweep - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+",
+日本,"Remus 600 UUV - 2014, Mine Hunting/Killing Vehicle", UUV - Unmanned Underwater Vehicle,0,6,600,4.3,0.7,0.324,0, Batteries,2014,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+SSAM - (Submarine, 3rd Gen, Mine Reconnaissance) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 1.1 km
+",
+日本,"S-10 ROV - 2008, Enoshima + Hirashima Class, Mine Neutralisation Vehicle", ROV - Remotely Operated Vehicle,0,6,200,3,1.5,1.5,1, Electric Cable,2008,"Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Moored Mine Cable Cutter - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Moored Mine Cable Cutter -  Mine Neutralization, Moored Mine Cable Cutter Max Range: 0 km
+Generic Explosive Charge Mine Disposal - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+",
+日本,"S-4 ROV - 1979, Hatsushima Class, Mine Neutralisation Vehicle", ROV - Remotely Operated Vehicle,0,6,200,3,1,1,1, Electric Cable,1979,"Generic LLTV - (Submarine, 1st Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Moored Mine Cable Cutter - (Submarine, 1st Gen, Mine Reconnaissance) Mine Neutralization, Moored Mine Cable Cutter -  Mine Neutralization, Moored Mine Cable Cutter Max Range: 0 km
+Generic Explosive Charge Mine Disposal - (Submarine, 1st Gen, Mine Reconnaissance) Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+",
+日本,"S-7 ROV - 1993, Yaeyama Class, Mine Neutralisation Vehicle", ROV - Remotely Operated Vehicle,0,6,200,2.8,1.5,1.5,1, Electric Cable,1993,"Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Moored Mine Cable Cutter - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Moored Mine Cable Cutter -  Mine Neutralization, Moored Mine Cable Cutter Max Range: 0 km
+Generic Explosive Charge Mine Disposal - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+",
+日本,"S-7-1 ROV - 1991, Uwajima Class, Mine Neutralisation Vehicle", ROV - Remotely Operated Vehicle,0,6,200,2.8,1.5,1.5,1, Electric Cable,1991,"Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Moored Mine Cable Cutter - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Moored Mine Cable Cutter -  Mine Neutralization, Moored Mine Cable Cutter Max Range: 0 km
+Generic Explosive Charge Mine Disposal - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+",
+日本,"S-8 [AN/SLQ-48 MNV] ROV - 1993, Yaeyama Class, Mine Neutralisation Vehicle", ROV - Remotely Operated Vehicle,0,10,250,3.8,0.9,0.9,1, Electric Cable,1993,"Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+AN/SLQ-48 MNV - (High-Resolution Mine-Hunting Sonar) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.9 km
+Generic Moored Mine Cable Cutter - (High-Resolution Mine-Hunting Sonar) Mine Neutralization, Moored Mine Cable Cutter -  Mine Neutralization, Moored Mine Cable Cutter Max Range: 0 km
+Generic Explosive Charge Mine Disposal - (High-Resolution Mine-Hunting Sonar) Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+",
+日本,"SS 501 Soryu - 2009, Project S131, Harpoon IC", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,2900, 4x Kawasaki Kockums V4-275R Stirling AIP,2009,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQQ-7 TASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-7 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6F -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-7 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 501 Soryu - 2018, Harpoon II", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,2900, 4x Kawasaki Kockums V4-275R Stirling AIP,2018,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQQ-7 TASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-7 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6F -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-7 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 508 Sekiryu [Soryu Class] - 2017, TCM, Harpoon IC", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,2900, 4x Kawasaki Kockums V4-275R Stirling AIP,2017,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQQ-7 TASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-7 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6F -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-7 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 508 Sekiryu [Soryu Class] - 2018, TCM, Harpoon II", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,2900, 4x Kawasaki Kockums V4-275R Stirling AIP,2018,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQQ-7 TASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-7 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6F -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-7 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 511 Oryu [Soryu Class] - 2020, Lithium-Ion Batteries", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,2900, Electric Motor,2020,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQQ-7 TASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-7 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6F -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-7 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 513 Taigei - 2022, Planned Conversion to Test Submarine", SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,3000, Electric Motor,2022,"CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+J/ZPS-6H - (1x/2x Zoom) Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-8 Bow - (1x/2x Zoom) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZQQ-8 Flank Array - (1x/2x Zoom) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+J/ZQQ-8 TASS - (1x/2x Zoom) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+Generic Acoustic Intercept - (1x/2x Zoom) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+J/ZLR-7 - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+"," UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 18 [G-RX6] - -  (2022) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,SS 514 Hakugei [Taigei Class] - 2023, SSK - Hunter-Killer Submarine ,65,20,280,84,9.1,8.5,3000, Electric Motor,2023,"CM010 TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+CM010 LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+CM010 QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+J/ZPS-6H - (1x/2x Zoom) Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-8 Bow - (1x/2x Zoom) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZQQ-8 Flank Array - (1x/2x Zoom) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+J/ZQQ-8 TASS - (1x/2x Zoom) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+Generic Acoustic Intercept - (1x/2x Zoom) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+J/ZLR-7 - (1x/2x Zoom) ESM -  ELINT Max Range: 926 km
+"," UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 18 [G-RX6] - -  (2022) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,"SS 566 Uzushio - 1975, Project S118", SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1975,"J/ZPS-4 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/ZQQ-1 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 5.6 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1970s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+Type 55 - -  (Japan, Mk37 Mod 0-N, 10nm, Anti-Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+"
+日本,"SS 568 Isoshio - 1973, Project S119", SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1973,"J/ZPS-4 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/ZQQ-2 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 5.6 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1970s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+Type 55 - -  (Japan, Mk37 Mod 0-N, 10nm, Anti-Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+"
+日本,SS 571 Takashio - 1986, SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1986,"AN/SQS-36(J) - (For Japan) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 11.1 km
+J/ZPS-4 - (For Japan) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/ZQQ-3 - (For Japan) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+Generic Acoustic Intercept - (For Japan) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+Type 80 [G-11] - -  (1986, Anti-Submarine) Torpedo -  Subsurface Max: 9.3 km. 
+"
+日本,"SS 571 Takashio - 1976, Project S119A", SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1976,"AN/SQS-36(J) - (For Japan) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 11.1 km
+J/ZPS-4 - (For Japan) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/ZQQ-3 - (For Japan) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+Generic Acoustic Intercept - (For Japan) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1970s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+Type 55 - -  (Japan, Mk37 Mod 0-N, 10nm, Anti-Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+"
+日本,SS 573 Yushio - 1991, SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1991,"J/ZQQ-5B Bow - (ZQQ-6 suite w ZQR-1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6 - (ZQQ-6 suite w ZQR-1) Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+Generic Acoustic Intercept - (WLR-6?) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+AN/BQR-15A - (Ohio, Thin-Line) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1990s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,SS 573 Yushio - 1986, SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1986,"J/ZQQ-4 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+J/ZPS-6 -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+Generic Acoustic Intercept - (WLR-6?) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 80 [G-11] - -  (1986, Anti-Submarine) Torpedo -  Subsurface Max: 9.3 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+"
+日本,SS 573 Yushio - 1980, SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1980,"J/ZQQ-4 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+J/ZPS-6 -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+Generic Acoustic Intercept - (WLR-6?) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+Type 55 - -  (Japan, Mk37 Mod 0-N, 10nm, Anti-Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+"
+日本,SS 573 Yushio - 1988, SSK - Hunter-Killer Submarine ,80,20,200,72,9.9,7.5,1850, Electric Motors,1988,"J/ZQQ-4 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+J/ZPS-6 -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+Generic Acoustic Intercept - (WLR-6?) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+AN/BQR-15A - (Ohio, Thin-Line) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 80 [G-11] - -  (1986, Anti-Submarine) Torpedo -  Subsurface Max: 9.3 km. 
+Type 72 - -  (Japan, 1972, No Info!) Torpedo -  Surface Max: 9.3 km. 
+"
+日本,"SS 583 Harushio - 1991, Project S126/S129", SSK - Hunter-Killer Submarine ,74,20,280,77,10,7.7,2450, Electric Motors,1991,"J/ZQR-1 [AN/BQR-15A] -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-5B Bow - (ZQQ-6 suite w ZQR-1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6 - (ZQQ-6 suite w ZQR-1) Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+J/ZQQ-5B Flank Array - (ZQQ-6 suite) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept - (ZQQ-6 suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1990s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 583 Harushio - 2018, Project S126/S129, Planned Upgrade, Cancelled", SSK - Hunter-Killer Submarine ,74,20,280,77,10,7.7,2450, Electric Motors,2018,"J/ZQR-1 [AN/BQR-15A] -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-5B Bow - (ZQQ-6 suite w ZQR-1) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6 - (ZQQ-6 suite w ZQR-1) Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZLR-3 - (WLR-6?) ESM -  ELINT Max Range: 926 km
+J/ZQQ-5B Flank Array - (ZQQ-6 suite) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept - (ZQQ-6 suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Generic Submarine Periscope, Optical - (2010s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1990s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 590 Oyashio - 1998, Project S130", SSK - Hunter-Killer Submarine ,70,20,280,81.7,8.9,7.4,2750, 2x Toshiba Electric Motors,1998,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQR-1 [AN/BQR-15A] -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-6 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6 -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-6 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+日本,"SS 590 Oyashio - 2018, Project S130", SSK - Hunter-Killer Submarine ,70,20,280,81.7,8.9,7.4,2750, 2x Toshiba Electric Motors,2018,"J/ZLR-7 -  ESM -  ELINT Max Range: 926 km
+J/ZQR-1 [AN/BQR-15A] -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 129.6 km
+J/ZQQ-6 Bow -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search & Track Max Range: 74.1 km
+J/ZPS-6 -  Radar -  Radar, Surface Search & Navigation Max Range: 111.1 km
+J/ZQQ-6 Flank Array -  Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Acoustic Intercept -  Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (2010s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","ZLQ-2B - -  (Acoustic Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Type 89 [G-12] - -  (1991, 24nm, Dual-Use, Ex-G-RX2) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"

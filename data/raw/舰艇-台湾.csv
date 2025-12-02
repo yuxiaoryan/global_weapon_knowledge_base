@@ -1,0 +1,514 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),长度(m),宽度(m),吃水(m),满载排水量(t),排水量(t),操作者,推进系统,服役时间,传感器/电子战系统,武器/搭载
+台湾,"1101 Cheng Kung [Perry Class, Kuang Hua I] - 1993", FFG - Guided Missile Frigate,176,33,138.1,13.5,7.5,4100,3500, Navy," 2x General Electric LM-2500 Gas Turbines, COGAG",1993,"AN/SPG-60 STIR [Mk86 FCS, Radar] - (SM-1MR, Mk92 Mod 2/6) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 88.9 km
+AN/SLQ-32(V)4 [ECM] - (Group) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/SLQ-32(V)4 [ESM] - (Group) ESM -  ELINT Max Range: 926 km
+AN/SPS-55 - (Group) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+AN/SPS-49(V)5 NTU - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 463 km
+DSQS-21C [CSU 83] - (FFL, Assoc w ASO 84) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Mk92 Mod 6 CAS - (GFCS, WM.28, CORT) Radar -  Radar, FCR, Weapon Director Max Range: 237.1 km
+"," Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+RIM-66E SM-1MR Blk VI - -  (1986) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+40mm/70 Single Breda Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,"1101 Cheng Kung [Perry Class, Kuang Hua I] - 2009, Hsiung Feng III Upgr", FFG - Guided Missile Frigate,176,33,138.1,13.5,7.5,4100,3500, Navy," 2x General Electric LM-2500 Gas Turbines, COGAG",2009,"AN/SPG-60 STIR [Mk86 FCS, Radar] - (SM-1MR, Mk92 Mod 2/6) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 88.9 km
+AN/SLQ-32(V)4 [ECM] - (Group) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/SLQ-32(V)4 [ESM] - (Group) ESM -  ELINT Max Range: 926 km
+AN/SPS-55 - (Group) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+AN/SPS-49(V)5 NTU - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 463 km
+DSQS-21C [CSU 83] - (FFL, Assoc w ASO 84) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Mk92 Mod 6 CAS - (GFCS, WM.28, CORT) Radar -  Radar, FCR, Weapon Director Max Range: 237.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+RIM-66E6 SM-1MR Blk VIB - -  (1994) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+40mm/70 Single Breda Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ AN/SLQ-25A Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,"1101 Cheng Kung [Perry Class, Kuang Hua I] - 2001", FFG - Guided Missile Frigate,176,33,138.1,13.5,7.5,4100,3500, Navy," 2x General Electric LM-2500 Gas Turbines, COGAG",2001,"AN/SPG-60 STIR [Mk86 FCS, Radar] - (SM-1MR, Mk92 Mod 2/6) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 88.9 km
+AN/SLQ-32(V)4 [ECM] - (Group) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/SLQ-32(V)4 [ESM] - (Group) ESM -  ELINT Max Range: 926 km
+AN/SPS-55 - (Group) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+AN/SPS-49(V)5 NTU - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 463 km
+DSQS-21C [CSU 83] - (FFL, Assoc w ASO 84) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+Mk92 Mod 6 CAS - (GFCS, WM.28, CORT) Radar -  Radar, FCR, Weapon Director Max Range: 237.1 km
+"," Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+RIM-66E6 SM-1MR Blk VIB - -  (1994) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+40mm/70 Single Breda Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ AN/SLQ-25A Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,"1306 Yung Feng [MWW50] - 1995, 4x, Ex German Explorer class, 1x Pinguin A1, 1x Pinguin B3", MSO - Ocean Minesweeper ,45,14,49.9,10.8,2.8,558,465, Navy, 2x Waukesha Diesels,1995,"Decca - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+TSM 2022 - (Generic) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.9 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic & Acoustic Mine Sweep - (80m depth) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,"1306 Yung Feng [MWW50] - 1998, 4x, Ex German Explorer class, 1x Pinguin A1, 1x Pinguin B3", MSO - Ocean Minesweeper ,45,14,49.9,10.8,2.8,558,465, Navy, 2x Waukesha Diesels,1998,"Decca - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+TSM 2022 - (Generic) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.9 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic & Acoustic Mine Sweep - (80m depth) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm Single Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,"1306 Yung Yang [Aggressive] - 1995, 4x, Ex US", MSO - Ocean Minesweeper ,77,14,52.7,10.7,4,0,750, Navy, 2x Waukesha Diesels,1995,"AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SQQ-14 - (1961) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Reconnaissance Max Range: 0.4 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic & Acoustic Mine Sweep - (80m depth) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,"1310 Yung Jin [Osprey] - 2010, 2x, Ex US", MHC - Coastal Minehunter ,53,15,57.3,11,2.9,904,895, Navy, 2x Isotta Franschini ID 36 SS 8V AM Diesels,2010,"AN/SQQ-32(V)3 -  VDS, Active Only Sonar -  VDS, Active-Only Mine Hunting Variable Depth Sonar [Detection & Classification] Max Range: 1.1 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic & Acoustic Mine Sweep - (80m depth) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,1401 Yu Shan - 2022, LPD - Amphibious Transport Dock Vessel,100,21,152.98,23.01,6,0,10600, Navy, 4x Diesels,2022,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+CS/MPQ-90 Bee Eye - (25nm) Radar -  Radar, Air Search, 3D Short-Range Max Range: 55.6 km
+LSEOS Mk II [EO] - (Group, TMEO, Combat Direction Center Integration) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+LSEOS Mk II [IR] - (Group, TMEO, Combat Direction Center Integration) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+LSEOS Mk II [Laser Rangefinder] - (Group, TMEO, Combat Direction Center Integration) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ 20mm/85 Mk15 Phalanx Blk 1A Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+TC-2N [Tien Chien II] - -  (2014, Sky Sword II, Naval) Guided Weapon -  Air Max: 55.6 km. 
+"
+台湾,1801 Keelung [Kidd] - 2006, DDG - Guided Missile Destroyer,363,32,171.6,16.8,8.8,9785,8000, Navy," 4x General Electric LM-2500 Gas Turbines, COGAG",2006,"AN/SLQ-32(V)5 Sidekick [ECM] - (Group, 1989) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/SLQ-32(V)5 [ESM] - (Group, 1989) ESM -  ELINT Max Range: 926 km
+AN/SPQ-9 [Mk86 GFCS] - (Group, 1989) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+AN/SPS-64(V)1 [RM 1220 6X] - (20kW, USCG, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+AN/SPS-55 - (20kW, USCG, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+AN/SPS-49(V)5 NTU - (20kW, USCG, 1x antenna) Radar -  Radar, Air Search, 2D Long-Range Max Range: 463 km
+AN/SPS-48E NTU - (1988) Radar -  Radar, Air Search, 3D Long-Range Max Range: 407.4 km
+AN/SQS-53D - (2000, Upgraded AN/SQS-53A) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-60 STIR [Mk86 GFCS, Radar] - (Gun-Only) Radar -  Radar, FCR, Weapon Director Max Range: 88.9 km
+Mk1 Mod 2 ROS - (Gun-Only) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+AN/SPG-51D [Mk74 Mod 13 FC, Radar] - (Group, Missile) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPG-51D [Mk74 Mod 13 FC, LLTV] - (Group, Missile) Visual -  LLTV, Target Tracking and Identification Max Range: 185.2 km
+"," 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 WP - -  (USN) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+RIM-66K-2 SM-2MR Blk IIIA - -  (1994, Tartar RL) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,"1801 Keelung [Kidd] - 2009, Hsiung Feng III Upgr", DDG - Guided Missile Destroyer,363,32,171.6,16.8,8.8,9785,8000, Navy," 4x General Electric LM-2500 Gas Turbines, COGAG",2009,"AN/SLQ-32(V)5 Sidekick [ECM] - (Group, 1989) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/SLQ-32(V)5 [ESM] - (Group, 1989) ESM -  ELINT Max Range: 926 km
+AN/SPQ-9 [Mk86 GFCS] - (Group, 1989) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+AN/SPS-64(V)1 [RM 1220 6X] - (20kW, USCG, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+AN/SPS-55 - (20kW, USCG, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+AN/SPS-49(V)5 NTU - (20kW, USCG, 1x antenna) Radar -  Radar, Air Search, 2D Long-Range Max Range: 463 km
+AN/SPS-48E NTU - (1988) Radar -  Radar, Air Search, 3D Long-Range Max Range: 407.4 km
+AN/SQS-53D - (2000, Upgraded AN/SQS-53A) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-60 STIR [Mk86 GFCS, Radar] - (Gun-Only) Radar -  Radar, FCR, Weapon Director Max Range: 88.9 km
+Mk1 Mod 2 ROS - (Gun-Only) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+AN/SPG-51D [Mk74 Mod 13 FC, Radar] - (Group, Missile) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPG-51D [Mk74 Mod 13 FC, LLTV] - (Group, Missile) Visual -  LLTV, Target Tracking and Identification Max Range: 185.2 km
+"," 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 WP - -  (USN) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+RIM-66K-2 SM-2MR Blk IIIA - -  (1994, Tartar RL) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,193 Shui Hai [Anchorage] - 1999, LSD - Dock Landing Ship ,374,22,169,26,6.1,14225,10000, Navy," 2x Boilers, 2x Steam Turbines",1999,"AN/SLQ-32(V)1 [RWR] - (Group, 1980) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/SPS-10B - (Group, 1980) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-40 - (1963) Radar -  Radar, Air Search, 2D Long-Range Max Range: 407.4 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+台湾,"232 Chung Ho [Newport] - 1998, 2x", LST - Tank Landing Ship,231,20,159.2,21.2,5.8,8770,8000, Navy, 6x Alco 16-251 Diesels,1998,"AN/SPS-10F -  Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Mk51 - (20kW, USN, 1x antenna) Visual -  Visual, Optical Sight Max Range: 27.8 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+台湾,524 Yuen Feng - 1983, AP - Personnel Transport Ship,61,21,101.8,16.5,4.6,4600,3040, Navy, 2x Diesels,1983,"Decca - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+RIM-72H Sea Chaparral - -  (1982, Naval Export MIM-72F) Guided Weapon -  Air Max: 8.3 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,530 Wu Yi - 1991, AOE - Fast Combat Support Ship ,164,20,162,22,8.6,0,17000, Navy, 2x Mitsubishi-M.A.N. Diesels,1991,"CS/UPS-60X [LN-66] -  Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+","20mm/70 Oerlikon Mk7 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+RIM-72H Sea Chaparral - -  (1982, Naval Export MIM-72F) Guided Weapon -  Air Max: 8.3 km. 
+"
+台湾,"601 Lung Chiang [PSMM Mk5 Mod] - 1978, PGG 581", PGM - Missile Gunboat,38,36,50.2,7.3,1.7,270,240, Navy," 3x General Motors 12 V-149 T1 Diesels, 3x TF40A Gas Turbines, CODOG",1978,"AN/SPS-58C - (BPDMS, MPDR-45, AN/SPS-65) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 64.8 km
+HR-76 - (H-930 Mod 2 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+HC-75 - (South Korea, Navigation) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Kollmorgen Mk35 - (Surface Only, Gabriel I/II Director) Visual -  Visual, Optical Sight Max Range: 46.3 km
+"," Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+LRCR Chaff - -  (179mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+台湾,"601 Lung Chiang [PSMM Mk5 Mod] - 1990, PGG 581", PGM - Missile Gunboat,38,36,50.2,7.3,1.7,270,240, Navy," 3x General Motors 12 V-149 T1 Diesels, 3x TF40A Gas Turbines, CODOG",1990,"AN/SPS-58C - (BPDMS, MPDR-45, AN/SPS-65) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 64.8 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+HR-76 - (H-930 Mod 2 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+HC-75 - (South Korea, Navigation) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Kollmorgen Mk35 - (Surface Only, Gabriel I/II Director) Visual -  Visual, Optical Sight Max Range: 46.3 km
+"," Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+台湾,"603 Jing Chiang [Kuang Hua III] - 1995, 1x Prototype", PGM - Missile Gunboat,32,25,61.4,9.5,2.9,680,500, Navy, 2x MTU 16V 1163 TB93 Diesels,1995,"CS/UPS-60X [LN-66] -  Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+CS/SPG-21A - (Hsiung Feng I FC) Radar -  Radar, Target Indicator, Surf-to-Surf Max Range: 37 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SS247 - (Norway) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 5.6 km
+Sea-Eye FLIR - (Norway) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Kollmorgen Mk35 - (Surface Only, Gabriel I/II Director) Visual -  Visual, Optical Sight Max Range: 46.3 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,"603 Jing Chiang [Kuang Hua III] - 2014, 1x Prototype", PGM - Missile Gunboat,32,25,61.4,9.5,2.9,680,500, Navy, 2x MTU 16V 1163 TB93 Diesels,2014,"CS/UPS-60X [LN-66] -  Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SS247 - (Norway) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 5.6 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, FCR, Weapon Director Max Range: 14.8 km
+CS/SPG-6N [TV Camera] - (Group, similar to CS/MPQ-561) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CS/SPG-6N [IR] - (Group, similar to CS/MPQ-561) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CS/SPG-6N [Laser Rangefinder] - (Group, similar to CS/MPQ-561) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 74.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+"
+台湾,"605 Dang Chiang [Kuang Hua III, Hsiung Feng II Mod] - 2006, 11x Production, 605/606/607/608", PGM - Missile Gunboat,32,25,61.4,9.5,2.9,680,500, Navy, 2x MTU 16V 1163 TB93 Diesels,2006,"Bridgemaster [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+LSEOS Mk II [EO] - (Group, TMEO, Combat Direction Center Integration) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+LSEOS Mk II [IR] - (Group, TMEO, Combat Direction Center Integration) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+LSEOS Mk II [Laser Rangefinder] - (Group, TMEO, Combat Direction Center Integration) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+SS247 - (Norway) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 5.6 km
+W-160 - (Norway) Radar -  Radar, Air & Surface Search, 3D Short-Range Max Range: 74.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+"
+台湾,"605 Dang Chiang [Kuang Hua III, Hsiung Feng III Mod] - 2011, 11x Production, 609-617", PGM - Missile Gunboat,32,25,61.4,9.5,2.9,680,500, Navy, 2x MTU 16V 1163 TB93 Diesels,2011,"Bridgemaster [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SS247 - (Norway) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 5.6 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, FCR, Weapon Director Max Range: 14.8 km
+CS/SPG-6N [TV Camera] - (Group, similar to CS/MPQ-561) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CS/SPG-6N [IR] - (Group, similar to CS/MPQ-561) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CS/SPG-6N [Laser Rangefinder] - (Group, similar to CS/MPQ-561) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 74.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+"
+台湾,"605 Dang Chiang [Kuang Hua III] - 2000, 11x Production", PB - Patrol Boat,32,25,61.4,9.5,2.9,680,500, Navy, 2x MTU 16V 1163 TB93 Diesels,2000,"Bridgemaster [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Scanter 009 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+LSEOS Mk II [EO] - (Group, TMEO, Combat Direction Center Integration) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+LSEOS Mk II [IR] - (Group, TMEO, Combat Direction Center Integration) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+LSEOS Mk II [Laser Rangefinder] - (Group, TMEO, Combat Direction Center Integration) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+SS247 - (Norway) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 5.6 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+"
+台湾,"912 Chien Yang [Gearing FRAM I, Wu Chin III] - 1990", DDG - Guided Missile Destroyer,274,30,119.2,12.5,5.7,3460,2615, Navy," 4x Boilers, 2x General Electric Steam Turbines",1990,"W-160 -  Radar -  Radar, Air & Surface Search, 3D Short-Range Max Range: 74.1 km
+DA.08/1 - (Single Beam, PFN 513, AN/SPQ-50) Radar -  Radar, Air & Surface Search, 2D Medium-Range Max Range: 185.2 km
+AN/SQS-23 [DE 1191 Upgrade] - (Single Beam, PFN 513, AN/SPQ-50) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Attack Max Range: 37 km
+AN/SPS-10B - (Single Beam, PFN 513, AN/SPQ-50) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+Chang Feng III [ESM] - (Wu Chin III, AR-680) ESM -  ELINT Max Range: 926 km
+Chang Feng III [ECM] - (Wu Chin III, Protector, MEWS, SLQ-31) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+STIR 180 [Radar] - (SM-1) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 59.3 km
+LIOD Mk.1 [Optronic] - (Group) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+"," RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+T Mk 6 Fanfare - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 2] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+"
+台湾,"915 Han Yang [Gearing FRAM I, Wu Chin II] - 1977", DDG - Guided Missile Destroyer,274,30,119.2,12.5,5.7,3460,2615, Navy," 4x Boilers, 2x General Electric Steam Turbines",1977,"AN/WLR-1 - (Generic) ESM -  ELINT Max Range: 926 km
+RTN-10X (Orion 10X) + RTN-12 Sirio CW - (1973, MFCS) Radar -  Radar Illuminator, Medium-Range Max Range: 37 km
+HR-76 - (H-930 Mod 2 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+AN/SQS-23D TRAM - (H-930 Mod 2 GFCS) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Attack Max Range: 37 km
+Mk25 - (Mk37 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 18.5 km
+AN/SPS-10B - (Mk37 GFCS) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-40 - (1963) Radar -  Radar, Air Search, 2D Long-Range Max Range: 407.4 km
+Galileo OG R7 - (1963) Visual -  Visual, Weapon Director TV Camera Max Range: 129.6 km
+AN/ULQ-6B - (1970) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+","T Mk 6 Fanfare - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+ Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm/38 Twin AA-VT Burst [Anti-Aircraft Common, 2 rnds] - -  (USN, Anti-Aircraft Frag) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+127mm/38 Twin HE-PD Burst [HiCap, 2 rnds] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+ RIM-72C Sea Chaparral - -  (Naval MIM-72C) Guided Weapon -  Air Max: 8.3 km. 
+Mk46 LWT Mod 2 - -  (1972) Torpedo -  Subsurface Max: 5.6 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,"915 Han Yang [Gearing FRAM I, Wu Chin II] - 1985", DDG - Guided Missile Destroyer,274,30,119.2,12.5,5.7,3460,2615, Navy," 4x Boilers, 2x General Electric Steam Turbines",1985,"AN/WLR-1 - (Generic) ESM -  ELINT Max Range: 926 km
+RTN-10X (Orion 10X) + RTN-12 Sirio CW - (1973, MFCS) Radar -  Radar Illuminator, Medium-Range Max Range: 37 km
+HR-76 - (H-930 Mod 2 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+AN/SQS-23D TRAM - (H-930 Mod 2 GFCS) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Attack Max Range: 37 km
+Mk25 - (Mk37 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 18.5 km
+AN/SPS-10B - (Mk37 GFCS) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-40 - (1963) Radar -  Radar, Air Search, 2D Long-Range Max Range: 407.4 km
+Galileo OG R7 - (1963) Visual -  Visual, Weapon Director TV Camera Max Range: 129.6 km
+AN/ULQ-6B - (1970) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+","T Mk 6 Fanfare - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+ Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm/38 Twin AA-VT Burst [Anti-Aircraft Common, 2 rnds] - -  (USN, Anti-Aircraft Frag) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+127mm/38 Twin HE-PD Burst [HiCap, 2 rnds] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+RIM-72H Sea Chaparral - -  (1982, Naval Export MIM-72F) Guided Weapon -  Air Max: 8.3 km. 
+Mk46 LWT Mod 2 - -  (1972) Torpedo -  Subsurface Max: 5.6 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,"932 Chi Yang [Knox, Wu Chin III AAW] - 2005", FF - Frigate,285,27,133.5,14.4,7.6,4260,3800, Navy," 2x Combustion Engineering V2M Boilers, 1x Westinghouse Steam Turbine",2005,"STIR 180 [Radar] - (SM-1) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 59.3 km
+STIR 180 [IR Camera] - (SM-1) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+STIR 180 [TV Camera] - (SM-1) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 185.2 km
+AN/SQS-26CX - (1969, California, Knox) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 64.8 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+DA.08/2 - (Dual Beam, PFN 513, AN/SPQ-50) Radar -  Radar, Air & Surface Search, 2D Medium-Range Max Range: 185.2 km
+AN/SPG-53F [Mk68 GFCS, Radar] - (Group) Radar -  Radar, FCR, Weapon Director Max Range: 111.1 km
+AN/SPG-53F [Mk68 GFCS, Visual] - (Group) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SLQ-32(V)2 [ESM] - (Group, 1983) ESM -  ELINT Max Range: 926 km
+AN/SPS-67(V)1 - (1982) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+"," RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+"
+台湾,932 Chi Yang [Knox] - 1995, FF - Frigate,285,27,133.5,14.4,7.6,4260,3800, Navy," 2x Combustion Engineering V2M Boilers, 1x Westinghouse Steam Turbine",1995,"AN/SQS-26CX - (1969, California, Knox) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 64.8 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+AN/SPS-40B - (20kW, USN, 1x antenna) Radar -  Radar, Air Search, 2D Long-Range Max Range: 407.4 km
+AN/SPG-53F [Mk68 GFCS, Radar] - (Group) Radar -  Radar, FCR, Weapon Director Max Range: 111.1 km
+AN/SPG-53F [Mk68 GFCS, Visual] - (Group) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SLQ-32(V)2 [ESM] - (Group, 1983) ESM -  ELINT Max Range: 926 km
+AN/SPS-10F - (Group, 1983) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+","Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+"
+台湾,AOE 532 Panshih - 2015, AOE - Fast Combat Support Ship ,165,22,196,25.2,8.6,20859,15000, Navy, 2x Diesels,2015,"CS/UPS-60X [LN-66] -  Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+","20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+TC-1 [Tien Chien I] - -  (2012, Sky Sword I, Ground Launched, Antelope) Guided Weapon -  Air Max: 18.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,CG 601 Anping - 2020, OPV - Offshore Patrol Vessel,34,44,65.4,14.8,2.1,0,700, Coast Guard, 2x Diesels,2020,"Bridgemaster II [F-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bridgemaster II [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Sea Guard [Chen Hai] 70mm Rocket - -   Guided Weapon -  Surface Max: 10 km. Land Max: 10 km. 
+20mm Single Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+台湾,"CG 601 Anping - 2020, Wartime Armament", OPV - Offshore Patrol Vessel,34,44,65.4,14.8,2.1,0,700, Coast Guard, 2x Diesels,2020,"Bridgemaster II [F-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bridgemaster II [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic LLTV - (3rd Gen, Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","Sea Guard [Chen Hai] 70mm Rocket - -   Guided Weapon -  Surface Max: 10 km. Land Max: 10 km. 
+20mm Single Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+"
+台湾,FABG 5 Hai Ou [Dvora] - 1978, PGM - Missile Gunboat,10,37,21.9,5.5,1.1,45,40, Navy, 2x Diesels,1978,"R76C5 - (HR76 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 46.3 km
+CS/UPS-60X [LN-66] - (HR76 GFCS) Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+Kollmorgen Model 985 [Lightweight Mk35 IH] - (Surface Only, Gabriel I/II Director) Visual -  Visual, Optical Sight Max Range: 46.3 km
+"," Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+LRCR Chaff - -  (179mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,FABG 5 Hai Ou [Dvora] - 1990, PGM - Missile Gunboat,10,37,21.9,5.5,1.1,45,40, Navy, 2x Diesels,1990,"R76C5 - (HR76 GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 46.3 km
+CS/UPS-60X [LN-66] - (HR76 GFCS) Radar -  Radar, Surface Search, Short-Range Max Range: 59.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Kollmorgen Model 985 [Lightweight Mk35 IH] - (Surface Only, Gabriel I/II Director) Visual -  Visual, Optical Sight Max Range: 46.3 km
+"," Hsiung Feng I [Gabriel II] - -   Guided Weapon -  Surface Max: 25.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+LRCR Chaff - -  (179mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,FACG 61 Kuang Hua VI - 2010, PCFG - Fast Guided Missile Patrol Craft,19,36,34.2,7.6,3,0,180, Navy, 3x Tognum 4000 Diesels,2010,"Decca - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+Kung Fen Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,FMLB 1 [Min Jiang Class] - 2020, ML - Minelayer ,30,14,41,8.8,1.7,0,347, Navy, 2x Diesels,2020,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Mine & Obstacle Avoidance - (Ship) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+","20mm Single Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mine [Floating, Contact Fuze] - -   Floating Mine -  
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+台湾,"PFG 1202 Kang Ding [La Fayette, Kuang Hua II] - 1997", FFG - Guided Missile Frigate,153,25,124.2,15.4,4.1,3600,3200, Navy," 4x SEMT-Pielstick 12 PA6 V280 STC, CODAD",1997,"TRS 3033 Triton S -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+ATAS(V)2 -  TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Decca 20V90 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+DRBV 26D Jupiter ER - (Jupiter 08) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ARBR 21 [DR 3000S2] - (Jupiter 08) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Najir [Optical] - (Group, 1995, Remote-Controlled) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+Najir [IR] - (Group, 1995, Remote-Controlled) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Najir [Laser Rangefinder] - (Group, 1995, Remote-Controlled) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+TRS 3204 Castor IIC [Radar] - (Crotale FCR) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 29.6 km
+TRAKIR [IR] - (Castor IIC) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+TRAKIR [TV Camera] - (Castor IIC) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 185.2 km
+TSM 2633 Spherion B Mk2 - (Castor IIC) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+DAGAIE Mk2 LIR Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+DAGAIE Mk2 LEM Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+RIM-72H Sea Chaparral - -  (1982, Naval Export MIM-72F) Guided Weapon -  Air Max: 8.3 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+"
+台湾,"PFG 1202 Kang Ding [La Fayette, Kuang Hua II] - 2022", FFG - Guided Missile Frigate,153,25,124.2,15.4,4.1,3600,3200, Navy," 4x SEMT-Pielstick 12 PA6 V280 STC, CODAD",2022,"Long Mountain - (Chang Shan, Sky Bow 3 MFR) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 1000.1 km
+ATAS(V)2 - (Chang Shan, Sky Bow 3 MFR) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Decca 20V90 - (Chang Shan, Sky Bow 3 MFR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+DRBV 26D Jupiter ER - (Jupiter 08) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ARBR 21 [DR 3000S2] - (Jupiter 08) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Najir [Optical] - (Group, 1995, Remote-Controlled) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+Najir [IR] - (Group, 1995, Remote-Controlled) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Najir [Laser Rangefinder] - (Group, 1995, Remote-Controlled) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+TRS 3204 Castor IIC [Radar] - (Crotale FCR) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 29.6 km
+TRAKIR [IR] - (Castor IIC) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+TRAKIR [TV Camera] - (Castor IIC) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 185.2 km
+TSM 2633 Spherion B Mk2 - (Castor IIC) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+DAGAIE Mk2 LIR Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+DAGAIE Mk2 LEM Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+Sea Bow III - -  (Taiwan, 2016, Hai Kung III) Guided Weapon -  Air Max: 203.7 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+"
+台湾,"PFG 1202 Kang Ding [La Fayette, Kuang Hua II] - 2023, Tien Chien II", FFG - Guided Missile Frigate,153,25,124.2,15.4,4.1,3600,3200, Navy," 4x SEMT-Pielstick 12 PA6 V280 STC, CODAD",2023,"CS/MPQ-90 Bee Eye -  Radar -  Radar, Air Search, 3D Short-Range Max Range: 55.6 km
+ATAS(V)2 -  TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Decca 20V90 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+DRBV 26D Jupiter ER - (Jupiter 08) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ARBR 21 [DR 3000S2] - (Jupiter 08) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Najir [Optical] - (Group, 1995, Remote-Controlled) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+Najir [IR] - (Group, 1995, Remote-Controlled) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Najir [Laser Rangefinder] - (Group, 1995, Remote-Controlled) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+TRS 3204 Castor IIC [Radar] - (Crotale FCR) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 29.6 km
+TRAKIR [IR] - (Castor IIC) Infrared -  Infrared, Target Tracking and Identification Camera Max Range: 185.2 km
+TRAKIR [TV Camera] - (Castor IIC) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 185.2 km
+TSM 2633 Spherion B Mk2 - (Castor IIC) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+DAGAIE Mk2 LIR Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+DAGAIE Mk2 LEM Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm Type 75 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+TC-2N [Tien Chien II] - -  (2014, Sky Sword II, Naval) Guided Weapon -  Air Max: 55.6 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+"
+台湾,"PGG 618 Tuo Chiang - 2016, Hsun Hai, Swift Sea", PGM - Missile Gunboat,34,38,60.4,14,2.3,600,551, Navy, 2x Diesels,2016,"Bridgemaster [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, FCR, Weapon Director Max Range: 14.8 km
+CS/SPG-6N [TV Camera] - (Group, similar to CS/MPQ-561) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CS/SPG-6N [IR] - (Group, similar to CS/MPQ-561) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CS/SPG-6N [Laser Rangefinder] - (Group, similar to CS/MPQ-561) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 74.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+台湾,"PGG 619 Ta Chiang [Tuo Chiang Class] - 2021, Tuo Jiang", PGM - Missile Gunboat,34,38,60.4,14,2.3,600,551, Navy, 2x Diesels,2021,"Bridgemaster [I-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+CS/MPQ-90 Bee Eye -  Radar -  Radar, Air Search, 3D Short-Range Max Range: 55.6 km
+Chang Feng I - (Ship, WD-2A, ALocator 1000, Sea Hawk, Export ALR-66A(V)3) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, FCR, Weapon Director Max Range: 14.8 km
+CS/SPG-6N [TV Camera] - (Group, similar to CS/MPQ-561) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+CS/SPG-6N [IR] - (Group, similar to CS/MPQ-561) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+CS/SPG-6N [Laser Rangefinder] - (Group, similar to CS/MPQ-561) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+CS/SPG-6N [Radar] - (Group, similar to CS/MPQ-561) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 74.1 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Hsiung Feng III - -   Guided Weapon -  Surface Max: 185.2 km. Land Max: 185.2 km. 
+ Hsiung Feng II - -   Guided Weapon -  Surface Max: 111.1 km. 
+TC-2N [Tien Chien II] - -  (2014, Sky Sword II, Naval) Guided Weapon -  Air Max: 55.6 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"

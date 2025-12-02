@@ -1,0 +1,203 @@
+国家/地区,装备型号,类型,机组,最小速度(kt),最大速度(kt),翼展(m),高度(m),长度(m),空重(kg),最大载荷(kg),最大重量(kg),服役时间,推进系统,传感器/电子战系统,武器/搭载
+菲律宾,"A-29B Super Tucano [EMB-314] - 2020, 6x", Attack,2,220,330,11.1,3.9,11.4,3200,1500,5400,2020, 1x PT6A-68C,"Star Safire III [FLIR] - (Group, AN/AAQ-21/22) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Star Safire III [CCD] - (Group, AN/AAQ-21/22) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+Star Safire III [Laser Designator] - (Group, AN/AAQ-21/22) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+","330 liter Drop Tank - -   Drop Tank -  
+ Mk81 250lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+12.7mm/50 Twin MG Burst [20 rnds] - -  (Ship/Facility, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"AH-1F Cobra - 2020, 2x", Attack,2,55,125,3.3,4.4,13.6,2630,0,4535,2020, 1x T53-L-703,"AN/ALQ-144 -  ECM -  IRCM Max Range: 0 km
+AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," BGM-71F TOW 2B - -  (1992) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+菲律宾,"AW.159 Wildcat Mk210 - 2019, 2x", Anti-Submarine Warfare (ASW),2,60,150,3.06,3.73,13.5,4700,1480,6250,2019, 2x T800 [CTS-800-4N],"MX-15D [CCD] - (Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-15D Hi-Mag [FLIR] - (Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+MX-15D [Daylight TV] - (Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+MX-15D [Laser Designator] - (Surveillance) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+TSM 8260 FLASH - (AN/AQS-22, Type 2095) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Shallow Water Search & Track Max Range: 14.8 km
+Sea Spray 7400E - (AESA) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+CA/ASQ-504(V) AIMS - (AESA) MAD -  MAD Max Range: 1.9 km
+MIR-2 Orange Crop - (AESA) ESM -  ELINT Max Range: 926 km
+","685 liter Ferry Tank - -   Ferry Tank -  
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+Spike NLOS - -   Guided Weapon -  Surface Max: 30 km. Land Max: 30 km. 
+"
+菲律宾,"Agusta A-109 Power - 2013, 3x, Unarmed", Naval Utility,2,55,140,3.3,3.3,10.7,1415,1035,2450,2013, 2x PW206C,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+",
+菲律宾,"Agusta A-109 Power - 2015, 2x, Weapon Capable", Naval Utility,2,55,140,3.3,3.3,10.7,1415,1035,2450,2015, 2x PW206C,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+"," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+12.7mm/72 GAU-19 Minigun Burst [100 rnds] - -  (Aircraft, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"Agusta A-109 Power - 2015, 8x, CAS and Recon", Recon,2,55,140,3.3,3.3,10.7,1415,1035,2450,2015, 2x PW206C,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+"," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+12.7mm/72 GAU-19 Minigun Burst [100 rnds] - -  (Aircraft, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,BN-2A Islander - 1975, Maritime Patrol Aircraft (MPA),4,100,145,14.9,4.2,10.9,1667,0,2994,1975, 2x O-540-E4C5,,
+菲律宾,Bo-105C - 1978, Recon,2,55,130,3,3,8.6,1276,0,2500,1978, 2x 250-MTU-C20B,,
+菲律宾,"Bo-105C - 2021, 1x, Donated", Recon,2,55,130,3,3,8.6,1276,0,2500,2021, 2x 250-MTU-C20B,,
+菲律宾,"C-130H Hercules - 2021, 2x", Transport,5,180,325,40.4,11.6,29.8,34400,19090,70300,2021, 4x T56-A-15,"AN/APN-59 -  Radar -  Radar, Weather and Navigation Max Range: 74.1 km
+","Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 16 tons] - -   Cargo -  
+Cargo [No Drop, 19 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+Trooper - -   Troops -  
+"
+菲律宾,"C-130J-30 Hercules - 2026, 3x", Transport,5,210,350,40.4,11.8,29.8,34200,20000,79200,2026, 4x AE2100D3,"AN/APN-242 -  Radar -  Radar, Weather and Navigation Max Range: 92.6 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/AAR-47(V) -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 16 tons] - -   Cargo -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+Trooper - -   Troops -  
+"
+菲律宾,"C-295M - 2021, 5x", Transport,3,185,310,25.8,8.6,24.5,9600,9250,23200,2021, 2x PW127G,"RDR-1400C -  Radar -  Radar, Surface Search, Medium-Range Max Range: 148.2 km
+Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+","Cargo [No Drop, 4 tons] - -   Cargo -  
+Cargo [No Drop, 9 tons] - -   Cargo -  
+"
+菲律宾,"Cessna 150 - 0, 1x", Transport,1,60,109,10.11,2.59,7.29,436,0,726,0, 1x Continental O-200-A,,"Cargo [No Drop, 0.5 ton] - -   Cargo -  
+"
+菲律宾,"Cessna 172M Skyhawk - 0, 2x", Transport,1,90,130,11,2.7,8.3,767,0,1111,0, 1x Lycoming IO-360-L2A,,"Cargo [No Drop, 0.5 ton] - -   Cargo -  
+"
+菲律宾,"Cessna 172S Skyhawk - 0, 4x", Trainer,1,90,130,11,2.7,8.3,767,0,1157,0, 1x Lycoming IO-360-L2A,,"Cargo [No Drop, 0.5 ton] - -   Cargo -  
+"
+菲律宾,"Cessna 208B Grand Caravan EX - 2021, Cargo Pod", Maritime Patrol Aircraft (MPA),2,120,230,15.88,4.71,12.67,2409,1602,3995,2021, 2x PT6A-140,,"Cargo [No Drop, 1.5 tons] - -   Cargo -  
+Passenger - -  (Incl luggage) Cargo -  
+"
+菲律宾,"Cessna U206 Super Skywagon - 0, 1-2x", Transport,1,100,151,10.97,2.845,8.611,987,616,1633,0, 1x Continental IO-520-A,,"Cargo [No Drop, 0.5 ton] - -   Cargo -  
+Passenger - -  (Incl luggage) Cargo -  
+"
+菲律宾,F-5A Freedom Fighter - 1978, Multirole (Fighter/Attack),1,350,750,7.9,4,14.4,3670,3087,9387,1978, 2x J85-GE-13,,"150 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+50 USG Drop Tank - -   Drop Tank -  
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+菲律宾,F-5B Freedom Fighter - 1978, Multirole (Fighter/Attack),2,350,750,7.9,4,14.4,3670,3087,9387,1978, 2x J85-GE-13,,"150 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+50 USG Drop Tank - -   Drop Tank -  
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+菲律宾,F-8H Crusader - 1979, Fighter,1,350,920,10.9,4.8,16.5,7956,2300,13000,1979, 1x J57-P-20A,"AN/APQ-104 - (Upgr AN/APQ-94, F-8E(FN)) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+"," AIM-9H Sidewinder - -  (1974) Guided Weapon -  Air Max: 17.6 km. 
+"
+菲律宾,"F.27-200MAR Maritime - 1983, 3x", Maritime Patrol Aircraft (MPA),8,170,330,29,8.7,23.1,11204,0,19773,1983, 2x Dart RDa.7 Mk.532-7L,"ELT-263 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+CA/APS-504(V)2 -  Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+",
+菲律宾,"FA-50PH Golden Eagle - 2017, 12x", Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,6470,0,12300,2017, 1x F404-GE-102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+ AIM-9L-1 Sidewinder - -  (1993) Guided Weapon -  Air Max: 18.5 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+菲律宾,"FA-50PH Golden Eagle - 2020, GBU-49", Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,6470,0,12300,2020, 1x F404-GE-102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+ AIM-9L-1 Sidewinder - -  (1993) Guided Weapon -  Air Max: 18.5 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ GBU-49/B Paveway II GPS/LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+菲律宾,"Hermes 450 UAV - 2019, 4x", Unmanned Aerial Vehicle (UAV),0,65,95,10.5,1.2,6.1,0,0,450,2019, 1x UEL R802/902(W) Wankel,"Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+",
+菲律宾,"Hermes 900 UAV - 2019, 9x", Unmanned Aerial Vehicle (UAV),0,70,125,15,1.2,8.3,0,0,970,2019, 1x Rotax 914 UL,"Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+菲律宾,"MD-500MG [MG-520 Defender] - 1994, 25x", Transport,2,55,135,1.9,2.6,7.6,560,454,1361,1994, 1x T63-A-5A,," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+12.7mm/50 MG Burst [20 rnds] - -  (Aircraft, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"Mi-171 [Export Mi-8AMT] - 2023, 17x, Order Cancelled 2022", Transport,2,55,135,5.7,5.7,18.2,7160,0,12000,2023, 2x TV2-117A,,"900 liter Ferry Tank - -   Ferry Tank -  
+Trooper - -   Troops -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+Cargo [Air Drop, 3 tons] - -   Cargo -  
+"
+菲律宾,NC-212i - 2018, Transport,2,140,200,20.8,6.6,16.5,3780,2960,7700,2018, 2x TPE331-12JR-701C,,"Cargo [No Drop, 3 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+"
+菲律宾,"OV-10A Bronco - 1992, 24x + 9x", Attack,2,120,220,12.2,4.6,12.7,3127,1500,6552,1992, 2x T76-G-10/12,,"150 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"OV-10A Bronco SLEP - 2006, Handful", Attack,2,120,220,12.2,4.6,12.7,3127,1500,6552,2006, 2x T76-G-10/12,,"150 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"OV-10A Bronco SLEP - 2012, Handful, GBU-12 upgrade", Attack,2,120,220,12.2,4.6,12.7,3127,1500,6552,2012, 2x T76-G-10/12,,"150 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+菲律宾,"OV-10C Bronco - 2005, 8x, Ex-Thai", Attack,2,120,220,12.2,4.6,12.7,3127,1500,6552,2005, 2x T76-G-10/12,"AN/APR-39(V)2 - (USN/USMC) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,OV-10G+ Bronco [Combat Dragon II] - 2018, Attack,2,120,220,12.2,4.6,12.7,3127,1500,6552,2018, 2x T76-G-10/12,"MX-15HD [CCD] - (Group, MX-15) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-15HD [FLIR] - (Group, MX-15) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+MX-15HD [Laser Rangefinder] - (Group, MX-15) Laser Rangefinder -  Laser Rangefinder Max Range: 0 km
+AN/APR-39(V)2 - (USN/USMC) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/AAR-47(V) - (USN/USMC) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+AN/ALQ-144 - (USN/USMC) ECM -  IRCM Max Range: 0 km
+","150 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+HYDRA APKWS II 70mm Rocket [WGU-59/B, Fixed Wing Launch] - -  (7 tube pod only) Guided Weapon -  Surface Max: 10.9 km. Land Max: 10.9 km. 
+"
+菲律宾,"R44 Raven II - 2020, 2x, Donated", Trainer,2,55,130,10.1,3.28,11.66,683,0,1134,2020, 1x Lycoming IO-540-AE1A5,,"Passenger - -  (Incl luggage) Cargo -  
+"
+菲律宾,"S-70i Blackhawk - 2020, 6x in 2020, +10x in 2021, 15+ More On Order", Transport,4,55,155,2.4,5.1,15.3,4819,0,11113,2020, 2x T700-GE-701C,"AN/APN-217 - (1983) Radar -  Radar, Navigation Max Range: 64.8 km
+","Trooper - -   Troops -  
+230 USG Drop Tank - -   Drop Tank -  
+Cargo [Air Drop, 1 ton] - -   Cargo -  
+450 USG Drop Tank - -   Drop Tank -  
+Cargo [Air Drop, 4.5 tons] - -   Cargo -  
+"
+菲律宾,S.211 [AS-211 Warrior] - 1992, Attack,2,250,370,8.43,3.8,9.31,1850,660,2750,1992, 1x JT15D-5C,," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+270 liter Drop Tank - -   Drop Tank -  
+ Mk81 250lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,S.211 [AS-211 Warrior] - 2005, Attack,2,250,370,8.43,3.8,9.31,1850,660,2750,2005, 1x JT15D-5C,," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+270 liter Drop Tank - -   Drop Tank -  
+12.7mm/50 MG Burst [20 rnds] - -  (Aircraft, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk81 250lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+菲律宾,"SF.260W - 1975, Later Disarmed", Attack,2,90,230,8.35,2.41,7.1,765,300,1200,1975, 1x Lycoming O-540-E4A5,,"7.62mm MG Burst [200 rnds] - -  (Aircraft) Gun -  Surface Max: 1.1 km. Land Max: 1.1 km. 
+ SNEB 68mm Rocket - -  (TDA 68mm, TBA 68mm) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+菲律宾,ScanEagle UAV - 2018, Unmanned Aerial Vehicle (UAV),0,45,80,3.11,0,1.71,18,5,26,2018, N20 Engine Module,"Alticam Vision -  Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+MWIR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+菲律宾,"T-129B ATAK Raid Helicopter - 2021, 6x", Attack,2,55,150,3.3,3.4,13.5,2350,0,5000,2021, 2x CTS800-4A,"Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic IRCM -  ECM -  IRCM Max Range: 0 km
+Generic DECM [Advanced] - (2010s) ECM -  DECM, Defensive ECM Max Range: 0 km
+AselFLIR 300T [Visual Camera] - (Director) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 55.6 km
+AselFLIR 300T [IR] - (Director) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+AselFLIR 300T [Laser Rangefinder/Designator] - (Director) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+","Mizrak-U [UMTAS] - -  (Turkey) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+Cirit 70mm Rocket - -  (Turkey) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"

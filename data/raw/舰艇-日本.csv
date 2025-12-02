@@ -1,0 +1,1874 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),长度(m),宽度(m),吃水(m),满载排水量(t),排水量(t),操作者,推进系统,服役时间,传感器/电子战系统,武器/搭载
+日本,"AMS 4301 Hiuchi - 2002, 5x", AG - Generic Auxiliary,40,15,65,12,3.5,1400,980, Maritime Self-Defense Force, 2x IHI 6MG28HX Diesels,2002,"J/OPS-26 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+",
+日本,"AMS 4301 Hiuchi - 2008, 5x, 12.7mm MGs", AG - Generic Auxiliary,40,15,65,12,3.5,1400,980, Maritime Self-Defense Force, 2x IHI 6MG28HX Diesels,2008,"J/OPS-26 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"AMS 4301 Hiuchi - 2020, 5x, Lo-Vis", AG - Generic Auxiliary,40,15,65,12,3.5,1400,980, Maritime Self-Defense Force, 2x IHI 6MG28HX Diesels,2020,"J/OPS-26 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,AOE 421 Sagami - 1979, AOE - Fast Combat Support Ship ,130,22,146,19,7.3,11600,11600, Maritime Self-Defense Force, 2x Mitsubishi 12DRV Diesels,1979,"J/OPS-16C -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+","Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+日本,AOE 422 Towada - 1988, AOE - Fast Combat Support Ship ,140,22,167,22,8.4,15850,15850, Maritime Self-Defense Force, 2x Mitsui 16V42M-A Diesels,1988,"J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+",
+日本,AOE 425 Masyu - 2005, AOE - Fast Combat Support Ship ,145,24,221,27,8.3,25000,20000, Maritime Self-Defense Force, 2x Rolls-Royce SM-1Spey Diesels,2005,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+"
+日本,"AOS 5201 Hibiki [SWATH, SURTASS] - 1992", T-AGOS - MSC Ocean Surveillance Ship,40,16,71.5,29.9,7.5,0,3715, Maritime Self-Defense Force, 4x Mitsubishi S6U MPTK Diesels,1992,"AN/UQQ-2 SURTASS - (1985) TASS, Passive-Only Towed Array Sonar System -  SURTASS, Passive-Only Surveillance Towed Array Sonar System Max Range: 370.4 km
+J/OPS-18A - (1985) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-19 - (1985) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+",
+日本,"Aegis System-Equipped Vessel - 2028, Future BMD Vessel", DDG - Guided Missile Destroyer,110,32,210,40,7.5,0,20000, Maritime Self-Defense Force, 2x COGAG,2028,"AN/SPY-7(V)1 - (USA) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 463 km
+J/OPS-20C - (USA) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-3D-1 [ECM] - (USA) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D-1 [ESM] - (Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1A Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+RIM-174A ERAM SM-6 Blk I - -  (2014) Guided Weapon -  Air Max: 240.8 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+"
+日本,CL 201 Yamayuri [15m Type] - 1978, PB - Patrol Boat,6,20,18,4.3,2.3,0,37, Maritime Self-Defense Force, 2x Diesels,1978,"Furuno - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+",
+日本,DD 101 Murasame - 1996, DDG - Guided Missile Destroyer,170,32,151,17.4,5.2,5100,4400, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",1996,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DD 101 Murasame - 2012, ESSM", DDG - Guided Missile Destroyer,170,32,151,17.4,5.2,5100,4400, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2012,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-162C ESSM - -  (2004, Mk48) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 101 Murasame - 2001, DDG - Guided Missile Destroyer,170,32,151,17.4,5.2,5100,4400, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2001,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 101 Murasame - 2006, DDG - Guided Missile Destroyer,170,32,151,17.4,5.2,5100,4400, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2006,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 110 Takanami [Improved Murasame] - 2003, DDG - Guided Missile Destroyer,170,32,151,17.4,5.3,5350,4650, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2003,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-7P Sea Sparrow - -  (1994) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DD 110 Takanami [Improved Murasame] - 2015, ESSM", DDG - Guided Missile Destroyer,170,32,151,17.4,5.3,5350,4650, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2015,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DD 110 Takanami [Improved Murasame] - 2004, Mk15 Blk 1B", DDG - Guided Missile Destroyer,170,32,151,17.4,5.3,5350,4650, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Spey SM-1C Cruise Gas Turbines, 2x General Electric-IHI LM-2500 Boost Gas Turbines, COGAG",2004,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/FCS-2-31 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-5 - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/NOLQ-3 [ECM] - (Murasame) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3 [ESM] - (Murasame, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RIM-7P Sea Sparrow - -  (1994) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DD 115 Akizuki - 2012, RUM-139A", DDG - Guided Missile Destroyer,200,32,150.5,18.3,5.3,6800,5000, Maritime Self-Defense Force," 4x Rolls-Royce Spey SM-1C Gas Turbines, COGAG",2012,"J/FCS-3A MFR - (Akizuki) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-20C - (Akizuki) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-3D [ECM] - (Akizuki) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D [ESM] - (Akizuki, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQR-3 TACTASS [AN/SQR-19A(V)] - (Akizuki, Separate ESM Antenna) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-3 VSR - (AN/SQS-53C Equivalent) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+","Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 HE-CVT [HiFrag] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 HE-PD [HiCap] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 WP - -   Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,"DD 116 Teruzuki [Akizuki Class] - 2013, Type 07 VL-ASROC", DDG - Guided Missile Destroyer,200,32,150.5,18.3,5.3,6800,5000, Maritime Self-Defense Force," 4x Rolls-Royce Spey SM-1C Gas Turbines, COGAG",2013,"J/FCS-3A MFR - (Akizuki) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-20C - (Akizuki) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-3D [ECM] - (Akizuki) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D [ESM] - (Akizuki, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQR-3 TACTASS [AN/SQR-19A(V)] - (Akizuki, Separate ESM Antenna) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-3 VSR - (AN/SQS-53C Equivalent) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+","Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 HE-CVT [HiFrag] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 HE-PD [HiCap] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 WP - -   Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,DD 119 Asahi - 2018, DDG - Guided Missile Destroyer,230,32,150.5,18.3,5.3,6800,5000, Maritime Self-Defense Force," 2x GE LM2500IEC Turbine Engines, 2x 2.5 MW 3,400hp Electric Motors, COGLAG",2018,"J/OPY-1 MFR - (Asahi) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-20C - (Asahi) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-3D [ECM] - (Akizuki) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D [ESM] - (Akizuki, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQR-4 MFTA [AN/SQR-20] - (Akizuki, Separate ESM Antenna) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+J/OQQ-24 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/OPY-1 VSR - (AN/SQS-53C Equivalent) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 HE-CVT [HiFrag] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 HE-PD [HiCap] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 WP - -   Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,"DD 119 Asahi - 2019, J/OPS-48", DDG - Guided Missile Destroyer,230,32,150.5,18.3,5.3,6800,5000, Maritime Self-Defense Force," 2x GE LM2500IEC Turbine Engines, 2x 2.5 MW 3,400hp Electric Motors, COGLAG",2019,"J/OPY-1 MFR - (Asahi) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-20C - (Asahi) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-3D [ECM] - (Akizuki) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D [ESM] - (Akizuki, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQR-4 MFTA [AN/SQR-20] - (Akizuki, Separate ESM Antenna) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+J/OQQ-24 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/OPY-1 VSR - (AN/SQS-53C Equivalent) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+J/OPS-48 - (Shipborne J/HPS-106) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 370.4 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 HE-CVT [HiFrag] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 HE-PD [HiCap] - -   Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 WP - -   Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,DD 122 Hatsuyuki - 1992, DD - Destroyer,161,32,131.7,13.7,4.1,3700,2950, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1992,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 122 Hatsuyuki - 1986, DD - Destroyer,161,32,131.7,13.7,4.1,3700,2950, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1986,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 122 Hatsuyuki - 1982, DD - Destroyer,161,32,131.7,13.7,4.1,3700,2950, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1982,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-7H Sea Sparrow - -  (1976, Mk29) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DD 122 Hatsuyuki - 2006, DD - Destroyer,161,32,131.7,13.7,4.1,3700,2950, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",2006,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 129 Yamayuki [Hatsuyuki Class] - 2006, DD - Destroyer,161,32,131.7,13.7,4.1,3800,3050, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",2006,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 129 Yamayuki [Hatsuyuki] - 1986, DD - Destroyer,161,32,131.7,13.7,4.1,3800,3050, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1986,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 129 Yamayuki [Hatsuyuki] - 1992, DD - Destroyer,161,32,131.7,13.7,4.1,3800,3050, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1992,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 129 Yamayuki [Hatsuyuki] - 1985, DD - Destroyer,161,32,131.7,13.7,4.1,3800,3050, Maritime Self-Defense Force," 2x Kawasaki-Rolls-Royce Tyne RM-1C Gas Turbines, 2x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbines, COGOG",1985,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-18-1 - (Sea Sparrow) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DD 151 Asagiri - 1989, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",1989,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-22A [FCR] - (Gun, PESA) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/FCS-2-22A [TV Camera] - (Gun, PESA) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-22A [IR Camera] - (Gun, PESA) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-22A [Laser Rangefinder] - (Gun, PESA) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun, PESA) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+J/OPS-20 - (1988) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 151 Asagiri - 1992, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",1992,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-22A [FCR] - (Gun, PESA) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/FCS-2-22A [TV Camera] - (Gun, PESA) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-22A [IR Camera] - (Gun, PESA) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-22A [Laser Rangefinder] - (Gun, PESA) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun, PESA) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun, PESA) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-20 - (Gun, PESA) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 151 Asagiri - 2006, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",2006,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-22A [FCR] - (Gun, PESA) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/FCS-2-22A [TV Camera] - (Gun, PESA) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-22A [IR Camera] - (Gun, PESA) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-22A [Laser Rangefinder] - (Gun, PESA) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun, PESA) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun, PESA) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-20 - (Gun, PESA) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 155 Hamagiri [Asagiri] - 1991, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",1991,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-8 - (1990, Unkn ECM element) ESM -  ELINT Max Range: 926 km
+J/OPS-24 - (1990, Unkn ECM element) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-23 [FCR] - (Gun + Sea Sparrow) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 55.6 km
+J/FCS-2-23 [TV Camera] - (Gun + Sea Sparrow) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-23 [IR Camera] - (Gun + Sea Sparrow) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-23 [Laser Rangefinder] - (Gun + Sea Sparrow) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun + Sea Sparrow) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun + Sea Sparrow) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-20 - (Gun + Sea Sparrow) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 155 Hamagiri [Asagiri] - 1992, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",1992,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-8 - (1990, Unkn ECM element) ESM -  ELINT Max Range: 926 km
+J/OPS-24 - (1990, Unkn ECM element) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-23 [FCR] - (Gun + Sea Sparrow) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 55.6 km
+J/FCS-2-23 [TV Camera] - (Gun + Sea Sparrow) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-23 [IR Camera] - (Gun + Sea Sparrow) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-23 [Laser Rangefinder] - (Gun + Sea Sparrow) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun + Sea Sparrow) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun + Sea Sparrow) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-20 - (Gun + Sea Sparrow) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 155 Hamagiri [Asagiri] - 2006, DD - Destroyer,220,32,136.5,14.6,4.5,4300,3500, Maritime Self-Defense Force," 4x Kawasaki-Rolls-Royce Spey SM-1A Gas Turbines, COGAG",2006,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-8 - (1990, Unkn ECM element) ESM -  ELINT Max Range: 926 km
+J/OPS-24 - (1990, Unkn ECM element) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/FCS-2-23 [FCR] - (Gun + Sea Sparrow) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 55.6 km
+J/FCS-2-23 [TV Camera] - (Gun + Sea Sparrow) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-23 [IR Camera] - (Gun + Sea Sparrow) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-23 [Laser Rangefinder] - (Gun + Sea Sparrow) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun + Sea Sparrow) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Gun + Sea Sparrow) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OPS-20 - (Gun + Sea Sparrow) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DD 164 Takatsuki - 1988, DDG - Guided Missile Destroyer,260,32,136,13.4,4.4,4550,3250, Maritime Self-Defense Force," 2x Mitsubishi-Combustion Engineering Boilers, 2x Mitsubishi Geared Steam Turbines",1988,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Missile + Gun FCR) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11B - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 164 Takatsuki - 1992, DDG - Guided Missile Destroyer,260,32,136,13.4,4.4,4550,3250, Maritime Self-Defense Force," 2x Mitsubishi-Combustion Engineering Boilers, 2x Mitsubishi Geared Steam Turbines",1992,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Missile + Gun FCR) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11B - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 164 Takatsuki - 1975, DD - Destroyer,260,32,136,13.4,4.4,4550,3250, Maritime Self-Defense Force," 2x Mitsubishi-Combustion Engineering Boilers, 2x Mitsubishi Geared Steam Turbines",1975,"J/OPS-17 -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11B - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DD 164 Takatsuki - 1990, DDG - Guided Missile Destroyer,260,32,136,13.4,4.4,4550,3250, Maritime Self-Defense Force," 2x Mitsubishi-Combustion Engineering Boilers, 2x Mitsubishi Geared Steam Turbines",1990,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Missile + Gun FCR) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11B - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DD 164 Takatsuki - 1986, DDG - Guided Missile Destroyer,260,32,136,13.4,4.4,4550,3250, Maritime Self-Defense Force," 2x Mitsubishi-Combustion Engineering Boilers, 2x Mitsubishi Geared Steam Turbines",1986,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQR-1 [AN/SQR-18A(V)2] - (Missile + Gun FCR) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11B - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDG 163 Amatsukaze - 1986, DDG - Guided Missile Destroyer,290,32,131,13.4,4.2,4000,3050, Maritime Self-Defense Force," 2x IHI FWD2 Water Tube Boilers, 2x General Electric-IHI Reaction Steam Turbines",1986,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51 [Mk74 FCS] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52 - (Gun) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+AN/SPS-29 - (Gun) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ RGM-84C Harpoon IB - -  (1983) Guided Weapon -  Surface Max: 120.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,"DDG 163 Amatsukaze - 1974, Single Unit, AAW", DDG - Guided Missile Destroyer,290,32,131,13.4,4.2,4000,3050, Maritime Self-Defense Force," 2x IHI FWD2 Water Tube Boilers, 2x General Electric-IHI Reaction Steam Turbines",1974,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/OQS-3 [AN/SQS-23] - (Assoc w OLR-3) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51 [Mk74 FCS] - (Assoc w OLR-3) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52 - (Assoc w OLR-3) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+AN/SPS-29 - (Assoc w OLR-3) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+AN/SPG-50 [Mk63 GFCS] - (1957) Radar -  Radar, FCR, Weapon Director Max Range: 31.5 km
+","76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDG 163 Amatsukaze - 1983, DDG - Guided Missile Destroyer,290,32,131,13.4,4.2,4000,3050, Maritime Self-Defense Force," 2x IHI FWD2 Water Tube Boilers, 2x General Electric-IHI Reaction Steam Turbines",1983,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-17 - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51 [Mk74 FCS] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52 - (Gun) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+AN/SPS-29 - (Gun) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+","76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ RGM-84C Harpoon IB - -  (1983) Guided Weapon -  Surface Max: 120.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDG 168 Tachikaze - 1983, DDG - Guided Missile Destroyer,250,32,143,14.3,4.7,4800,3850, Maritime Self-Defense Force," 2x Boilers, 2x Mitsubishi Geared Steam Turbines",1983,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-16C - (1981, Separate ESM Antenna) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Group, Type 72, 127mm gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51C [Mk74 FCS, LLTV] - (Group) Visual -  LLTV, Target Tracking and Identification Max Range: 74.1 km
+AN/SPG-51C [Mk74 FCS, Radar] - (Group) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52C - (Group) Radar -  Radar, Air Search, 3D Long-Range Max Range: 453.7 km
+J/OPS-11B - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RIM-66B SM-1MR Blk V - -  (1971) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDG 168 Tachikaze - 1976, DDG - Guided Missile Destroyer,250,32,143,14.3,4.7,4800,3850, Maritime Self-Defense Force," 2x Boilers, 2x Mitsubishi Geared Steam Turbines",1976,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-16C - (Assoc w OLR-3) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Group, Type 72, 127mm gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51C [Mk74 FCS, LLTV] - (Group) Visual -  LLTV, Target Tracking and Identification Max Range: 74.1 km
+AN/SPG-51C [Mk74 FCS, Radar] - (Group) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52C - (Group) Radar -  Radar, Air Search, 3D Long-Range Max Range: 453.7 km
+J/OPS-11B - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+ RIM-66A SM-1MR Blk IV - -  (1969, Main Production Variant) Guided Weapon -  Air Max: 33.3 km. Surface Max: 33.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+"
+日本,DDG 168 Tachikaze - 1986, DDG - Guided Missile Destroyer,250,32,143,14.3,4.7,4800,3850, Maritime Self-Defense Force," 2x Boilers, 2x Mitsubishi Geared Steam Turbines",1986,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-16C - (1981, Separate ESM Antenna) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Group, Type 72, 127mm gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51C [Mk74 FCS, LLTV] - (Group) Visual -  LLTV, Target Tracking and Identification Max Range: 74.1 km
+AN/SPG-51C [Mk74 FCS, Radar] - (Group) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52C - (Group) Radar -  Radar, Air Search, 3D Long-Range Max Range: 453.7 km
+J/OPS-11B - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RIM-66B SM-1MR Blk V - -  (1971) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDG 171 Hatakaze - 1986, DDG - Guided Missile Destroyer,260,32,150,16.4,4.8,5600,4650, Maritime Self-Defense Force," 2x Rolls-Royce Spey SM-1A Cruise Gas Turbines, 2x Rolls-Royce Olympus TM-3D Boost Gas Turbines, COGAG",1986,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 1 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SPG-51C [Mk74 FCS, LLTV] - (Group) Visual -  LLTV, Target Tracking and Identification Max Range: 74.1 km
+AN/SPG-51C [Mk74 FCS, Radar] - (Group) Radar -  Radar, FCR, Surface-to-Air, Medium-Range Max Range: 185.2 km
+AN/SPS-52C - (Group) Radar -  Radar, Air Search, 3D Long-Range Max Range: 453.7 km
+J/OPS-11C - (Group) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66E SM-1MR Blk VI - -  (1986) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDG 173 Kongo - 1993, DDG - Guided Missile Destroyer,310,33,161,21,6.2,9485,7250, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",1993,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPY-1D MFR - (AN/SQS-53C Equivalent) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+AN/SPG-62 [Mk99 FCS] - (AN/SQS-53C Equivalent) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-66H SM-2MR Blk II - -  (1985, AEGIS VLS) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DDG 173 Kongo - 2008, DDG - Guided Missile Destroyer,310,33,161,21,6.2,9485,7250, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2008,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPY-1D MFR - (AN/SQS-53C Equivalent) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+AN/SPG-62 [Mk99 FCS] - (AN/SQS-53C Equivalent) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-1 SM-2MR Blk III - -  (1991, AEGIS VLS) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DDG 173 Kongo - 1996, DDG - Guided Missile Destroyer,310,33,161,21,6.2,9485,7250, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",1996,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPY-1D MFR - (AN/SQS-53C Equivalent) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+AN/SPG-62 [Mk99 FCS] - (AN/SQS-53C Equivalent) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-66M-1 SM-2MR Blk III - -  (1991, AEGIS VLS) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DDG 173 Kongo - 2019, DDG - Guided Missile Destroyer,310,33,161,21,6.2,9485,7250, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2019,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (1983) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQS-102 - (AN/SQS-53C Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPY-1D MFR - (AN/SQS-53C Equivalent) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+AN/SPG-62 [Mk99 FCS] - (AN/SQS-53C Equivalent) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+127mm/54 OTO Melara Compact HECVT - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 OTO Melara Compact HiCap - -   Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-1 SM-2MR Blk III - -  (1991, AEGIS VLS) Guided Weapon -  Air Max: 92.6 km. Surface Max: 46.3 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DDG 177 Atago [Improved Kongo] - 2007, DDG - Guided Missile Destroyer,310,33,165,21,6.2,10000,7750, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2007,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28E - (G Band, IFF, Frequency Agile) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (G Band, IFF, Frequency Agile) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+AN/SQS-53C(V)1 - (G Band, IFF, Frequency Agile) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (G Band, IFF, Frequency Agile) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+Mk46 Mod 1 [CCD] - (Group, 2001, DDG 51) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk46 Mod 1 NightConqueror [IR] - (Group, 2001, DDG 51) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+Mk46 Mod 1 [Laser Rangefinder] - (Group, 2001, DDG 51) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DDG 177 Atago [Improved Kongo] - 2017, BMD, SM-3 NTW Blk IA", DDG - Guided Missile Destroyer,310,33,165,21,6.2,10000,7750, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2017,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (2001) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+Mk46 Mod 1 [CCD] - (Group, 2001, DDG 51) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk46 Mod 1 NightConqueror [IR] - (Group, 2001, DDG 51) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+Mk46 Mod 1 [Laser Rangefinder] - (Group, 2001, DDG 51) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DDG 177 Atago [Improved Kongo] - 2019, BMD, SM-3 NTW Blk IIA/IB", DDG - Guided Missile Destroyer,310,33,165,21,6.2,10000,7750, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2019,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (2001) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+Mk46 Mod 1 [CCD] - (Group, 2001, DDG 51) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk46 Mod 1 NightConqueror [IR] - (Group, 2001, DDG 51) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+Mk46 Mod 1 [Laser Rangefinder] - (Group, 2001, DDG 51) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,"DDG 177 Atago [Improved Kongo] - 2026, BMD, SM-6 Blk 1", DDG - Guided Missile Destroyer,310,33,165,21,6.2,10000,7750, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2026,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/NOLQ-2 [ECM] - (Kongo) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (2001) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+Mk46 Mod 1 [CCD] - (Group, 2001, DDG 51) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk46 Mod 1 NightConqueror [IR] - (Group, 2001, DDG 51) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+Mk46 Mod 1 [Laser Rangefinder] - (Group, 2001, DDG 51) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-174A ERAM SM-6 Blk I - -  (2014) Guided Weapon -  Air Max: 240.8 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+ AN/SLQ-25 Nixie - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+日本,DDG 179 Maya - 2020, DDG - Guided Missile Destroyer,300,30,169.9,22.2,6.4,10250,8200, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2020,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (Kongo, Separate ESM Antenna) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+Mk20 Mod 0 DIS [CCD] - (Group, 2010, CG 47, CMP) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk20 Mod 0 ELRF [Laser Rangefinder] - (Group, 2010, CG 47, CMP) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Mk20 Mod 0 TIS [IR] - (Group, 2010, CG 47, CMP) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+ RIM-162A ESSM - -  (2004, AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+"
+日本,"DDG 179 Maya - 2026, SM-6 Blk I", DDG - Guided Missile Destroyer,300,30,169.9,22.2,6.4,10250,8200, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2026,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (Kongo, Separate ESM Antenna) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+Mk20 Mod 0 DIS [CCD] - (Group, 2010, CG 47, CMP) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk20 Mod 0 ELRF [Laser Rangefinder] - (Group, 2010, CG 47, CMP) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Mk20 Mod 0 TIS [IR] - (Group, 2010, CG 47, CMP) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+RIM-174A ERAM SM-6 Blk I - -  (2014) Guided Weapon -  Air Max: 240.8 km. 
+ RIM-162A ESSM - -  (2004, AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+"
+日本,"DDG 180 Haguro [Maya Class] - 2021, SSM-2", DDG - Guided Missile Destroyer,300,30,169.9,22.2,6.4,10250,8200, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2021,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (Kongo, Separate ESM Antenna) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+Mk20 Mod 0 DIS [CCD] - (Group, 2010, CG 47, CMP) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk20 Mod 0 ELRF [Laser Rangefinder] - (Group, 2010, CG 47, CMP) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Mk20 Mod 0 TIS [IR] - (Group, 2010, CG 47, CMP) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+ RIM-162A ESSM - -  (2004, AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+"
+日本,"DDG 180 Haguro [Maya Class] - 2026, SM-6 Blk I", DDG - Guided Missile Destroyer,300,30,169.9,22.2,6.4,10250,8200, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2026,"AN/SPY-1D(V) MFR [ABM Mod] -  Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 324.1 km
+J/NOLQ-2 [ESM] - (Kongo, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/SPG-62 [Mk99 FCS, ABM Mod] - (Kongo, Separate ESM Antenna) Radar -  Radar Illuminator, Long-Range Max Range: 305.6 km
+AN/SPQ-9B - (2001) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+AN/SQS-53C(V)1 - (2001) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AN/SQR-20 MFTA - (2001) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 129.6 km
+Mk20 Mod 0 DIS [CCD] - (Group, 2010, CG 47, CMP) Visual -  LLTV, Weapon Director & Target Search, Slaved Tracking and Identification Max Range: 185.2 km
+Mk20 Mod 0 ELRF [Laser Rangefinder] - (Group, 2010, CG 47, CMP) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Mk20 Mod 0 TIS [IR] - (Group, 2010, CG 47, CMP) Infrared -  Infrared, Weapon Director & Target Search, Slaved Tracking and Identification Camera Max Range: 185.2 km
+","Type 12 - -  (Torpedo, 2012, G-RX5, Upgr Type 97) Torpedo -  Subsurface Max: 7.4 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/100 Mk15 Phalanx Blk 1B Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. 
+127mm/62 Mk179 HE-ET [Mk41 HiFrag Body, Mk432 Fuse] - -  (2006, Close-In ASuW, Electronic Time) Gun -  Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk182 KE-ET [Cargo Body, Mk432 Fuse, Shotgun Shell] - -  (2006, Electronic Time) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+RIM-66M-5 SM-2MR Blk IIIB - -  (2000, AEGIS VLS) Guided Weapon -  Air Max: 166.7 km. Surface Max: 46.3 km. 
+RIM-161B SM-3 NTW Blk IA - -  (2007) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161C SM-3 NTW Blk IB - -  (2014) Guided Weapon -  Air Max: 370.4 km. 
+RIM-161E SM-3 NTW Blk IIA - -  (2018) Guided Weapon -  Air Max: 2453.9 km. 
+RIM-174A ERAM SM-6 Blk I - -  (2014) Guided Weapon -  Air Max: 240.8 km. 
+ RIM-162A ESSM - -  (2004, AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+Type 07 VL-ASROC [Type 12] - -  (2013) Guided Weapon -  Subsurface Max: 55.6 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+"
+日本,DDH 141 Haruna - 1987, DDH - Helicopter Destroyer,340,32,153,17.5,5.3,6550,4950, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1987,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-22 - (Missile + Gun FCR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-11C - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 141 Haruna - 1992, DDH - Helicopter Destroyer,340,32,153,17.5,5.3,6550,4950, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1992,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11C - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 141 Haruna - 1986, DDH - Helicopter Destroyer,340,32,153,17.5,5.3,6550,4950, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1986,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Group, Type 72, 127mm gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-22 - (Group, Type 72, 127mm gun) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-11C - (Group, Type 72, 127mm gun) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 141 Haruna - 1974, DDH - Helicopter Destroyer,340,32,153,17.5,5.3,6550,4950, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1974,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OQS-3 [AN/SQS-23] - (Group, Type 72, 127mm gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-22 - (Group, Type 72, 127mm gun) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-11C - (Group, Type 72, 127mm gun) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDH 141 Haruna - 2006, DDH - Helicopter Destroyer,340,32,153,17.5,5.3,6550,4950, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",2006,"J/OLR-9B -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/FCS-2-12 - (Missile + Gun FCR) Radar -  Radar Illuminator, Medium-Range Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (Missile + Gun FCR) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/OPS-11C - (Missile + Gun FCR) Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 143 Shirane - 1990, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1990,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 143 Shirane - 1986, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1986,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RIM-7J Sea Sparrow - -  (Japan, 1984, RIM-7F) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 143 Shirane - 1992, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1992,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 143 Shirane - 1980, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1980,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-7H Sea Sparrow - -  (1976, Mk29) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDH 143 Shirane - 1981, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",1981,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+","Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-7H Sea Sparrow - -  (1976, Mk29) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDH 143 Shirane - 2006, DDH - Helicopter Destroyer,360,32,158.8,17.5,5.3,6800,5200, Maritime Self-Defense Force," 2x Boilers, 2x General Electric-Ishikawajima Steam Turbines",2006,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/OLR-9B - (For Japan) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+WM.25 - (Low-Level AD, Missile FCS) Radar -  Radar Illuminator, Long-Range Max Range: 118.5 km
+J/NOLQ-1 [ECM] - (1981, OLT-2) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-1 [ESM] - (1981, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OPS-12 - (NPG-880) Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/OPS-18A - (NPG-880) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OQS-101 - (AN/SQS-53A Equivalent) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-1A [Radar] - (Group, Type 72, 127mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1A [TV Camera] - (Group, Type 72, 127mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+AN/SQR-18A - (1980, SQS-35 VDS Fish, EDO 950) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RIM-7M Sea Sparrow - -  (1985) Guided Weapon -  Air Max: 25.9 km. Surface Max: 25.9 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+127mm/54 HE-CVT [HiFrag] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+127mm/54 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 20.4 km. Land Max: 20.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DDH 181 Hyuga [16DDH Class] - 2009, DDH - Helicopter Destroyer,360,32,197,33,7,18000,13950, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2009,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-24 -  Radar -  Radar, Air Search, 3D Long-Range Max Range: 444.5 km
+J/FCS-3 FCR -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/NOLQ-3D [ECM] - (Akizuki) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D [ESM] - (Akizuki, Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQQ-21 - (Akizuki, Separate ESM Antenna) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+J/FCS-3 VSR - (Akizuki, Separate ESM Antenna) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+","Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+ RUM-139A VLA [Mk46 Mod 5] - -  (1993) Guided Weapon -  Subsurface Max: 16.7 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+日本,"DDH 183 Izumo [22DDH Class] - 2021, RAM Blk II", DDH - Helicopter Destroyer,970,32,248.4,33.5,7.5,27000,19500, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2021,"J/OPS-50 MFR - (Izumo Class) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/NOLQ-3D-1 [ECM] - (1983) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D-1 [ESM] - (Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQQ-21 - (Separate ESM Antenna) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+"," 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RIM-116C RAM Blk II - -  (2015) Guided Weapon -  Air Max: 18.5 km. Surface Max: 18.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,DDH 183 Izumo [22DDH Class] - 2016, DDH - Helicopter Destroyer,970,32,248.4,33.5,7.5,27000,19500, Maritime Self-Defense Force," 4x General Electric-IHI LM-2500 Gas Turbines, COGAG",2016,"J/OPS-50 MFR - (Izumo Class) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/OPS-28D - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/NOLQ-3D-1 [ECM] - (1983) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3D-1 [ESM] - (Separate ESM Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OQQ-21 - (Separate ESM Antenna) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+"," 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RIM-116B RAM Blk IA - -  (2007) Guided Weapon -  Air Max: 11.1 km. Surface Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Type 1 Electric Jammer - -  (1995, Japan) Decoy (Expendable) -  Surface Max: 1.9 km. 
+FAJ - -  (Japan, Floating Acoustic Jammer, Torpedo Decoy) Decoy (Expendable) -  Surface Max: 0.9 km. 
+MOD - -  (Japan, Mobile Torpedo Decoy, Type 1 Submarine Mobile Decoy) Decoy (Expendable) -  Surface Max: 5.6 km. 
+"
+日本,DDK 113 Yamagumo - 1986, DDK - ASW Submarine Killer Destroyer,220,28,114.9,11.8,4,2750,2150, Maritime Self-Defense Force, 6x Mitsubishi 12UEV 30/40N Diesels,1986,"J/NOLR-1 -  ESM -  ELINT Max Range: 926 km
+J/OPS-11A -  Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+J/OPS-17 -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SPG-35 [Mk56 GFCS] -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 25.9 km
+J/OQS-3 [AN/SQS-23] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,"DDK 113 Yamagumo - 1979, DASH Deleted", DDK - ASW Submarine Killer Destroyer,220,28,114.9,11.8,4,2750,2150, Maritime Self-Defense Force, 6x Mitsubishi 12UEV 30/40N Diesels,1979,"J/NOLR-1 -  ESM -  ELINT Max Range: 926 km
+J/OPS-11A -  Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+J/OPS-17 -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SPG-35 [Mk56 GFCS] -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 25.9 km
+J/OQS-3 [AN/SQS-23] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DDK 116 Minegumo - 1986, DDK - ASW Submarine Killer Destroyer,210,28,114.9,11.8,3.9,2750,2100, Maritime Self-Defense Force, 6x 12UEV30/40 Diesels,1986,"J/NOLR-1 -  ESM -  ELINT Max Range: 926 km
+J/OPS-11A -  Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+J/OPS-17 -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/OQS-3 [AN/SQS-23] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,"DDK 116 Minegumo - 1979, DASH Deleted", DDK - ASW Submarine Killer Destroyer,210,28,114.9,11.8,3.9,2750,2100, Maritime Self-Defense Force, 6x 12UEV30/40 Diesels,1979,"J/NOLR-1 -  ESM -  ELINT Max Range: 926 km
+J/OPS-11A -  Radar -  Radar, Air Search, 2D Long-Range Max Range: 444.5 km
+J/OPS-17 -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/OQS-3 [AN/SQS-23] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DE 211 Isuzu - 1974, DE - Destroyer Escort,180,25,94,10.4,3.5,1730,1515, Maritime Self-Defense Force, 4x Diesels,1974,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/NOLR-5 - (For Japan) ESM -  ELINT Max Range: 926 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+AN/SPG-35 [Mk56 GFCS] - (1971) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 25.9 km
+J/OQS-12 [AN/SQS-31 Mod] - (1971) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 7.4 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+日本,DE 215 Chikugo - 1986, DE - Destroyer Escort,165,25,93,10.8,3.5,1800,1530, Maritime Self-Defense Force, 4x Mitsubishi 28VBC-38 Diesels,1986,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/NOLR-5 - (For Japan) ESM -  ELINT Max Range: 926 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+AN/SPG-35 [Mk56 GFCS] - (1971) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 25.9 km
+J/OQS-3 [AN/SQS-23] - (1971) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Twin Bofors DP Burst [8 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DE 215 Chikugo - 1975, DE - Destroyer Escort,165,25,93,10.8,3.5,1800,1530, Maritime Self-Defense Force, 4x Mitsubishi 28VBC-38 Diesels,1975,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/NOLR-5 - (For Japan) ESM -  ELINT Max Range: 926 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+AN/SPG-35 [Mk56 GFCS] - (1971) Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Short-Range Max Range: 25.9 km
+J/OQS-3 [AN/SQS-23] - (1971) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Twin Bofors DP Burst [8 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DE 223 Yoshino [Chikugo] - 1986, DE - Destroyer Escort,165,25,93,10.8,3.5,1800,1530, Maritime Self-Defense Force, 4x Mitsubishi 28VBC-38 Diesels,1986,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/NOLR-5 - (For Japan) ESM -  ELINT Max Range: 926 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-16C - (1971) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/OPS-19 - (1971) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (1971) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Twin Bofors DP Burst [8 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+"
+日本,DE 223 Yoshino [Chikugo] - 1975, DE - Destroyer Escort,165,25,93,10.8,3.5,1800,1530, Maritime Self-Defense Force, 4x Mitsubishi 28VBC-38 Diesels,1975,"AN/SQS-35(J) - (For Japan) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 11.1 km
+J/NOLR-5 - (For Japan) ESM -  ELINT Max Range: 926 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/OPS-16C - (1971) Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+J/OPS-19 - (1971) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OQS-3 [AN/SQS-23] - (1971) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/70 Twin Bofors DP Burst [8 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+RUR-5A Mod 4 ASROC RTT [Type 73] - -  (Japan) Guided Weapon -  Subsurface Max: 18.5 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DE 227 Yubari - 1986, DE - Destroyer Escort,98,25,91,10.8,3.6,1760,1470, Maritime Self-Defense Force," 1x Mitsubishi 6DRV 35/44 Diesel, 1x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbine, CODOG",1986,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-19 - (Assoc w OLR-3) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+"
+日本,DE 227 Yubari - 1990, DE - Destroyer Escort,98,25,91,10.8,3.6,1760,1470, Maritime Self-Defense Force," 1x Mitsubishi 6DRV 35/44 Diesel, 1x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbine, CODOG",1990,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-19 - (Assoc w OLR-3) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+"
+日本,DE 227 Yubari - 1983, DE - Destroyer Escort,98,25,91,10.8,3.6,1760,1470, Maritime Self-Defense Force," 1x Mitsubishi 6DRV 35/44 Diesel, 1x Kawasaki-Rolls-Royce Olympus TM-3B Gas Turbine, CODOG",1983,"J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLR-6 - (Assoc w OLR-3) ESM -  ELINT Max Range: 926 km
+J/OPS-19 - (Assoc w OLR-3) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OQS-4 Mod 2 [Improved AN/SQS-23] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 37 km
+","Bofors 375mm ASW Rocket Salvo [4 rnds] - -   Rocket -  Subsurface Max: 3.7 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RGM-84A Harpoon IP - -  (1977) Guided Weapon -  Surface Max: 120.4 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,DE 229 Abukuma - 1989, DE - Destroyer Escort,115,27,109,13.4,3.8,2550,2050, Maritime Self-Defense Force," 2x Mitsubishi S12U MTK S200 Diesels, 2x Kawasaki-Rolls-Royce Spey SM-1C Gas Turbines, CODOG",1989,"J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OAX-1B [IR] - (Gun) Infrared -  Infrared, Surveillance Camera Max Range: 27.8 km
+J/OQS-8 [AN/SQS-56] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+J/NOLR-8 - (1990, Unkn ECM element) ESM -  ELINT Max Range: 926 km
+J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+日本,"DE 229 Abukuma - 2000, TASS, Mk31 RAM", DE - Destroyer Escort,115,27,109,13.4,3.8,2550,2050, Maritime Self-Defense Force," 2x Mitsubishi S12U MTK S200 Diesels, 2x Kawasaki-Rolls-Royce Spey SM-1C Gas Turbines, CODOG",2000,"J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OAX-1B [IR] - (Gun) Infrared -  Infrared, Surveillance Camera Max Range: 27.8 km
+J/OQS-8 [AN/SQS-56] - (Gun) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+J/OQR-2 TACTASS [AN/SQR-19A(V)] - (Gun) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/NOLR-8 - (1990, Unkn ECM element) ESM -  ELINT Max Range: 926 km
+J/OLT-3 - (Assoc w NOLR-6) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+20mm/85 Mk15 Phalanx Blk 0 Burst [200 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ RUR-5A Mod 4 ASROC RTT [Mk46 Mod 5] - -   Guided Weapon -  Subsurface Max: 18.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ RIM-116B RAM Blk I - -  (2001) Guided Weapon -  Air Max: 11.1 km. Surface Max: 11.1 km. 
+"
+日本,"FFM 1 Mogami - 2022, 30DX, FFBNW Mk41 VLS", FFG - Guided Missile Frigate,90,30,133,16.3,4.7,5500,3900, Maritime Self-Defense Force," 2x MAN 12V28/33D Diesels, 1x MT-30 Gas Turbine, CODAG",2022,"J/OPY-2 VSR -  Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+J/OPY-2 MFR -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/NOLQ-3E [ECM] - (Mogami) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3E [ESM] - (Mogami) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OAX-3 [IR] - (Mogami) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 83.3 km
+J/OAX-3 [LLTV] - (Mogami) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 83.3 km
+J/OQQ-25 VDS - (Mogami) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 44.4 km
+J/OQQ-25 TASS - (Mogami) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQQ-11 - (Mine Avoidance) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+","127mm/62 Mk187 HE-MFF [Mk64 HiCap Body, Mk419 Fuse] - -  (2009, Land, ASuW, AAW, Multi-Function Fuze) Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk186 HE-MOFN [Mk64 HiCap Body, Mk437 Fuse] - -  (2015, Land and ASuW, No AAW, Multi-Option Fuze Navy) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+RIM-116C RAM Blk II - -  (2015) Guided Weapon -  Air Max: 18.5 km. Surface Max: 18.5 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+Type 97 - -  (1997, G-RX4) Torpedo -  Subsurface Max: 7.4 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,FFM 13 [Mod. Mogami Class] - 2025, FFG - Guided Missile Frigate,90,30,142,17,4.7,6800,4880, Maritime Self-Defense Force," 2x MAN 12V28/33D Diesels, 1x MT-30 Gas Turbine, CODAG",2025,"J/OPY-2 VSR -  Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+J/OPY-2 MFR -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/NOLQ-3E [ECM] - (Mogami) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3E [ESM] - (Mogami) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OAX-3 [IR] - (Mogami) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 83.3 km
+J/OAX-3 [LLTV] - (Mogami) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 83.3 km
+J/OQQ-25 VDS - (Mogami) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 44.4 km
+J/OQQ-25 TASS - (Mogami) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQQ-11 - (Mine Avoidance) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+","127mm/62 Mk187 HE-MFF [Mk64 HiCap Body, Mk419 Fuse] - -  (2009, Land, ASuW, AAW, Multi-Function Fuze) Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk186 HE-MOFN [Mk64 HiCap Body, Mk437 Fuse] - -  (2015, Land and ASuW, No AAW, Multi-Option Fuze Navy) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+RIM-116C RAM Blk II - -  (2015) Guided Weapon -  Air Max: 18.5 km. Surface Max: 18.5 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+"
+日本,"FFM 7 [Mogami Class] - 2025, 30DX", FFG - Guided Missile Frigate,90,30,690,16.3,4.7,5500,3900, Maritime Self-Defense Force," 2x MAN 12V28/33D Diesels, 1x MT-30 Gas Turbine, CODAG",2025,"J/OPY-2 VSR -  Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 324.1 km
+J/OPY-2 MFR -  Radar -  Radar, FCR, Surface-to-Air & Surface-to-Surface, Medium-Range Max Range: 222.2 km
+J/NOLQ-3E [ECM] - (Mogami) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+J/NOLQ-3E [ESM] - (Mogami) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+J/OAX-3 [IR] - (Mogami) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 83.3 km
+J/OAX-3 [LLTV] - (Mogami) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 83.3 km
+J/OQQ-25 VDS - (Mogami) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 44.4 km
+J/OQQ-25 TASS - (Mogami) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+J/OQQ-11 - (Mine Avoidance) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+","127mm/62 Mk187 HE-MFF [Mk64 HiCap Body, Mk419 Fuse] - -  (2009, Land, ASuW, AAW, Multi-Function Fuze) Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk186 HE-MOFN [Mk64 HiCap Body, Mk437 Fuse] - -  (2015, Land and ASuW, No AAW, Multi-Option Fuze Navy) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+RIM-116C RAM Blk II - -  (2015) Guided Weapon -  Air Max: 18.5 km. Surface Max: 18.5 km. 
+SSM-2 [Type 17] - -  (Japan, Naval Type 12) Guided Weapon -  Surface Max: 400 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ RIM-162B ESSM - -  (2004, Non-AEGIS, Mk41) Guided Weapon -  Air Max: 55.6 km. Surface Max: 46.3 km. 
+Type 07 VL-ASROC [Type 97] - -   Guided Weapon -  Subsurface Max: 55.6 km. 
+"
+日本,"LCAC 2101 LA-01 - 1998, 8x", LCAC - Air Cushion Landing Craft,5,48,26.8,14.3,0,182,155, Maritime Self-Defense Force, 4x TF40B Gas Turbines,1998,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,LCM-6 - 0, LCM - Mechanized Landing Craft,5,11,17.1,4.3,0,65,62, Maritime Self-Defense Force, 2x Detroit 8V-71 Diesels,0,,
+日本,LCU 2001 - 1988, LSU - Utility Landing Ship ,28,12,52,8.7,1.6,540,420, Maritime Self-Defense Force, 2x Mitsubishi S6U-MTK Gas Turbines,1988,"J/OPS-9 - (Type 978 Mod) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+","20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,LCVP - 0, LCVP - Vehicle and Personnel Landing Craft,5,11,11.5,3.3,0.9,0,9, Maritime Self-Defense Force, 1x Grey Diesel,0,,"7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"LST 4001 Osumi - 1998, 2x LM-1 LCAC", LPD - Amphibious Transport Dock Vessel,135,22,178,25.8,6,13000,13000, Maritime Self-Defense Force, 2x Mitsui-SEMT-Pielstick 16V42M-A Diesels,1998,"J/OPS-20 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-18A -  Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+"," 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"LST 4101 Atsumi - 1973, 2x LCVP, 1x LCM-6", LST - Tank Landing Ship,100,14,89,13,2.8,2470,1550, Maritime Self-Defense Force, 2x Kawasaki-M.A.N. V8V 22/30 AMTL Diesels,1973,"J/OPS-9 - (Type 978 Mod) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+日本,"LST 4151 Miura - 1975, 2x LCVP, 2x LCM-6", LST - Tank Landing Ship,118,14,98,14,3,3200,2000, Maritime Self-Defense Force, 2x Kawasaki-M.A.N. V8V 22/30 AMTL Diesels,1975,"J/OPS-18A -  Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+日本,MMC 951 Souya - 1974, ML - Minelayer ,185,18,99,15,4.2,3300,2150, Maritime Self-Defense Force, 4x Kawasaki-M.A.N. V6V 22/30ATL Diesels,1974,"J/ZQS-1B -  Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Avoidance Max Range: 0.4 km
+J/OPS-16C -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SQS-11A -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","20mm/80 Mk10 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,MMC 951 Souya - 1988, ML - Minelayer ,185,18,99,15,4.2,3300,2150, Maritime Self-Defense Force, 4x Kawasaki-M.A.N. V6V 22/30ATL Diesels,1988,"J/ZQS-1B -  Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Avoidance Max Range: 0.4 km
+J/OPS-16C -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SQS-11A -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+日本,"MSC 601 Hirashima [Pr.16] - 2008, 1x S-10 ROV", MSC - Coastal Minesweeper ,45,14,57,9.8,3,650,570, Maritime Self-Defense Force, 2x Shibaabura 6NMU Diesels,2008,"J/ZQS-4 - (S-8 Control) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 1.1 km
+J/OPS-39 - (S-8 Control) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Generic Mechanical Cable Cutter Mine Sweep - (S-8 Control) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic Mine Sweep - (S-8 Control) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Acoustic Influence Mine Sweep - (S-8 Control) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSC 604 Enoshima - 2012, 1x S-10 ROV", MSC - Coastal Minesweeper ,45,14,63,9.8,2.5,650,570, Maritime Self-Defense Force, 2x Shibaabura 6NMU Diesels,2012,"J/ZQS-4 - (S-8 Control) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 1.1 km
+J/OPS-39 - (S-8 Control) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Mechanical Cable Cutter Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Acoustic Influence Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+","20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSC 649 Hatsushima - 1979, 1x S-4 ROV", MSC - Coastal Minesweeper ,45,14,55,9.4,2.5,0,440, Maritime Self-Defense Force, 2x 12ZC15/20 I Diesels,1979,"J/OPS-9 - (Type 978 Mod) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+J/ZQS-2B [Type 193M] - (S-4 Control) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Reconnaissance Max Range: 0.6 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic Mine Sweep - (80m depth) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+S-2 Acoustic Influence Mine Sweep - (80m depth) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSC 670 Awashima [Improved Hatsushima] - 1990, 1x S-4 ROV", MSC - Coastal Minesweeper ,45,14,58,9.4,2.9,0,490, Maritime Self-Defense Force, 2x 16NMU-TA1 Diesels,1990,"S-2 Acoustic Influence Mine Sweep -  Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+J/ZQS-2B [Type 193M] - (S-4 Control) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Reconnaissance Max Range: 0.6 km
+J/OPS-18B - (S-4 Control) Radar -  Radar, Surface Search, Short-Range Max Range: 74.1 km
+Generic Magnetic Mine Sweep - (S-4 Control) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSC 672 Uwajima - 1991, 1x S-4 / S-7-1 ROV", MSC - Coastal Minesweeper ,45,14,57.7,9.4,4.2,590,490, Maritime Self-Defense Force, 2x Mitsubishi 6NMS-TAI Diesels,1991,"J/OPS-9 - (Type 978 Mod) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+J/ZQS-3 [Type 2093M] - (S-7 Control) VDS, Active Only Sonar -  VDS, Active-Only Mine Hunting Variable Depth Sonar [Detection & Classification] Max Range: 1.1 km
+S-2 Acoustic Influence Mine Sweep - (S-7 Control) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+Generic Magnetic Mine Sweep - (S-7 Control) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSC 681 Sugashima - 1999, 2x PAP 104 Mk5 ROV", MSC - Coastal Minesweeper ,37,14,58,9.5,2.5,620,510, Maritime Self-Defense Force, 2x 8NMU-TA1 Diesels,1999,"Type 2093 -  VDS, Active Only Sonar -  VDS, Active-Only Mine Hunting Variable Depth Sonar [Detection & Classification] Max Range: 1.1 km
+J/OPS-39 -  Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Oropesa Mk6 Mechanical Cable Cutter Sweep - (Japan) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Mini-Dyad Magnetic Sweep - (1999, Australia) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Acoustic Influence Mine Sweep - (1999, Australia) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSO 301 Yaeyama - 1993, 1x S-7 / S-8 ROV", MSO - Ocean Minesweeper ,60,14,67,11.8,3.1,1250,1000, Maritime Self-Defense Force, 2x 6NMU-TA1 Diesels,1993,"J/ZQS-3 [Type 2093M] - (S-7 Control) VDS, Active Only Sonar -  VDS, Active-Only Mine Hunting Variable Depth Sonar [Detection & Classification] Max Range: 1.1 km
+J/OPS-39 - (S-7 Control) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (80m depth) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+S-2 Acoustic Influence Mine Sweep - (80m depth) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+AN/AQS-14 - (Ship Installation, Japan) VDS, Active Only Sonar -  VDS, Active-Only Mine Reconnaissance Variable Depth Sonar Max Range: 0.7 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,"MSO 304 Awaji - 2017, 2x ROV", MSO - Ocean Minesweeper ,55,14,67,11,5.2,0,690, Maritime Self-Defense Force, 2x Shibaabura 6NMU Diesels,2017,"J/OQQ-10 - (ZQS-4 VDS) VDS, Active Only Sonar -  VDS, Active-Only Mine Hunting Variable Depth Sonar [Detection & Classification] Max Range: 1.1 km
+J/OPS-39 - (ZQS-4 VDS) Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Searchlight - (3rd Gen, Weapon Director) Visual -  Visual, Searchlight Max Range: 0.9 km
+Generic Mechanical Cable Cutter Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Magnetic Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Magnetic Influence -  Mine Sweep, Magnetic Influence Max Range: 0 km
+Generic Acoustic Influence Mine Sweep - (3rd Gen, Weapon Director) Mine Sweep, Acoustic Influence -  Mine Sweep, Acoustic Influence Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+","20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,MST 462 Hayase - 1972, MST - Minesweeper Tender,185,18,99,14.5,4.1,0,2000, Maritime Self-Defense Force, 4x Kawasaki-M.A.N. V6V 22/30ATL Diesels,1972,"J/ZQS-1B -  Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Avoidance Max Range: 0.4 km
+J/OPS-16C -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SQS-11A -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+","20mm/80 Mk10 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Type 73 - -  (Japan, 1974, Improved Mk44, 3nm) Torpedo -  Subsurface Max: 3.7 km. 
+"
+日本,MST 462 Hayase - 1988, MST - Minesweeper Tender,180,18,99,14.5,4.1,0,2000, Maritime Self-Defense Force, 4x Kawasaki-M.A.N. V6V 22/30ATL Diesels,1988,"J/ZQS-1B -  Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Avoidance Max Range: 0.4 km
+J/OPS-16C -  Radar -  Radar, Surface Search, Short-Range Max Range: 55.6 km
+AN/SQS-11A -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+J/FCS-1B [Radar] - (Group, Type 72, 76mm gun) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+J/FCS-1B [TV Camera] - (Group, Type 72, 76mm gun) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+J/OPS-14A - (1971) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+76mm/50 Twin Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+日本,"MST 463 Uraga - 1997, FFBNW 76mm Gun", MST - Minesweeper Tender,161,22,141,22,5.4,8400,5650, Maritime Self-Defense Force, 2x Mitsui 12V42M-A Diesels,1997,"J/OPS-39C -  Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+",
+日本,MST 464 Bungo [Uraga Class] - 1998, MST - Minesweeper Tender,161,22,141,22,5.4,8400,5650, Maritime Self-Defense Force, 2x Mitsui 12V42M-A Diesels,1998,"J/OPS-39C -  Radar -  Radar, Surface Search & Navigation Max Range: 55.6 km
+J/OPS-14B - (1975) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 148.2 km
+J/FCS-2-22F [FCR] - (Gun, PESA) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/FCS-2-22F [TV Camera] - (Gun, PESA) Visual -  Visual, Weapon Director TV Camera Max Range: 148.2 km
+J/FCS-2-22F [IR Camera] - (Gun, PESA) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+J/FCS-2-22F [Laser Rangefinder] - (Gun, PESA) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 20.4 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+日本,"PG 01 [Mod Sparviero, 1-Go] - 1993, PG 821", PCFG - Fast Guided Missile Patrol Craft,10,47,22.9,7,1.9,61,50, Maritime Self-Defense Force, 1x GE LM 500 CODOG,1993,"J/OPS-28C - (1983) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 203.7 km
+","20mm/76 Sea Vulcan Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+日本,PG 824 Hayabusa - 2002, PCFG - Fast Guided Missile Patrol Craft,21,45,50.1,8.4,4.2,240,200, Maritime Self-Defense Force," 3x General Electric LM-500-G07 Gas Turbines, 3x Pump-Jet Propulsion",2002,"J/OPS-20C -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-18-3 -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 101.9 km
+J/FCS-2-21 [FCR] - (Gun) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 46.3 km
+J/OAX-2 [IR] - (Gun) Infrared -  Infrared, Surveillance Camera Max Range: 27.8 km
+J/OLR-9 - (Gun) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","SSM-1B [Type 90] - -  (Japan, 1992, Shipborne) Guided Weapon -  Surface Max: 148.2 km. 
+ RGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+Mk182 SRBOC Chaff [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+日本,"PL 01 Nojima - 1989, Renamed Oki in 1997", PB - Patrol Boat,39,20,85,10.5,3.5,1500,993, Coast Guard, 2x Fuji S540B Diesels,1989,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Side Scan Sonar - (Short Range MF) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 5.6 km
+","20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 02 Ojika - 1991, 7x, Renamed Erimo", PB - Patrol Boat,38,20,91.4,11,3.5,2006,1883, Coast Guard, 2x Fuji S540B Diesels,1991,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 101 Shiretoko - 1978, 28x, Initial Batch, 40mm & 20mm", PB - Patrol Boat,41,20,77.8,9.6,3.42,1360,974, Coast Guard, 2x Niigata 8MA 40 Diesels,1978,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 101 Shiretoko - 1978, 28x, Initial Batch, Weps Replaced by 20mm JM61-M", PB - Patrol Boat,41,20,77.8,9.6,3.42,1360,974, Coast Guard, 2x Niigata 8MA 40 Diesels,1978,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 101 Shiretoko - 1978, 28x, Latter Batch, 35mm Twin Oerlikon", PB - Patrol Boat,41,20,77.8,9.6,3.42,1360,974, Coast Guard, 2x Niigata 8MA 40 Diesels,1978,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 51 Hida - 2006, 3x", PCF - Fast Patrol Craft,30,30,95,12.6,4,2000,1800, Coast Guard, 4x Diesels,2006,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (48nm) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+JM61R-MS Director [IR] - (Also for JM61-RFS Mk2, Other Guns) Infrared -  Infrared, Weapon Director & Target Tracking and Identification Camera Max Range: 185.2 km
+JM61R-MS Director [TV Camera] - (Also for JM61-RFS Mk2, Other Guns) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+","40mm/70 Mk3 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PL 61 Hateruma - 2008, 9x", PCF - Fast Patrol Craft,30,30,89,11,4,0,1350, Coast Guard, 4x Diesels,2008,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (48nm) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+","30mm Bushmaster II HE Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,PLH 01 Souya - 1978, OPV - Offshore Patrol Vessel,71,21,98.6,15.6,5.2,4089,3562, Coast Guard, 2x Nippon Kokan-Pielstick 12 PC2.5 V400 Diesels,1978,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PLH 02 Tsugaru - 1979, 7x", OPV - Offshore Patrol Vessel,56,22,105.4,14.6,4.85,4037,3730, Coast Guard, 2x SEMT-Pielstick 16 PC2.5 V400 Diesels,1979,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/70 Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PLH 02 Tsugaru - 0, Date Unkn, 35mm Twin Oerlikon and JM61-M", OPV - Offshore Patrol Vessel,56,22,105.4,14.6,4.85,4037,3730, Coast Guard, 2x SEMT-Pielstick 16 PC2.5 V400 Diesels,0,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,PLH 09 Ryukyu [Mod. Tsugaru] - 2000, OPV - Offshore Patrol Vessel,56,22,105.4,14.6,4.85,4037,3730, Coast Guard, 2x SEMT-Pielstick 16 PC2.5 V400 Diesels,2000,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-1576 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+JM61R-MS Director [TV Camera] - (Helicopter Approach) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PLH 21 Mizuho - 1986, 2x", OPV - Offshore Patrol Vessel,130,24,130,15.5,5.25,4960,5315, Coast Guard, 2x IHI-SEMT-Pielstick 16 PC2.5 V400 Diesels,1986,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,"PLH 21 Mizuho - 0, Date Unkn, JM61-RFS Mk2, Renamed Fuso in 2019", OPV - Offshore Patrol Vessel,130,24,130,15.5,5.25,4960,5315, Coast Guard, 2x IHI-SEMT-Pielstick 16 PC2.5 V400 Diesels,0,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+JM61R-MS Director [IR] - (Also for JM61-RFS Mk2, Other Guns) Infrared -  Infrared, Weapon Director & Target Tracking and Identification Camera Max Range: 185.2 km
+JM61R-MS Director [TV Camera] - (Also for JM61-RFS Mk2, Other Guns) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,PLH 31 Shikishima - 1992, OPV - Offshore Patrol Vessel,140,25,150,16.5,9,9350,7175, Coast Guard, 2x IHI-SEMT-Pielstick 16 PC2.5 V400 Diesels,1992,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+J/OPS-14C - (1988) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+JM61R-MS Director [TV Camera] - (Helicopter Approach) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+","35mm/90 Twin Frag Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+"
+日本,PLH 32 Akitsushima [Mod. Shikishima] - 2013, OPV - Offshore Patrol Vessel,140,25,150,16.5,9,9350,7175, Coast Guard, 2x IHI-SEMT-Pielstick 16 PC2.5 V400 Diesels,2013,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+JM61R-MS Director [IR] - (Also for JM61-RFS Mk2, Other Guns) Infrared -  Infrared, Weapon Director & Target Tracking and Identification Camera Max Range: 185.2 km
+JM61R-MS Director [TV Camera] - (Also for JM61-RFS Mk2, Other Guns) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","40mm/70 Mk3 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,PLH 33 Reimei [Mod. Shikishima] - 2020, OPV - Offshore Patrol Vessel,140,25,150,16.5,9,9350,7175, Coast Guard, 2x IHI-SEMT-Pielstick 16 PC2.5 V400 Diesels,2020,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+","40mm/70 Mk4 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+日本,PLH 41 Mizuho - 2019, OPV - Offshore Patrol Vessel,140,25,134,15.8,5.5,0,6000, Coast Guard, 4x Diesels,2019,"JMS-1596 -  Radar -  Radar, Navigation Max Range: 37 km
+JMA-8303 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+JMA-3000 - (Helicopter Approach) Radar -  Radar, Shipboard Air Traffic Control (SATC) Max Range: 22.2 km
+JM61R-MS Director [IR] - (Also for JM61-RFS Mk2, Other Guns) Infrared -  Infrared, Weapon Director & Target Tracking and Identification Camera Max Range: 185.2 km
+JM61R-MS Director [TV Camera] - (Also for JM61-RFS Mk2, Other Guns) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+JM61R-MS Director [TV Camera] - (Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+","40mm/70 Mk4 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/76 JM61 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"

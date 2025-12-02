@@ -1,0 +1,184 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),长度(m),宽度(m),吃水(m),满载排水量(t),排水量(t),操作者,推进系统,服役时间,传感器/电子战系统,武器/搭载
+越南,"CSB 8020 [Hamilton Class] - 2018, 2x, Ex-Morganthau, Midgett", WHEC - Coast Guard High Endurance Cutter,177,29,115.4,13.1,4.3,3050,2716, Coast Guard," 2x Fairbanks-Morse 38TD8-1/8 Diesels, 2x Pratt & Whitney FT4-A6 Gas Turbines, CODOG",2018,"AN/WLR-1H(V)7 -  ESM -  ELINT Max Range: 926 km
+AN/SPS-73 - (2001) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+AN/SPS-64(V)6 [RM 1250 6X] - (50kW, USCG, 1x 50kW + 1x 60kW antenna) Radar -  Radar, Surface Search & Navigation Max Range: 64.8 km
+Mk92 Mod 1 CAS - (GFCS, WM.28) Radar -  Radar, FCR, Weapon Director Max Range: 118.5 km
+","76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk186 TORCH Flare [Seduction] - -  (1979) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+越南,"HQ 02 Tran Quang Khai [Casco Class] - 1985, Only HQ 17 Pham Ngu Lao was captured", PF - Patrol Frigate,200,18,94.7,12.52,4.09,2800,1766, Navy, 2x Diesels,1985,"AN/SPS-29 -  Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+Mk34 - (GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 18.5 km
+","127mm/38 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+127mm/38 AA-VT [AntiAircraft Common] - -  (USN, Anti-Aircraft Frag) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+ SS-N-2a Styx [P-15] - -  (1961) Guided Weapon -  Surface Max: 46.3 km. Land Max: 46.3 km. 
+25mm/80 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+37mm/63 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+"
+越南,"HQ 02 Tran Quang Khai [Casco Class] - 1975, Only HQ 17 Pham Ngu Lao was captured", PF - Patrol Frigate,200,18,94.7,12.52,4.09,2800,1766, Navy, 2x Diesels,1975,"AN/SPS-29 -  Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+Mk34 - (GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 18.5 km
+","127mm/38 HE-PD [HiCap] - -  (USN) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+127mm/38 AA-VT [AntiAircraft Common] - -  (USN, Anti-Aircraft Frag) Gun -  Air Max: 2.8 km. Surface Max: 16.7 km. Land Max: 16.7 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+81mm HE Mortar - -   Gun -  Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+越南,"HQ 03 Dai Ky [Savage Class] - 1975, Ex-USS Forster, Captured 1975, Ex-Edsall class modified to Radar Pickets", FF - Frigate,170,21,93.3,11.2,3.2,1850,1590, Navy, 4x Fairbanks-Morse 38D8-1/8 Geared Diesels,1975,"AN/SPS-29 -  Radar -  Radar, Air Search, 2D Medium-Range Max Range: 268.5 km
+AN/SPS-10B -  Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-8A HF -  Radar -  Radar, Height-Finder, Medium-Range Max Range: 175.9 km
+","76mm/50 HE - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+76mm/50 Frag - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+"
+越南,"HQ 09 [Pr.159AE Petya III] - 1979, 2x", FFL - Corvette,106,29,82.3,9.2,2.9,1140,1000, Navy, 2x M-2BE Gas Turbines,1979,"Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Mare Tail [MG-325 Vega] - (Assoc w Bull Nose (Orion) & Bull Nose (Titan-2)) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 14.8 km
+Hawk Screech [Fut-B] - (GFCR, 45mm, 57mm, 76mm, 100mm) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Generic TV Camera - (1st Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Slim Net [Fut-N] - (1st Gen, Weapon Director) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 148.2 km
+Don 2 - (1st Gen, Weapon Director) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MG-312 Titan] - (1st Gen, Weapon Director) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+","SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+越南,"HQ 09 [Pr.159AE Petya III] - 2000, 2x", FFL - Corvette,106,29,82.3,9.2,2.9,1140,1000, Navy, 2x M-2BE Gas Turbines,2000,"Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Hawk Screech [Fut-B] - (GFCR, 45mm, 57mm, 76mm, 100mm) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Generic TV Camera - (1st Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Slim Net [Fut-N] - (1st Gen, Weapon Director) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 148.2 km
+Don 2 - (1st Gen, Weapon Director) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+25mm/60 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+越南,"HQ 11 Dinh Tien Hoang [SKR Gepard 3.9, Pr.1166.1E] - 2011", FFG - Guided Missile Frigate,110,27,102.2,13.76,3.7,1930,1500, Navy," 1x 61D Diesel, 2x Gas Turbines, CODOG",2011,"Band Stand [Monolit, Active C-Band Element] - (SSM FCR, OTH, SS-N-22) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 185.2 km
+Band Stand [Monolit, Passive Element] - (SSM FCR, OTH, SS-N-22) ESM -  ELINT w/ OTH Targeting Max Range: 463 km
+Band Stand [Monolit, Active X-Band Element] - (SSM FCR, SS-N-22) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 129.6 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Odd Box - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Hood Wink [Kolonka] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Mare Tail [MG-335M Platina] - (Assoc w Bull Nose (Platina)) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 27.8 km
+Bull Nose [MGK-335 Platina] - (1977, Assoc w Mare Tail & Steer Hide) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 27.8 km
+Cross Round [MR-352 Positiv ME-1] - (1977, Assoc w Mare Tail & Steer Hide) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+Bell Shroud - (Assoc w Bell Squat) ESM -  ELINT Max Range: 926 km
+Bell Squat - (Assoc w Bell Shroud) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-10 Chaff [SR-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-10 Flare [SO-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Twin Gatling Gsh-6-30KD [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-24 Grinch [9M337 Sosna-RA] - -  (2011, Palash, Anti-SSM Capable) Guided Weapon -  Air Max: 9.3 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SET-65M Enot-2 [NATO ET-80A[76]] - -  (1973, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+14.5mm MG Burst [20 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+越南,"HQ 13 [Pr.159A Petya II] - 1984, 3x", FFL - Corvette,106,32,82.3,9.2,2.9,1110,970, Navy, 2x M-2B Gas Turbines,1984,"Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Mare Tail [MG-325 Vega] - (Assoc w Bull Nose (Orion) & Bull Nose (Titan-2)) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 14.8 km
+Hawk Screech [Fut-B] - (GFCR, 45mm, 57mm, 76mm, 100mm) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Generic TV Camera - (1st Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Slim Net [Fut-N] - (1st Gen, Weapon Director) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 148.2 km
+Don 2 - (1st Gen, Weapon Director) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MG-312 Titan] - (1st Gen, Weapon Director) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+","SET-40M [MGT-2] - -  (1969, Small-Ship ASW Torpedo) Torpedo -  Subsurface Max: 5.6 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+"
+越南,"HQ 13 [Pr.159A Petya II] - 2000, 3x", FFL - Corvette,106,32,82.3,9.2,2.9,1110,970, Navy, 2x M-2B Gas Turbines,2000,"Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Hawk Screech [Fut-B] - (GFCR, 45mm, 57mm, 76mm, 100mm) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Generic TV Camera - (1st Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Slim Net [Fut-N] - (1st Gen, Weapon Director) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 148.2 km
+Don 2 - (1st Gen, Weapon Director) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+25mm/60 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+越南,"HQ 261 [Pr.10412 Svetlyak] - 2003, 2x, +4x '11-12", PCF - Fast Patrol Craft,28,30,49.5,9.2,2.5,365,333, Navy, 3x MTU-4000 Diesels,2003,"Furuno FR-2150W -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Lamb Tail [MG-349M Ros-K] - (Ship) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 5.6 km
+","AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+"
+越南,HQ 331 [Pr.206M Turya] - 1984, PHT - Hydrofoil Torpedo Boat ,25,36,39.5,13.6,1.6,250,218, Navy, 3x M-504B Diesels,1984,"Generic TV Camera - (2nd Gen, Surveillance, 8x Magnification) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Foal Tail [MG-339 Shelon] - (1969) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 7.4 km
+Muff Cobb [Radar] - (Group, 57mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Muff Cobb [TV Camera] - (Group, 57mm GFCR) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Pot Drum [MR-102 Balkan] - (Group, 57mm GFCR) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+25mm/80 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+57mm/70 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 8.3 km. Land Max: 8.3 km. 
+53-57 Pattern Runner [NATO 53-56] - -  (1957, Ship) Torpedo -  Surface Max: 7.4 km. 
+"
+越南,"HQ 354 [Pr.205ER Osa II] - 1980, 8x", PCFG - Fast Guided Missile Patrol Craft,30,35,38.6,7.6,1.8,235,192, Navy, 3x M-504B Diesels,1980,"Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Square Tie [MR-331 Rangout] - (SS-N-2 FCR) Radar -  Radar, FCR, Surface-to-Surface Max Range: 74.1 km
+Cygnus [ESM] - (Anaren) ESM -  ELINT Max Range: 926 km
+Cygnus [ECM] - (Anaren) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Cutlass E - (Small Ship) ESM -  ELINT Max Range: 926 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2b Styx [P-15U] - -  (1966) Guided Weapon -  Surface Max: 46.3 km. Land Max: 46.3 km. 
+"
+越南,"HQ 371 [Tarantul I, Pr.1241RE] - 1995", PCFG - Fast Guided Missile Patrol Craft,37,36,56.1,10.2,2.2,455,385, Navy, 2x M-15E Gas Turbines,1995,"Foal Tail [MG-339 Shelon] - (1969) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 7.4 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Kivach - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Hood Wink [Kolonka] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Plank Shave [3Ts-25 Garpun] - (SSM FCR, SS-N-2D) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+","AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SS-N-2d Improved Styx [P-22, IR] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+"
+越南,HQ 375 [Pr.1241.8 Tarantul V] - 2013, PCFG - Fast Guided Missile Patrol Craft,41,36,59.9,11.5,2.5,457,391, Navy, 2x M-15E Gas Turbines,2013,"Wine Glass [MP-407] - (Ex-Football B, Assoc w Half Hat or Bell Bash) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Kivach - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Hood Wink [Kolonka] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Half Hat [MP-405] - (Assoc w Wine Glass) ESM -  ELINT Max Range: 926 km
+Cross Dome [MR-352 Positiv] - (Assoc w Wine Glass) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+76mm HE - -   Gun -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+"
+越南,"HQ 521 - 2009, 2x", LST - Tank Landing Ship,30,12,72,14.2,2.5,0,2014, Navy, 2x Diesels,2009,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+",
+越南,HQ 851 [Pr.266E Yurka] - 1980, MCM - Mine Countermeasures Ship ,56,17,52.1,9.4,2.65,560,519, Navy, 2x M-503B Diesels,1980,"Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Don 2 - (25mm & 30mm GFCR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Magnetic & Acoustic Mine Sweep - (25mm & 30mm GFCR) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+Generic Mechanical Cable Cutter Mine Sweep - (25mm & 30mm GFCR) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+"
+越南,HQ 927 Yet Kieu [Damen Rescue Gear Ship 9316] - 2021, ASR - Submarine Rescue Ship,100,16,93.11,15.99,4.25,0,3950, Navy, 2x Caterpillar 3516C-TA Diesels,2021,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+",
+越南,MPK SO1 [Pr.201M] - 1975, PC - Coastal Patrol Boat,27,28,41.9,6.1,1.8,212,187, Navy, 3x 30D Diesels,1975,"Pot Head [Reya] -  Radar -  Radar, Surface Search, Short-Range Max Range: 33.3 km
+Stag Hoof [Tamir-11/11M] - (Ship, MG-11) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Attack Max Range: 3.7 km
+","Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+RSL-12 ASW Rocket Salvo [5 rnds] - -  (1963, RBU-1200) Rocket -  Subsurface Max: 1.9 km. 
+25mm/60 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+越南,PSKA Zhuk [Pr.1400M Grif] - 1979, PB - Patrol Boat,10,30,23.8,5,1,40,36, Navy, 2x M-401B Diesels,1979,"Don 2 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","14.5mm/93 Twin MG Burst [20 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"

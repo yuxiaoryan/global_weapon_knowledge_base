@@ -1,0 +1,60 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+台湾,793 Hai Lung [Zwaardvis Mod Class] - 1988, SSK - Hunter-Killer Submarine ,67,20,220,66.9,8.4,6.7,2376, 1x Holec Electric Motor,1988,"Timnex 4CH(V)2 -  ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SIASS Bow Array -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+ZW.07 [Decca 1001] - (Submarine) Radar -  Radar, Surface Search & Navigation Max Range: 27.8 km
+SIASS Flank Array - (Submarine) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SIASS Acoustic Intercept - (Submarine) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+台湾,793 Hai Lung [Zwaardvis Mod Class] - 2010, SSK - Hunter-Killer Submarine ,67,20,220,66.9,8.4,6.7,2376, 1x Holec Electric Motor,2010,"Timnex 4CH(V)2 -  ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SIASS Bow Array -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+ZW.07 [Decca 1001] - (Submarine) Radar -  Radar, Surface Search & Navigation Max Range: 27.8 km
+SIASS Flank Array - (Submarine) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SIASS Acoustic Intercept - (Submarine) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (2000s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (2000s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+台湾,"793 Hai Lung [Zwaardvis Mod Class] - 2019, Mk48 Mod 5 ADCAP", SSK - Hunter-Killer Submarine ,67,20,220,66.9,8.4,6.7,2376, 1x Holec Electric Motor,2019,"Timnex 4CH(V)2 -  ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+SIASS Bow Array -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+ZW.07 [Decca 1001] - (Submarine) Radar -  Radar, Surface Search & Navigation Max Range: 27.8 km
+SIASS Flank Array - (Submarine) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SIASS Acoustic Intercept - (Submarine) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (2000s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (2000s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+SUT Mod 2 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+Mk48 Mod 5 ADCAP - -  (1991) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+"
+台湾,"Pinguin A1 ROV - 0, MWW 50 Class, Mine Search/Classification Vehicle", ROV - Remotely Operated Vehicle,0,8,200,3.5,1.5,0.7,1, Batteries,0,"Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+DDSX-11 - (Pinguin B3 ROV) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.7 km
+",
+台湾,"Pinguin B3 ROV - 0, MWW 50 Class, Mine Hunting/Killing Vehicle", ROV - Remotely Operated Vehicle,0,8,200,3.5,1.5,0.7,1, Batteries,0,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic Mechanical Cable Cutter Mine Sweep - (Submarine, 3rd Gen, Mine Reconnaissance) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+DDSX-11 - (Pinguin B3 ROV) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.7 km
+",
+台湾,"S-1 [Cosmos SX-404 Class] - 1970, 2x", SSM - Midget Submarine ,4,7,40,18.02,1.98,3,35, Diesels,1970,"Generic Submarine Periscope, Optical - (1960s, 1x/6x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 27.8 km
+",
+台湾,SS 711 Hai Kun - 2025, SSK - Hunter-Killer Submarine ,55,20,300,70,8.4,6.6,2700, Electric Motors,2025,"Type 2026 - (Type 2026 Replacement) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+AR-700S5 - (Submarine) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+TSM 2272 Octopus [DSUV 2H + DUUA 2D] - (DSUV 22 System, TSM 2295, Walrus, Zwaardvis) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+ZW.07 [Decca 1001] - (DSUV 22 System, TSM 2295, Walrus, Zwaardvis) Radar -  Radar, Surface Search & Navigation Max Range: 27.8 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+DUUG 5 - (TSM 2243, Assoc w DUUG 6, Used w DSUV 22/TSM 2233) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept, Surveillance Max Range: 27.8 km
+DUUG 6 [M5] - (TSM 2243, Assoc w DUUG 6, Used w DSUV 22/TSM 2233) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (2000s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (2000s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Mk48 Mod 6 ADCAP MOD - -  (2005) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+"

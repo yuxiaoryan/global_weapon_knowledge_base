@@ -1,0 +1,19 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+越南,HQ 182 Hanoi [PL-636M Kilo] - 2014, SS - Attack/Fleet Submarine ,52,20,240,73.8,9.9,6.2,2350, 1x PG165 Electric Motor,2014,"Shark Gill [MGK-400EM Rubikon] - (Assoc w MG-53, MG-519) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 27.8 km
+Mouse Roar [MG-519 Arfa] - (MGK-400 Rubikon Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Brick Pulp [MRP-25ZM] - (Kilo) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Snoop Tray 2 [MRK-50E Kaskad] - (Export) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+Quad Loop DF - (Export) ESM -  HF/DF Max Range: 926 km
+Acoustic Intercept [MG-53] - (MGK-400 Rubicon Suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Generic Submarine Periscope, Optical - (2010s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SA-N-8 Gremlin [9M36] - -  (9K34 Strela-3) Guided Weapon -  Air Max: 5.6 km. 
+ TEST-96 - -  (1980s, Export, Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+ TEST-71ME - -  (1980s, Kilo, Export) Torpedo -  Subsurface Max: 7.4 km. 
+"
+越南,"Pluto Plus ROV - 2020, Mine Disposal Vehicle", ROV - Remotely Operated Vehicle,0,7,400,2,0.6,0.6,1, Batteries,2020,"Generic Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal -  Mine Neutralization, Explosive Charge Mine Disposal Max Range: 0 km
+Generic LLTV - (Submarine, 3rd Gen, Mine Reconnaissance) Visual -  LLTV, Mine Reconnaissance Max Range: 0.1 km
+Generic ROV Mine Hunting Sonar - (Submarine) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Hunting [Detection & Classification] Max Range: 0.9 km
+",

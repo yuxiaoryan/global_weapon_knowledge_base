@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+"volcengine-python-sdk[ark]"

@@ -1,0 +1,136 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+印度,S 2 Arihant - 2016, SSBN - Nuclear Powered Ballistic Missile Submarine,95,24,300,111,11,15,6000," 1x CLWR-B1 Pressurized Water Reactor, 83MW",2016,"Generic Submarine Periscope, Optical - (2010s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Snoop Pair [MRKP-59] - (Improved Akula) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Porpoise - (Cutlass) ESM -  ELINT Max Range: 926 km
+Shark Gill [MGK-540 Skat-3] - (Cutlass) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Mouse Roar [MG-519 Arfa-M] - (MGK-500 Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Shark Rib [MGK-540 Skat-3] - (Flank Array) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Shark Tail [MG-541 Skat-3] - (Flank Array) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+Generic Acoustic Intercept - (Flank Array) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+","K-15 Sagarika [1000kg HE Conventional] - -  (India, B-05) Guided Weapon -  Land Max: 750.1 km. 
+K-15 Sagarika [15kT Nuclear] - -  (India, B-05) Guided Weapon -  Land Max: 750.1 km. 
+K-4 [15kT Nuclear] - -  (India) Guided Weapon -  Land Max: 3500.3 km. 
+53-65KE WH - -  (1972, Export, Submarine, Widely Used) Torpedo -  Surface Max: 7.4 km. 
+ TEST-71MKE - -  (1980s, Export) Torpedo -  Subsurface Max: 7.4 km. 
+MG-74 - -  (Torpedo Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ TEST-71ME - -  (1980s, Kilo, Export) Torpedo -  Subsurface Max: 7.4 km. 
+Generic Acoustic Decoy - -  (2010s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+印度,S 20 Kursura [PL-641M Foxtrot] - 1968, SS - Attack/Fleet Submarine ,70,17,250,91.3,7.5,5.1,1952, Diesels,1968,"Wolf Paw [GAS-372 Hercules-2M] - (Submarine, Gerkules-2M) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 3.7 km
+Quad Loop DF - (Submarine, Gerkules-2M) ESM -  HF/DF Max Range: 926 km
+Stop Light B [Nakat] - (Golf Ball) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Trout Cheek [MG-10M Feniks-M] - (With Svet Acoustic Intercept, November, Romeo, Foxtrot) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 18.5 km
+Snoop Tray 1 [RLK-101 Albatross] - (With Svet Acoustic Intercept, November, Romeo, Foxtrot) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+Pike Jaw [MG-200 Arktika] - (Attack Sonar) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Attack Max Range: 3.7 km
+Acoustic Intercept [MG-23 Svet-M] - (Romeo, Foxtrot, MG-200 Arktika Suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 27.8 km
+Generic Submarine Periscope, Optical - (1960s, 1x/6x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 27.8 km
+","SAET-60M WH - -  (1970, Submarine) Torpedo -  Surface Max: 5.6 km. 
+"
+印度,S 4 [Improved Arihant Class] - 2024, SSBN - Nuclear Powered Ballistic Missile Submarine,95,24,300,130,11,15,7000," 1x CLWR-B1 Pressurized Water Reactor, 83MW",2024,"Generic Submarine Periscope, Optical - (2010s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Snoop Pair [MRKP-59] - (Improved Akula) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Porpoise - (Cutlass) ESM -  ELINT Max Range: 926 km
+Shark Gill [MGK-540 Skat-3] - (Cutlass) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Mouse Roar [MG-519 Arfa-M] - (MGK-500 Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Shark Rib [MGK-540 Skat-3] - (Flank Array) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Shark Tail [MG-541 Skat-3] - (Flank Array) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+Generic Acoustic Intercept - (Flank Array) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+","K-15 Sagarika [1000kg HE Conventional] - -  (India, B-05) Guided Weapon -  Land Max: 750.1 km. 
+K-15 Sagarika [15kT Nuclear] - -  (India, B-05) Guided Weapon -  Land Max: 750.1 km. 
+K-4 [15kT Nuclear] - -  (India) Guided Weapon -  Land Max: 3500.3 km. 
+53-65KE WH - -  (1972, Export, Submarine, Widely Used) Torpedo -  Surface Max: 7.4 km. 
+ TEST-71MKE - -  (1980s, Export) Torpedo -  Subsurface Max: 7.4 km. 
+MG-74 - -  (Torpedo Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ TEST-71ME - -  (1980s, Kilo, Export) Torpedo -  Subsurface Max: 7.4 km. 
+Generic Acoustic Decoy - -  (2010s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"
+印度,S 44 Shishumar [Type 209-1500] - 1987, SSK - Hunter-Killer Submarine ,36,21,240,64.4,6.5,6.2,1660, Electric Motors,1987,"CSU 3-4 -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+AR-672 Phoenix I -  ESM -  ELINT Max Range: 926 km
+PRS 3-4 - (Ranging for CSU 3-2/3-4) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 11.1 km
+TRS 3110 Calypso IV [DRUA 33] - (Ranging for CSU 3-2/3-4) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+IPS CSU 3 - (Assoc w CSU 3) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SUT Mod 1 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 7.4 km. Subsurface Max: 7.4 km. 
+"
+印度,S 44 Shishumar [Type 209-1500] - 2000, SSK - Hunter-Killer Submarine ,36,21,240,64.4,6.5,6.2,1660, Electric Motors,2000,"TSM 2233 Eledone [DSUV 2H + DUUA 2D] - (DSUV 22 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+AR-672 Phoenix I - (DSUV 22 System = DSUV 2H + DUUA 2D) ESM -  ELINT Max Range: 926 km
+TRS 3110 Calypso IV [DRUA 33] - (DSUV 22 System = DSUV 2H + DUUA 2D) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2243 - (DUUG-5, Assoc w/ DSUV 22/TSM 2233) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+SERO 400 TV/EO Component - (1.5x/12x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+SERO 400 LLTV Component - (2000s/2010s, 1.5x/12x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+SERO 400 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+OMS 100 IR Component [QLR] - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SUT Mod 1 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 7.4 km. Subsurface Max: 7.4 km. 
+"
+印度,S 50 Kalvari [Scorpene] - 2017, SS - Attack/Fleet Submarine ,31,20,250,70,6.2,5.8,1870, AIP Motor,2017,"AR-900S -  ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+TRS 3110 Calypso IV [DRUA 33] -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+TSM 2243 - (DUUG-5, Assoc w/ DSUV 22/TSM 2233) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Series 30 SMS TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+Series 30 SMS LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+","CIRCE Torpedo Jammer - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+CIRCE Torpedo Decoy - -  (C303/S, C310, TAU, Submarine) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SUT Mod 1 - -  (Submarine, ASW & ASuW) Torpedo -  Surface Max: 7.4 km. Subsurface Max: 7.4 km. 
+"
+印度,S 55 Sindhughosh [PL-877E Kilo] - 2001, SSK - Hunter-Killer Submarine ,52,17,240,72.6,9.9,6.2,2325, 1x PG141 Electric Motor,2001,"Shark Gill [MGK-400 Rubikon] - (Assoc w MG-53, MG-519) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 27.8 km
+Acoustic Intercept [MG-53] - (MGK-400 Rubicon Suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Mouse Roar [MG-519 Arfa] - (MGK-400 Rubikon Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Brick Pulp [MRP-21 Zaliv-P] - (Victor, Charlie) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Snoop Tray 2 [MRK-50E Kaskad] - (Export) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Generic Submarine Periscope, Optical - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SA-N-8 Gremlin [9M36] - -  (9K34 Strela-3) Guided Weapon -  Air Max: 5.6 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+ TEST-71ME - -  (1980s, Kilo, Export) Torpedo -  Subsurface Max: 7.4 km. 
+53-65KE WH - -  (1972, Export, Submarine, Widely Used) Torpedo -  Surface Max: 7.4 km. 
+"
+印度,S 55 Sindhughosh [PL-877E Kilo] - 1988, SSK - Hunter-Killer Submarine ,52,17,240,72.6,9.9,6.2,2325, 1x PG141 Electric Motor,1988,"Shark Gill [MGK-400 Rubikon] - (Assoc w MG-53, MG-519) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 27.8 km
+Acoustic Intercept [MG-53] - (MGK-400 Rubicon Suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Mouse Roar [MG-519 Arfa] - (MGK-400 Rubikon Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Brick Pulp [MRP-21 Zaliv-P] - (Victor, Charlie) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Snoop Tray 2 [MRK-50E Kaskad] - (Export) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SA-N-8 Gremlin [9M36] - -  (9K34 Strela-3) Guided Weapon -  Air Max: 5.6 km. 
+ TEST-71ME - -  (1980s, Kilo, Export) Torpedo -  Subsurface Max: 7.4 km. 
+53-65KE WH - -  (1972, Export, Submarine, Widely Used) Torpedo -  Surface Max: 7.4 km. 
+"
+印度,"S 71 Chakra [PLA-971I Akula II] - 2012, K-152 Nerpa, No 650mm TTs", SSN - Nuclear Powered Attack Submarine,73,35,450,113.3,13.6,9.7,8470," 1x OK-650 Nuclear Reactor, 190MW",2012,"Rim Hat [Kremlin-2] -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Shark Tail [MG-541 Skat-3] -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 129.6 km
+Shark Gill [MGK-540 Skat-3] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Snoop Pair [MRKP-59] - (Improved Akula) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Mouse Roar [MG-519 Arfa-M] - (MGK-500 Suite) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Generic Acoustic Intercept - (MGK-500 Suite) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Shark Rib [MGK-540 Skat-3] - (Flank Array) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+Generic Submarine Periscope, Optical - (2000s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (2000s/2010s, Gen 3, 1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","MG-114 Berilly - -  (Torpedo Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+SA-N-8 Gremlin [9M36] - -  (9K34 Strela-3) Guided Weapon -  Air Max: 5.6 km. 
+SS-N-15 Starfish [RPK-6 Vodopad, UMGT-1 Torpedo] - -  (1982, 83R) Guided Weapon -  Subsurface Max: 40.7 km. 
+MG-74 - -  (Torpedo Decoy) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+USET-80K - -  (1990) Torpedo -  Surface Max: 9.3 km. Subsurface Max: 9.3 km. 
+"
+印度,"S 71 Chakra [PLARK-670 Charlie I] - 1988, K-43, Leased", SSGN - Nuclear Powered Guided Missile Attack Submarine,100,24,350,95,10,8,4000, 1x Nuclear Reactor,1988,"Shark Teeth [MKG-100 Kerch] - (Assow w Shark Fin) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Search Max Range: 7.4 km
+Park Lamp - (Assow w Shark Fin) ESM -  HF/DF Max Range: 926 km
+Brick Pulp [MRP-21 Zaliv-P] - (Victor, Charlie) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Snoop Tray 2 [MRK-50 Kaskad] - (Victor, Charlie) Radar -  Radar, Surface Search, Short-Range Max Range: 37 km
+Shark Fin [MKG-100 Kerch] - (Assoc w Shark Teeth) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Search Max Range: 3.7 km
+Generic Acoustic Intercept - (Assoc w Shark Teeth) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Mine Avoidance [MG-14 Arfa-G] - (Charlie, Echo II, Tango, Assoc w Kerch Sonars) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine & Obstacle Avoidance Max Range: 0.9 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+"," SS-N-7 Starbright [P-70 Ametist] - -   Guided Weapon -  Surface Max: 74.1 km. 
+Generic Acoustic Decoy - -  (1970s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ 53-65K WH - -  (1972, Submarine, Widely Used) Torpedo -  Surface Max: 7.4 km. 
+SET-65M Enot-2 [NATO ET-80A[76]] - -  (1973, Submarine) Torpedo -  Subsurface Max: 7.4 km. 
+"

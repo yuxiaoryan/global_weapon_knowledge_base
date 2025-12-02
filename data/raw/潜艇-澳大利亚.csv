@@ -1,0 +1,117 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),最大深度(m),长度(m),宽度(m),吃水(m),排水量(t),推进系统,服役时间,传感器/电子战系统,武器/搭载
+澳大利亚,SS 60 Onslow [Oberon Class] - 1981, SS - Attack/Fleet Submarine ,69,17,200,90,8.1,5.5,2030, 2x Electric Motors,1981,"UA-4 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+CSU 3-41 - (Oberon) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+MicroPUFFS - (Oberon, Australia) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+Type 1006(1) [KH 19/9A] - (Submarines) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+IPS CSU 3 - (Assoc w CSU 3) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+Mk48 Mod 3 - -  (1978) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+澳大利亚,SS 60 Onslow [Oberon Class] - 1974, SS - Attack/Fleet Submarine ,69,17,200,90,8.1,5.5,2030, 2x Electric Motors,1974,"UA-4 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+CSU 3-41 - (Oberon) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+Type 1006(1) [KH 19/9A] - (Submarines) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+IPS CSU 3 - (Assoc w CSU 3) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Acoustic Decoy - -  (1970s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ Mk37 Mod 1 - -  (1961, Wire, Major version) Torpedo -  Subsurface Max: 7.4 km. 
+Mk8 Straight Runner - -   Torpedo -  Surface Max: 5.6 km. 
+"
+澳大利亚,SSG 60 Onslow [Oberon Class] - 1985, SSG - Guided Missile Attack Submarine,69,17,200,90,8.1,5.5,2030, 2x Electric Motors,1985,"UA-4 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+CSU 3-41 - (Oberon) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+MicroPUFFS - (Oberon, Australia) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+Type 1006(1) [KH 19/9A] - (Submarines) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+IPS CSU 3 - (Assoc w CSU 3) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, LLTV - (1970s, Gen 1, 1x/2x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 27.8 km
+Generic Submarine Periscope, Optical - (1970s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 3 - -  (1978) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+澳大利亚,SSG 60 Onslow [Oberon Class] - 1993, SSG - Guided Missile Attack Submarine,69,17,200,90,8.1,5.5,2030, 2x Electric Motors,1993,"UA-4 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+CSU 3-41 - (Oberon) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+MicroPUFFS - (Oberon, Australia) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 14.8 km
+Type 1006(1) [KH 19/9A] - (Submarines) Radar -  Radar, Surface Search & Navigation Max Range: 118.5 km
+Kariwara - (Oberon) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 46.3 km
+PIPRS - (Australia, Oberon) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Generic Submarine Periscope, Optical - (1980s, 1.5x/8x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+Generic Submarine Periscope, LLTV - (1980s/1990s, Gen 2, 1.5x/4x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+","Generic Acoustic Decoy - -  (1980s, Noisemaker / Bubble Screen) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 3 - -  (1978) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+澳大利亚,SSG 73 Collins - 1996, SSK - Hunter-Killer Submarine ,42,15,300,77.4,7.8,7,3051, 3x Garden Island-Hedemora HV V18b/15Ub (VB210) Diesels,1996,"Kariwara COLTAS - (Collins) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Type 1007 - (1988, KH 1007) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+TSM 2253 PVDF - (DMUX 80) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Manta XL - (Sceptre XL, BLQ-355) ESM -  ELINT Max Range: 926 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SATEPS - (Australia, Collins) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CK043 / CH093 LLTV Component - (1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CK043 / CH093 EO Component - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+CK043 / CH093 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Torpedo Decoy - -  (1990s) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 7 ADCAP CBASS - -  (2008, Shallow Water) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+"
+澳大利亚,SSG 73 Collins - 2008, SSK - Hunter-Killer Submarine ,42,15,300,77.4,7.8,7,3051, 3x Garden Island-Hedemora HV V18b/15Ub (VB210) Diesels,2008,"Kariwara COLTAS - (Collins) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Type 1007 - (1988, KH 1007) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+TSM 2253 PVDF - (DMUX 80) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Manta XL - (Sceptre XL, BLQ-355) ESM -  ELINT Max Range: 926 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SATEPS - (Australia, Collins) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CK043 / CH093 LLTV Component - (1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CK043 / CH093 EO Component - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+CK043 / CH093 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Torpedo Decoy - -  (1990s) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 7 ADCAP CBASS - -  (2008, Shallow Water) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+"
+澳大利亚,SSG 75 Waller [Collins Class] - 1998, SSK - Hunter-Killer Submarine ,42,15,300,77.4,7.8,7,3051, 3x Garden Island-Hedemora HV V18b/15Ub (VB210) Diesels,1998,"Narama SHORTASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Type 1007 - (1988, KH 1007) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+TSM 2253 PVDF - (DMUX 80) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Manta XL - (Sceptre XL, BLQ-355) ESM -  ELINT Max Range: 926 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SATEPS - (Australia, Collins) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CK043 / CH093 LLTV Component - (1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CK043 / CH093 EO Component - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+CK043 / CH093 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Torpedo Decoy - -  (1990s) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 4 - -  (1982, 75% success rate) Torpedo -  Surface Max: 11.1 km. Subsurface Max: 11.1 km. 
+"
+澳大利亚,SSG 75 Waller [Collins Class] - 2008, SSK - Hunter-Killer Submarine ,42,15,300,77.4,7.8,7,3051, 3x Garden Island-Hedemora HV V18b/15Ub (VB210) Diesels,2008,"Narama SHORTASS -  TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+Type 1007 - (1988, KH 1007) Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+TSM 2253 PVDF - (DMUX 80) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+Manta XL - (Sceptre XL, BLQ-355) ESM -  ELINT Max Range: 926 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SATEPS - (Australia, Collins) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+CK043 / CH093 LLTV Component - (1.5x/8x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+CK043 / CH093 EO Component - (1990s, 1.5x/12x Zoom) Visual -  Visual, Surveillance Periscope Max Range: 41.7 km
+CK043 / CH093 IR Component - (1x/4x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 27.8 km
+","Generic Torpedo Decoy - -  (1990s) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+ UGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk48 Mod 7 ADCAP CBASS - -  (2008, Shallow Water) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+"
+澳大利亚,"SSG XX Attack [Shortfin Barracuda Blk 1A] - 2030, Cancelled", SSG - Guided Missile Attack Submarine,60,20,350,97,8.8,7.3,4500, 3x Diesels,2030,"TSM 2233M Scylla [DSUV 2H + DUUA 2D] - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 74.1 km
+SEACLEAR - (DMUX 20 System = DSUV 2H + DUUA 2D) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Shallow Water High-Definition Mine & Obstacle Avoidance Max Range: 1.9 km
+Kariwara COLTAS - (Collins) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Thin Line Towed Array Sonar System Max Range: 74.1 km
+TSM 2255 - (DUUX 5, Assoc w Eledone & Sculla) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+TSM 2253 PVDF - (DMUX 80) Hull Sonar, Passive-Only -  Hull Sonar, Passive-Only Ranging Flank Array Search & Track Max Range: 74.1 km
+SATEPS - (Australia, Collins) Acoustic Intercept (Active Sonar Warning) -  Acoustic Intercept Max Range: 66.7 km
+Series 30 SMS TV/EO Component - (1.5x/24x Zoom) Visual -  Visual, Surveillance & Navigation TV Camera Max Range: 41.7 km
+Series 30 SMS LLTV Component - (2000s/2010s, 1.5x/24x Zoom) Visual -  LLTV, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS IR Component - (2000s/2010s, 1.5x/12x Zoom) Infrared -  Infrared, Surveillance & Navigation Camera Max Range: 41.7 km
+Series 30 SMS QLR IR Component - (1x/2x Zoom) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 27.8 km
+DRUA 33C Calypso III [TRS 3100] - (1x/2x Zoom) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 37 km
+Manta XL - (Sceptre XL, BLQ-355) ESM -  ELINT Max Range: 926 km
+","Mk48 Mod 7 ADCAP CBASS - -  (2008, Shallow Water) Torpedo -  Surface Max: 38.9 km. Subsurface Max: 38.9 km. 
+ UGM-84L Harpoon II - -   Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+Mine [Stonefish] - -  (UK Export) Bottom Mine -  
+Generic Torpedo Decoy - -  (1990s) Decoy (Expendable) -  Subsurface Max: 1.9 km. 
+"

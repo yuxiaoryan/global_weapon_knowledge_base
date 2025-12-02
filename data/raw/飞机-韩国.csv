@@ -1,0 +1,911 @@
+国家/地区,装备型号,类型,机组,最小速度(kt),最大速度(kt),翼展(m),高度(m),长度(m),空重(kg),最大载荷(kg),最大重量(kg),服役时间,推进系统,传感器/电子战系统,武器/搭载
+韩国,A-37B Dragonfly [Super Tweet] - 1977, Attack,2,320,460,10.9,2.7,8.6,2817,2179,6350,1977, 2x J85-GE-17A,," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk77 Mod 1/2/3/4/5/6 500lb Incendiary Bomb - -  (USMC, 195x-2003) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+100 USG Drop Tank - -   Drop Tank -  
+"
+韩国,"AH-1F Cobra - 1988, 62x", Attack,2,55,125,3.3,4.4,13.6,2630,0,4535,1988, 1x T53-L-703,"AN/ALQ-136(V)1 -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALQ-144 -  ECM -  IRCM Max Range: 0 km
+AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","BGM-71D TOW 2 - -  (1983) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,AH-1F Cobra - 2014, Attack,2,55,125,3.3,4.4,13.6,2630,0,4535,2014, 1x T53-L-703,"AN/ALQ-136(V)1 -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/AVR-2 -  ESM -  LWR, Laser Warning Receiver Max Range: 18.5 km
+AN/ALQ-144 -  ECM -  IRCM Max Range: 0 km
+AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/AAR-47(V) - (Army) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","BGM-71D TOW 2 - -  (1983) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,AH-1J Sea Cobra - 1979, Attack,2,55,160,3.3,4.4,13.6,2990,0,4540,1979, 1x T400-CP-400,"AN/APR-39(V)2 - (USN/USMC) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+BGM-71B TOW - -  (1976, Helicopter) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"AH-64E Apache Guardian - 2017, 36x", Attack,2,55,160,4.9,4.9,14.96,5360,0,10450,2017, 2x T700-GE-701D,"AN/ALQ-212 ATIRCM - (Assoc w AN/AAR-57) ECM -  IRCM Max Range: 0 km
+AN/AVR-2A(V) - (Assoc w AN/AAR-57) ESM -  LWR, Laser Warning Receiver Max Range: 18.5 km
+AN/APG-78 Longbow MMR - (Assoc w AN/AAR-57) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Short-Range Max Range: 8 km
+AN/AAQ-11 PNVS - (Assoc w AN/ASQ-170) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+AN/ALQ-136(V)5 - (Assoc w AN/ASQ-170) ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/APR-48A - (Assoc w AN/ASQ-170) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/AAR-57 CMWS - (Common Missile Warning System) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+ASQ-170 TADS/PNVS - (Common Missile Warning System) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+","230 USG Drop Tank - -   Drop Tank -  
+ AGM-114R Hellfire II - -  (2012) Guided Weapon -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"AS.565MB Panther - 2012, 5x", Area Surveillance,2,55,155,3,4.1,11.3,2300,1600,4300,2012, 2x Arriel 1M,"Safire -  Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+",
+韩国,"AW.139 - 0, 2x", Utility,2,60,165,3.04,4.98,16.66,3622,0,6400,0, 2x PT6C-67C,"Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+","685 liter Ferry Tank - -   Ferry Tank -  
+Cargo [Air Drop, 0.5 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,AW.159 Wildcat Mk210 - 2017, Anti-Submarine Warfare (ASW),2,60,150,3.06,3.73,13.5,4700,1480,6250,2017, 2x T800 [CTS-800-4N],"MX-15D [CCD] - (Surveillance) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-15D Hi-Mag [FLIR] - (Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+MX-15D [Daylight TV] - (Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+MX-15D [Laser Designator] - (Surveillance) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+TSM 8260 FLASH - (AN/AQS-22, Type 2095) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Shallow Water Search & Track Max Range: 14.8 km
+Sea Spray 7400E - (AESA) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+CA/ASQ-504(V) AIMS - (AESA) MAD -  MAD Max Range: 1.9 km
+MIR-2 Orange Crop - (AESA) ESM -  ELINT Max Range: 926 km
+AN/AAR-57 CMWS - (Common Missile Warning System) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Sky Guardian 2000 - (Common Missile Warning System) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","685 liter Ferry Tank - -   Ferry Tank -  
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+Spike NLOS - -   Guided Weapon -  Surface Max: 30 km. Land Max: 30 km. 
+ AN/SSQ-53F DIFAR - -  (2002, A-Size, 99 Chn, 27/60/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+"
+韩国,"Airbus A.330-200 MRTT - 2019, 4x", Tanker (Air Refueling),2,230,520,60.3,17.4,58.8,125000,0,230000,2019, 2x CF6-80E1,"Generic Doppler Navigation/Weather -  Radar -  Radar, Weather and Navigation Max Range: 64.8 km
+","Cargo [No Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 20 tons] - -   Cargo -  
+Cargo [No Drop, 45 tons] - -   Cargo -  
+Passenger - -  (Incl luggage) Cargo -  
+Cargo [No Drop, 12 tons] - -   Cargo -  
+"
+韩国,"Bell 412SP - 2013, 1x", Search And Rescue (SAR),2,55,135,4.5,4.6,13.1,3079,0,5397,2013, 2x PT6T-3B,,"Cargo [Air Drop, 1 ton] - -   Cargo -  
+Cargo [Air Drop, 1.5 tons] - -   Cargo -  
+"
+韩国,"Bell 505 Jet Ranger X - 2025, 40x", Trainer,1,55,140,11.28,3.25,12.93,989,0,2030,2025, 1x Safran Arrius 2R turboshaft,,"Cargo [Air Drop, 1.5 tons] - -   Cargo -  
+Passenger - -  (Incl luggage) Cargo -  
+"
+韩国,"Bombardier Challenger 604 [A37] - 2011, 1x", Search And Rescue (SAR),2,230,470,19.61,6.3,20.85,9292,1814,19618,2011, 2x CF34-3B,"Generic Weather Radar -  Radar -  Radar, Weather Max Range: 64.8 km
+","Passenger - -  (Incl luggage) Cargo -  
+"
+韩国,"CH-47D Chinook - 1988, 26x", Transport,3,55,155,3.8,5.8,15.9,10615,10886,22668,1988, 2x T55-L-712,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Cargo [Air Drop, 10 tons] - -   Cargo -  
+Trooper - -   Troops -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+"
+韩国,"CH-47D(LR) Chinook - 1988, 6x", Transport,3,55,155,3.8,5.8,15.9,10615,10886,22668,1988, 2x T55-L-712,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,"CH-47F Chinook - 2022, 18x", Transport,3,55,155,3.8,5.8,15.9,10615,10896,22668,2022, 2x T55-L-714A,"AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,"CN-235-220 - 2015, 4x", Search And Rescue (SAR),3,185,260,25.8,8.2,21.4,9600,5950,16500,2015, 2x CT7-9C,"Ocean Master 100 Mk2 -  Radar -  Radar, Surface Search, Long-Range Max Range: 444.5 km
+MM/ALR-733(V)2 -  ESM -  ELINT Max Range: 926 km
+Safire III -  Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+AN/ASQ-508A -  MAD -  MAD Max Range: 1.9 km
+",
+韩国,"E-7A Peace Eye [Wedgetail] - 2012, 4x", Airborne Early Warning (AEW),10,230,520,35.8,12.5,33.6,46606,19830,77565,2012, 2x CFM56-7B27A,"MESA - (Wedgetail) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 648.2 km
+EL/ALR-2001 Odyssey - (Australia, EL/M-8300) ESM -  ELINT Max Range: 926 km
+",
+韩国,F-15K Eagle - 2007, Multirole (Fighter/Attack),2,350,920,13.1,4.65,19.3,14390,7260,32000,2007, 2x F100-PW-229,"AN/ALQ-128 EEWS -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-63(V)1 - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 185.2 km
+AN/ALR-56C(V)1 TEWS - (LPI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/ALQ-135M TEWS - (LPI) ECM -  DECM, Defensive ECM Max Range: 0 km
+"," AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+750 USG CFT - -   Ferry Tank -  
+ AIM-120C-5 AMRAAM P3I.2 - -  (2003) Guided Weapon -  Air Max: 105 km. 
+600 USG Drop Tank - -   Drop Tank -  
+Tiger Eyes Pod [IRST] - -  (LANTIRN Gen 3, Sniper XP Pylon) Sensor Pod -  
+ AGM-84K SLAMER-ATA - -  (2003) Guided Weapon -  Surface Max: 277.8 km. Land Max: 277.8 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+Tiger Eyes Pod [FLIR, CCD TV + TFR] - -  (LANTIRN Gen 3) Sensor Pod -  
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,F-15K Eagle - 2010, Multirole (Fighter/Attack),2,350,920,13.1,4.65,19.3,14390,7260,32000,2010, 2x F100-PW-229,"AN/ALQ-128 EEWS -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-63(V)1 - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 185.2 km
+AN/ALR-56C(V)1 TEWS - (LPI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/ALQ-135M TEWS - (LPI) ECM -  DECM, Defensive ECM Max Range: 0 km
+"," AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+750 USG CFT - -   Ferry Tank -  
+ AIM-120C-5 AMRAAM P3I.2 - -  (2003) Guided Weapon -  Air Max: 105 km. 
+600 USG Drop Tank - -   Drop Tank -  
+Tiger Eyes Pod [IRST] - -  (LANTIRN Gen 3, Sniper XP Pylon) Sensor Pod -  
+ AGM-84K SLAMER-ATA - -  (2003) Guided Weapon -  Surface Max: 277.8 km. Land Max: 277.8 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+Tiger Eyes Pod [FLIR, CCD TV + TFR] - -  (LANTIRN Gen 3) Sensor Pod -  
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+AN/ZSW-1 Datalink Pod - -   Sensor Pod -  
+ AGM-130A CWW [Mk84] - -  (1995-1999) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+GBU-28C/B Deep Throat LGB/GPS [BLU-122/B] - -  (USAF, 2007) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,"F-15K Eagle - 2017, Taurus 350", Multirole (Fighter/Attack),2,350,920,13.1,4.65,19.3,14390,7260,32000,2017, 2x F100-PW-229,"AN/ALQ-128 EEWS -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-63(V)1 - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 185.2 km
+AN/ALR-56C(V)1 TEWS - (LPI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/ALQ-135M TEWS - (LPI) ECM -  DECM, Defensive ECM Max Range: 0 km
+"," AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+750 USG CFT - -   Ferry Tank -  
+ AIM-120C-5 AMRAAM P3I.2 - -  (2003) Guided Weapon -  Air Max: 105 km. 
+600 USG Drop Tank - -   Drop Tank -  
+Tiger Eyes Pod [IRST] - -  (LANTIRN Gen 3, Sniper XP Pylon) Sensor Pod -  
+ AGM-84K SLAMER-ATA - -  (2003) Guided Weapon -  Surface Max: 277.8 km. Land Max: 277.8 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+Tiger Eyes Pod [FLIR, CCD TV + TFR] - -  (LANTIRN Gen 3) Sensor Pod -  
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+AN/ZSW-1 Datalink Pod - -   Sensor Pod -  
+ AGM-130A CWW [Mk84] - -  (1995-1999) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+GBU-28C/B Deep Throat LGB/GPS [BLU-122/B] - -  (USAF, 2007) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+Taurus KEPD 350K-2 - -   Guided Weapon -  Land Max: 398.2 km. 
+ GBU-39/B SDB - -  (USAF, 2006) Guided Weapon -  Land Max: 111.1 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,"F-15K Eagle - 2020, Taurus 350", Multirole (Fighter/Attack),2,350,920,13.1,4.65,19.3,14390,7260,32000,2020, 2x F100-PW-229,"AN/ALQ-128 EEWS -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-63(V)1 - (LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 185.2 km
+AN/ALR-56C(V)1 TEWS - (LPI) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/ALQ-135M TEWS - (LPI) ECM -  DECM, Defensive ECM Max Range: 0 km
+"," AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+750 USG CFT - -   Ferry Tank -  
+ AIM-120C-5 AMRAAM P3I.2 - -  (2003) Guided Weapon -  Air Max: 105 km. 
+600 USG Drop Tank - -   Drop Tank -  
+Tiger Eyes Pod [IRST] - -  (LANTIRN Gen 3, Sniper XP Pylon) Sensor Pod -  
+ AGM-84K SLAMER-ATA - -  (2003) Guided Weapon -  Surface Max: 277.8 km. Land Max: 277.8 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+Tiger Eyes Pod [FLIR, CCD TV + TFR] - -  (LANTIRN Gen 3) Sensor Pod -  
+ AGM-84L Harpoon II - -  (2003) Guided Weapon -  Surface Max: 138.9 km. Land Max: 138.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+AN/ZSW-1 Datalink Pod - -   Sensor Pod -  
+ AGM-130A CWW [Mk84] - -  (1995-1999) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+GBU-28C/B Deep Throat LGB/GPS [BLU-122/B] - -  (USAF, 2007) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+Taurus KEPD 350K-2 - -   Guided Weapon -  Land Max: 398.2 km. 
+ GBU-39/B SDB - -  (USAF, 2006) Guided Weapon -  Land Max: 111.1 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,F-16C Blk 32 Falcon [Peace Bridge] - 1987, Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8280,6894,19200,1987, 1x F100-PW-220,"AN/ALR-74 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","370 USG Drop Tank - -   Drop Tank -  
+AIM-9P-4 Sidewinder - -  (1980) Guided Weapon -  Air Max: 18.5 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16CJ Blk 52 Falcon [KF-16C] - 1994, Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,1994, 1x F100-PW-229,"AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16CJ Blk 52 Falcon [KF-16C] - 2002, Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,2002, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16CJ Blk 52 Falcon [KF-16C] - 2011, Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,2011, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,"F-16CJ Blk 52 Falcon [KF-16C] - 2017, SPICE 2000", Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,2017, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+韩国,"F-16CJ Blk 52 Falcon [KF-16C] - 2020, SPICE 2000", Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,2020, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,F-16D Blk 32 Falcon [Peace Bridge] - 1987, Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8280,6894,19200,1987, 1x F100-PW-220,"AN/ALR-74 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","370 USG Drop Tank - -   Drop Tank -  
+AIM-9P-4 Sidewinder - -  (1980) Guided Weapon -  Air Max: 18.5 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16DJ Blk 52 Falcon [KF-16D] - 1994, Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8715,6894,19200,1994, 1x F100-PW-229,"AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16DJ Blk 52 Falcon [KF-16D] - 2002, Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8715,6894,19200,2002, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-16DJ Blk 52 Falcon [KF-16D] - 2011, Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8715,6894,19200,2011, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+"
+韩国,"F-16DJ Blk 52 Falcon [KF-16D] - 2017, SPICE 2000", Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8715,6894,19200,2017, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+"
+韩国,"F-16DJ Blk 52 Falcon [KF-16D] - 2020, SPICE 2000", Multirole (Fighter/Attack),2,350,920,9.5,4.8,14.5,8715,6894,19200,2020, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ AGM-88B HARM - -  (1990) Guided Weapon -  Surface Max: 129.6 km. Land Max: 129.6 km. 
+300 USG Drop Tank - -   Drop Tank -  
+ AN/ASQ-213 HTS Pod - -   Sensor Pod -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AN/AAQ-14 LANTIRN Pod [FLIR + LRMTS, 12k ft] - -   Sensor Pod -  
+ AN/AAQ-13 LANTIRN Pod [FLIR + TFR] - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-31(V)3/B JDAM [BLU-109/B] - -  (USAF) Guided Weapon -  Land Max: 24.1 km. 
+SPICE 2000 GPS/EO [Mk84] - -  (Israel, 2003) Guided Weapon -  Surface Max: 64.8 km. Land Max: 64.8 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,F-35A Lightning II - 2020, Multirole (Fighter/Attack),1,350,920,10.7,4.33,15.67,13300,6810,31800,2020, 1x F135-PW-100,"AN/ASQ-239 Barracuda - (F-35) ESM -  ELINT Max Range: 926 km
+AN/APG-81 AESA - (F-35, LPI) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 370.4 km
+AN/AAQ-37 EO-DAS - (F-35) Infrared -  Infrared, Day/Night Spherical Situational Awareness & Fire Control Max Range: 111.1 km
+AN/AAQ-40 EOTS [Laser Designator] - (F-35) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+AN/AAQ-40 EOTS [IRST] - (F-35) Infrared -  Infrared, Navigation / Attack Camera & Air-to-Air Tracking Max Range: 185.2 km
+AN/AAQ-37 EO-DAS MAWS - (F-35) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+AN/APG-81 OECM - (F-35, AN/APG-81 Export) ECM -  OECM, Offensive ECM Max Range: 0 km
+","AIM-9X-2 Sidewinder Blk II - -  (2016) Guided Weapon -  Air Max: 25.9 km. 
+ AIM-120C-7 AMRAAM P3I.3 - -  (2007) Guided Weapon -  Air Max: 120.4 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ AIM-120D AMRAAM P3I.4 - -  (2015, AIM-120C-8) Guided Weapon -  Air Max: 160 km. 
+370 USG Drop Tank - -   Drop Tank -  
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+"
+韩国,F-4D Phantom II - 1975, Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13245,8000,27500,1975, 2x J79-GE-15,"AN/APQ-109 - (F-4D) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APS-107 STARM Target Acquisition - (F-4D) ESM -  Emitter Locator (For ARM Missiles) Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AIM-7E Sparrow III - -  (1969, AAM-N-6b) Guided Weapon -  Air Max: 29.6 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AN/ALQ-101 DECM Pod - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,F-4D Phantom II - 1988, Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13245,8000,27500,1988, 2x J79-GE-15,"AN/APQ-109 - (F-4D) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APS-107 STARM Target Acquisition - (F-4D) ESM -  Emitter Locator (For ARM Missiles) Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AIM-7E Sparrow III - -  (1969, AAM-N-6b) Guided Weapon -  Air Max: 29.6 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AN/ALQ-101 DECM Pod - -   Sensor Pod -  
+ AN/AVQ-23 Pave Spike Pod [EO + LRMTS, 12k ft] - -  (1975-1994, AN/ASQ-153, F-4D/E) Sensor Pod -  
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"F-4E Phantom II - 1993, 37x+30x", Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13755,8480,28030,1993, 2x J79-GE-17,"AN/APQ-120 - (F-4E) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APR-37 - (J/APR-2) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AN/AVQ-26 Pave Tack Pod [FLIR + LRMTS, 12k ft] - -  (1980) Sensor Pod -  
+ AIM-7F Sparrow III - -  (1977) Guided Weapon -  Air Max: 70.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AN/ALQ-119 DECM Pod - -   Sensor Pod -  
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"F-4E Phantom II - 1980, 37x", Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13755,8480,28030,1980, 2x J79-GE-17,"AN/APQ-120 - (F-4E) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APR-37 - (J/APR-2) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AIM-7F Sparrow III - -  (1977) Guided Weapon -  Air Max: 70.4 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AN/ALQ-119 DECM Pod - -   Sensor Pod -  
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"F-4E Phantom II - 1989, 37x", Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13755,8480,28030,1989, 2x J79-GE-17,"AN/APQ-120 - (F-4E) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APR-37 - (J/APR-2) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AN/AVQ-26 Pave Tack Pod [FLIR + LRMTS, 12k ft] - -  (1980) Sensor Pod -  
+ AIM-7F Sparrow III - -  (1977) Guided Weapon -  Air Max: 70.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AN/ALQ-119 DECM Pod - -   Sensor Pod -  
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,F-4E Phantom II - 2003, Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13755,8480,28030,2003, 2x J79-GE-17,"AN/APQ-120 - (F-4E) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APR-37 - (J/APR-2) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AN/AVQ-26 Pave Tack Pod [FLIR + LRMTS, 12k ft] - -  (1980) Sensor Pod -  
+ AIM-7F Sparrow III - -  (1977) Guided Weapon -  Air Max: 70.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AN/ALQ-119 DECM Pod - -   Sensor Pod -  
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142G Popeye CCD [Penetrator] - -  (South Korea) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+"
+韩国,"F-4E Phantom II - 2013, KGGB", Multirole (Fighter/Attack),2,350,920,11.7,5.02,19.2,13755,8480,28030,2013, 2x J79-GE-17,"AN/APQ-120 - (F-4E) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+AN/APR-37 - (J/APR-2) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AN/AVQ-26 Pave Tack Pod [FLIR + LRMTS, 12k ft] - -  (1980) Sensor Pod -  
+ AIM-7F Sparrow III - -  (1977) Guided Weapon -  Air Max: 70.4 km. 
+ GBU-10E/B Paveway II LGB [Mk84] - -  (USAF) Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+ AN/ALQ-119 DECM Pod - -   Sensor Pod -  
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+600 USG Drop Tank - -   Drop Tank -  
+ AGM-65B Maverick EO - -  (1976) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk84 2000lb LDGP - -  (1955) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+AN/ASW-55 Datalink Pod [Skyshield] - -  (AGM-142) Sensor Pod -  
+ AGM-142G Popeye CCD [Penetrator] - -  (South Korea) Guided Weapon -  Surface Max: 74.1 km. Land Max: 74.1 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,F-5A Freedom Fighter - 1966, Multirole (Fighter/Attack),1,350,750,7.9,4,14.4,3670,3087,9387,1966, 2x J85-GE-13,,"150 USG Drop Tank - -   Drop Tank -  
+50 USG Drop Tank - -   Drop Tank -  
+ AIM-9B Sidewinder - -  (1957) Guided Weapon -  Air Max: 4.6 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+韩国,F-5B Freedom Fighter - 1966, Multirole (Fighter/Attack),2,350,750,7.9,4,14.4,3670,3087,9387,1966, 2x J85-GE-13,,"150 USG Drop Tank - -   Drop Tank -  
+50 USG Drop Tank - -   Drop Tank -  
+ AIM-9B Sidewinder - -  (1957) Guided Weapon -  Air Max: 4.6 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+韩国,F-5E Tiger II - 1976, Multirole (Fighter/Attack),1,350,920,8,4.1,14.4,4392,0,11214,1976, 2x J85-GE-21,"AN/APQ-153 - (F-5E) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+AN/ALR-46(V) - (Digital Radar Warning Receiver, Phase VI ECM Fit) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","275 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"F-5E Tiger II - 2013, KGGB", Multirole (Fighter/Attack),1,350,920,8,4.1,14.4,4392,0,11214,2013, 2x J85-GE-21,"AN/APQ-153 - (F-5E) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+AN/ALR-46(V) - (Digital Radar Warning Receiver, Phase VI ECM Fit) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","275 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,F-5F Tiger II - 1976, Multirole (Fighter/Attack),2,350,920,8,4.1,14.4,4392,0,11214,1976, 2x J85-GE-21,"AN/APQ-153 - (F-5E) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+AN/ALR-46(V) - (Digital Radar Warning Receiver, Phase VI ECM Fit) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","275 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"F-5F Tiger II - 2013, KGGB", Multirole (Fighter/Attack),2,350,920,8,4.1,14.4,4392,0,11214,2013, 2x J85-GE-21,"AN/APQ-153 - (F-5E) Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+AN/ALR-46(V) - (Digital Radar Warning Receiver, Phase VI ECM Fit) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","275 USG Drop Tank - -   Drop Tank -  
+AIM-9N Sidewinder - -  (1975, AIM-9J-1) Guided Weapon -  Air Max: 14.8 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk83 1000lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,"FA-50 Golden Eagle - 2015, 20x", Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,6470,0,12300,2015, 1x F404-GE-102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"FA-50 Golden Eagle - 2020, Link-16", Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,6470,0,12300,2020, 1x F404-GE-102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+KGGB - -  (2013, [South] Korea GPS Guided Bomb) Guided Weapon -  Land Max: 100 km. 
+"
+韩国,Heron UAV - 2016, Unmanned Aerial Vehicle (UAV),0,70,115,16.6,0,8.5,725,0,1150,2016, 1x Rotax 914 UL,"Generic FLIR - (DEPRECATED - 3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+韩国,"KA-1 Woongbi - 2000, Armed", Trainer,2,180,310,10.59,3.68,10.26,1910,1295,3205,2000, 1x PT6A-62,,"50 USG Drop Tank - -   Drop Tank -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+12.7mm HMP 400 Gun Pod Burst [40 rnds] - -  (Aircraft) Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+"
+韩国,KAI Light Armed Helicopter - 2023, Attack,2,55,131,3.9,4.35,14.6,3400,1520,4920,2023, 2x Arriel 2L2 Turboshaft,"Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Weapon Director & Target Search, Tracking And Identification, Surface Only) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 46.3 km
+Generic TV Camera - (3rd Gen, Weapon Director & Target Search, Tracking and Identification, Surface Only) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 55.6 km
+Generic MAWS - (3rd Gen, Weapon Director & Target Search, Tracking and Identification, Surface Only) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic RWR - (3rd Gen, Weapon Director & Target Search, Tracking and Identification, Surface Only) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic LWR - (3rd Gen, Weapon Director & Target Search, Tracking and Identification, Surface Only) ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+"," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Chungum ATGM - -   Guided Weapon -  Surface Max: 8 km. Land Max: 8 km. 
+"
+韩国,KC-390 Millennium - 2024, Transport,2,230,460,35.05,11.84,35.2,35000,26000,87000,2024, 2x IAE V2500,"Selex T-20 -  Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic DIRCM -  ECM -  IRCM Max Range: 0 km
+","4000kg Auxillary Fuel Tank - -  (C-390) Ferry Tank -  
+Cargo [Air Drop, 10 tons] - -   Cargo -  
+Cargo [No Drop, 23 tons] - -   Cargo -  
+Paratrooper - -   Paratroops -  
+Trooper - -   Troops -  
+Cargo [Air Drop, 13 tons] - -   Cargo -  
+Generic Buddy Store - -   Buddy Store -  
+"
+韩国,"KF-21 Boramae Blk 1 - 2026, KF-X", Fighter,1,350,1190,11.2,4.7,16.9,11800,7700,25500,2026, 2x F414-GE-400,"KF-X AESA -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 370.4 km
+EOTS [IRST] - (KF-X) Infrared -  Infrared, Navigation / Attack Camera & Air-to-Air Tracking Max Range: 185.2 km
+EOTS [Laser Designator] - (KF-X) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+Generic ESM [Advanced] - (2010s, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Generic MAWS - (2010s, Precise Emitter ID) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","370 USG Drop Tank - -   Drop Tank -  
+ Meteor - -  (2016) Guided Weapon -  Air Max: 185.2 km. 
+ AIM-2000A IRIS-T - -  (2007) Guided Weapon -  Air Max: 27.8 km. 
+ AIM-120C-7 AMRAAM P3I.3 - -  (2007) Guided Weapon -  Air Max: 120.4 km. 
+ AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+"
+韩国,"KF-21 Boramae Blk 2 - 2028, KF-X", Multirole (Fighter/Attack),1,350,1190,11.2,4.7,16.9,11800,7700,25500,2028, 2x F414-GE-400,"KF-X AESA -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 370.4 km
+EOTS [IRST] - (KF-X) Infrared -  Infrared, Navigation / Attack Camera & Air-to-Air Tracking Max Range: 185.2 km
+EOTS [Laser Designator] - (KF-X) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 27.8 km
+Generic ESM [Advanced] - (2010s, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Generic MAWS - (2010s, Precise Emitter ID) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","370 USG Drop Tank - -   Drop Tank -  
+ Meteor - -  (2016) Guided Weapon -  Air Max: 185.2 km. 
+ AIM-2000A IRIS-T - -  (2007) Guided Weapon -  Air Max: 27.8 km. 
+ AIM-120C-7 AMRAAM P3I.3 - -  (2007) Guided Weapon -  Air Max: 120.4 km. 
+ AIM-9X Sidewinder - -  (2005) Guided Weapon -  Air Max: 25.9 km. 
+ GBU-12D/B Paveway II LGB [Mk82] - -   Guided Weapon -  Surface Max: 7.4 km. Land Max: 7.4 km. 
+GBU-31(V)1/B JDAM [Mk84] - -  (USAF, 1999) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ GBU-39/B SDB - -  (USAF, 2006) Guided Weapon -  Land Max: 111.1 km. 
+ CBU-105 WCMD [CBU-97/B SFW, 10 x BLU-108/B Anti-Tank Bomblets] - -  (2000, CBU-97) Guided Weapon -  Land Max: 27.8 km. 
+Taurus KEPD 350K - -   Guided Weapon -  Land Max: 500 km. 
+"
+韩国,KT-1 Woongbi - 2000, Trainer,2,180,310,10.59,3.68,10.26,1910,1295,3205,2000, 1x PT6A-62,,
+韩国,"KUH-1 Amphibious - 2017, Modified EC.725", Utility,2,55,155,2,4.5,15.09,4973,3753,8709,2017, 2x T700-ST-701K,"Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Cargo [Air Drop, 3.5 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,"KUH-1 Surion - 2014, Modified EC.725", Utility,2,55,155,2,4.5,15.09,4973,3753,8709,2014, 2x T700-ST-701K,"Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic LWR -  ESM -  LWR, Laser Warning Receiver Max Range: 11.1 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+","Cargo [Air Drop, 3.5 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,"Ka-32C Helix - 2012, 8x", Search And Rescue (SAR),3,55,135,3.65,5.4,11.3,6500,12000,1800,2012, 2x TV3-117KM,"Hot Brick [L-166 Espanka] -  ECM -  IRCM Max Range: 0 km
+",
+韩国,Lynx Mk99 - 1989, Area Surveillance,2,60,150,3,3.6,11.9,3345,1480,5330,1989, 2x Gem 42-1,"AN/AQS-18(V) -  Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 7.4 km
+Sea Spray Mk3 -  Radar -  Radar, FCR, Air-to-Surface, Medium-Range Max Range: 185.2 km
+MIR-2 Orange Crop -  ESM -  ELINT Max Range: 926 km
+CA/ASQ-504(V) AIMS -  MAD -  MAD Max Range: 1.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Sea Skua - -  (1982, ASM, CL 834) Guided Weapon -  Surface Max: 14.8 km. 
+685 liter Ferry Tank - -   Ferry Tank -  
+"
+韩国,"Lynx Mk99A - 2001, Mk100", Area Surveillance,2,60,150,3,3.6,11.9,3345,1480,5330,2001, 2x Gem 42-1,"AN/AQS-18(V) -  Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 7.4 km
+Sea Spray Mk3 -  Radar -  Radar, FCR, Air-to-Surface, Medium-Range Max Range: 185.2 km
+MIR-2 Orange Crop -  ESM -  ELINT Max Range: 926 km
+CA/ASQ-504(V) AIMS -  MAD -  MAD Max Range: 1.9 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+Sea Skua - -  (1982, ASM, CL 834) Guided Weapon -  Surface Max: 14.8 km. 
+685 liter Ferry Tank - -   Ferry Tank -  
+"
+韩国,"Lynx Mk99A - 2009, Mk100", Area Surveillance,2,60,150,3,3.6,11.9,3345,1480,5330,2009, 2x Gem 42-1,"AN/AQS-18(V) -  Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 7.4 km
+Sea Spray Mk3 -  Radar -  Radar, FCR, Air-to-Surface, Medium-Range Max Range: 185.2 km
+MIR-2 Orange Crop -  ESM -  ELINT Max Range: 926 km
+CA/ASQ-504(V) AIMS -  MAD -  MAD Max Range: 1.9 km
+","Sea Skua - -  (1982, ASM, CL 834) Guided Weapon -  Surface Max: 14.8 km. 
+685 liter Ferry Tank - -   Ferry Tank -  
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+"
+韩国,"MD-500M - 1979, 144x", Transport,2,55,135,1.9,2.6,7.6,560,454,1361,1979, 1x T63-A-5A,,"7.62mm Minigun Burst [100 rnds] - -  (Aircraft) Gun -  Surface Max: 1.1 km. Land Max: 1.1 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"MD-500MD Defender [TOW] - 1982, 50x", Attack,2,55,135,1.9,2.6,7.6,560,454,1361,1982, 1x 250-C20B,,"BGM-71B TOW - -  (1976, Helicopter) Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"MH-60R Seahawk - 2024, 12x", Anti-Submarine Warfare (ASW),4,55,155,2.2,5.2,15.2,6190,0,9927,2024, 2x T700-GE-401C,"AN/APN-217 - (1983) Radar -  Radar, Navigation Max Range: 64.8 km
+AN/APS-153(V) MMR - (1983) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/AQS-22 ALFS - (FLASH) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Shallow Water Search & Track Max Range: 14.8 km
+AN/AAS-44C(V) - (FLASH) Infrared -  Infrared, Target Search, Tracking and Identification Camera Max Range: 55.6 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+AN/AAR-47A(V)2 - (2007) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+AN/ALQ-210 - (2007) ESM -  ELINT Max Range: 926 km
+AN/ALQ-144A(V)5 - (2007) ECM -  IRCM Max Range: 0 km
+","120 USG Drop Tank - -   Drop Tank -  
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+AN/SSQ-62B DICASS - -  (1984-2000, A-Size, 31 Chn, 27/121/457m) Sonobuoy -  
+AN/SSQ-53D DIFAR - -  (1992, A-Size, 99 Chn, 27/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+Cargo [Air Drop, 2 tons] - -   Cargo -  
+Cargo [Air Drop, 3 tons] - -   Cargo -  
+Trooper - -   Troops -  
+"
+韩国,O-2A Super Skymaster - 1975, Recon,1,105,170,11.58,2.84,9.07,1204,0,2000,1975, 2x Continental IO-360-C,"Generic Binoculars - (Anti-Air & Surface) Visual -  Visual, Binoculars Max Range: 33.3 km
+"," HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+7.62mm Minigun Burst [100 rnds] - -  (Aircraft) Gun -  Surface Max: 1.1 km. Land Max: 1.1 km. 
+"
+韩国,"P-3C Orion Update III+ - 1995, 8x", Maritime Patrol Aircraft (MPA),10,205,410,30.4,10.3,35.6,27890,9070,61235,1995, 4x T56-A-14,"AN/ALQ-157 - (1985, Matador) ECM -  IRCM Max Range: 0 km
+AN/AAS-36 IRDS - (P-3C Update II) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+AN/APS-134(V)6 - (P-3C Update II) Radar -  Radar, Surface Search, Medium-Range Max Range: 277.8 km
+AN/ALR-66B(V)3 - (P-3C AIP, Korean ADACS) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/ASQ-81(V)1 - (P-3C) MAD -  MAD Max Range: 1.9 km
+"," AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+AN/SSQ-62B DICASS - -  (1984-2000, A-Size, 31 Chn, 27/121/457m) Sonobuoy -  
+AN/SSQ-53D DIFAR - -  (1992, A-Size, 99 Chn, 27/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+"
+韩国,P-3C Orion Update III+ - 2000, Maritime Patrol Aircraft (MPA),10,205,410,30.4,10.3,35.6,27890,9070,61235,2000, 4x T56-A-14,"AN/ALQ-157 - (1985, Matador) ECM -  IRCM Max Range: 0 km
+AN/AAS-36 IRDS - (P-3C Update II) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+AN/APS-137(V)6 ISAR - (P-3C Update II) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/ALR-66B(V)3 - (P-3C AIP, Korean ADACS) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/ASQ-81(V)1 - (P-3C) MAD -  MAD Max Range: 1.9 km
+"," AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+AN/SSQ-62B DICASS - -  (1984-2000, A-Size, 31 Chn, 27/121/457m) Sonobuoy -  
+AN/SSQ-53D DIFAR - -  (1992, A-Size, 99 Chn, 27/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+"
+韩国,P-3C Orion Update III+ - 2008, Maritime Patrol Aircraft (MPA),10,205,410,30.4,10.3,35.6,27890,9070,61235,2008, 4x T56-A-14,"AN/ALQ-157 - (1985, Matador) ECM -  IRCM Max Range: 0 km
+AN/AAS-36 IRDS - (P-3C Update II) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+AN/APS-137(V)6 ISAR - (P-3C Update II) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/ALR-66B(V)3 - (P-3C AIP, Korean ADACS) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+AN/ASQ-81(V)1 - (P-3C) MAD -  MAD Max Range: 1.9 km
+"," AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+AN/SSQ-62B DICASS - -  (1984-2000, A-Size, 31 Chn, 27/121/457m) Sonobuoy -  
+AN/SSQ-53D DIFAR - -  (1992, A-Size, 99 Chn, 27/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+"
+韩国,P-3CK Orion - 2010, Maritime Patrol Aircraft (MPA),10,205,410,30.4,10.3,35.6,27890,9070,61235,2010, 4x T56-A-14,"EL/M-2022A(V)3 -  Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/ASQ-81(V)1 - (P-3C) MAD -  MAD Max Range: 1.9 km
+AN/AAS-36 IRDS - (P-3C Update II) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+AN/ALR-95 - (P-3C) ESM -  ELINT Max Range: 926 km
+AN/ALQ-157 - (1985, Matador) ECM -  IRCM Max Range: 0 km
+"," AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+AN/SSQ-53D DIFAR - -  (1992, A-Size, 99 Chn, 27/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+"
+韩国,P-8A Poseidon - 2023, Maritime Patrol Aircraft (MPA),10,180,520,37.6,12.8,39.5,46606,19830,77565,2023, 2x CFM56-7B27A,"MX-20 Hi-Mag [FLIR] - (Group, MX-20) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+MX-20 3-CCD [CCD] - (Group, MX-20) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-20 1-CCD [CCD] - (Group, MX-20) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+MX-20 [Laser Rangefinder] - (Group, MX-20) Laser Rangefinder -  Laser Rangefinder Max Range: 0 km
+AN/APY-10 - (Heavily modified AN/APS-137) Radar -  Radar, Surface Search, Long-Range Max Range: 370.4 km
+AN/AAR-54 - (Heavily modified AN/APS-137) Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+AN/ALQ-240(V)1 - (P-8A) ESM -  ELINT Max Range: 926 km
+"," K-745 Blue Shark [Chung Sang Eo] - -  (South Korea, 2008, ASW, Chung Sang Eo) Torpedo -  Subsurface Max: 5.6 km. 
+ AN/SSQ-77B VLAD - -  (1994, A-Size, 99 Chn, 152/305m, 1/4/8hrs) Sonobuoy -  
+ AN/SSQ-62E DICASS - -  (2004, A-Size, 86 Chn, 15/27/45/91/121/457m) Sonobuoy -  
+ AN/SSQ-53F DIFAR - -  (2002, A-Size, 99 Chn, 27/60/121/304m, 0.5/1/2/4/8hrs) Sonobuoy -  
+ AGM-84D Harpoon IC - -  (1986) Guided Weapon -  Surface Max: 138.9 km. 
+ AGM-65G Maverick IR - -  (1991) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+Mk54 LHT Mod 0 - -  (2004) Torpedo -  Subsurface Max: 7.4 km. 
+"
+韩国,RF-4C Phantom II - 1990, Recon,2,350,920,11.7,5.02,19.2,13245,8480,28000,1990, 2x J79-GE-15,"AN/APD-102 -  Radar -  SLAR, Side-Looking Airborne Radar Max Range: 74.1 km
+KS-87 Frame Camera -  Visual -  Visual, Reconnaissance Frame Camera Max Range: 9.3 km
+KA-91 Panoramic Camera -  Visual -  Visual, Reconnaissance Frame Camera Max Range: 9.3 km
+AN/AAD-5/RS-720 -  Infrared -  Infrared, Reconnaissance Frame Camera Max Range: 9.3 km
+AN/APQ-99 -  Radar -  Radar, Ground Mapping Max Range: 74.1 km
+AN/ALR-46(V) - (Digital Radar Warning Receiver, Phase VI ECM Fit) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","370 USG Drop Tank - -   Drop Tank -  
+ AN/ALQ-131 DECM Pod - -  (1983?) Sensor Pod -  
+600 USG Drop Tank - -   Drop Tank -  
+"
+韩国,"RKF-16CJ Blk 52 Falcon - 2015, RKF-16C, Recon/SEAD", Multirole (Fighter/Attack),1,350,920,9.5,4.8,14.5,8715,6894,19200,2015, 1x F100-PW-229,"AN/ALQ-165 ASPJ -  ECM -  DECM, Defensive ECM Max Range: 0 km
+AN/ALR-56M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+ARD-300K [ESM] -  ESM -  ELINT Max Range: 926 km
+AN/APG-68(V)7 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 111.1 km
+","370 USG Drop Tank - -   Drop Tank -  
+600 USG Drop Tank - -   Drop Tank -  
+Condor2 Recce Pod - -   Sensor Pod -  
+K/ALQ-200K DECM Pod - -  (2006) Sensor Pod -  
+300 USG Drop Tank - -   Drop Tank -  
+ AIM-120B AMRAAM - -  (1996) Guided Weapon -  Air Max: 50 km. 
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+"
+韩国,"RQ-4B Global Hawk UAV - 2019, 4x, Blk 30", Unmanned Aerial Vehicle (UAV),0,150,420,39.9,4.7,14.5,6781,0,14628,2019, 1x F137-RR-100,"Global Hawk Sensor Package [ISAR] -  Radar -  Radar, Surface Search, Medium-Range Max Range: 185.2 km
+AN/DAS-3 MTB-S [EO/IR] - (MC-4C, Multi-Spectral Targeting System) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+ASIP - (U-2S, RQ-4) ESM -  ELINT Max Range: 926 km
+",
+韩国,"S-2E Tracker - 1977, 24", Maritime Patrol Aircraft (MPA),4,110,210,22.1,5.1,13.3,8310,0,11860,1977, 2x R-1820-82WA,"AN/APS-38 -  Radar -  Radar, Surface Search, Short-Range Max Range: 64.8 km
+Generic MAD -  MAD -  MAD Max Range: 1.9 km
+AN/ALD-2 DF -  ESM -  HF/DF Max Range: 926 km
+","Mk46 LWT Mod 1 - -  (1969, Major version) Torpedo -  Subsurface Max: 5.6 km. 
+ AN/SSQ-47 Julie Active Range-Only - -  (1967-1995, SSQ-522, SSQ-947, HQS-31, A-Size, 12 Chn, 18/243m, 30min, Ranger Buoy, Exported) Sonobuoy -  
+AN/SSQ-41A Jezebel LOFAR - -  (1965, A-Size, 31 Chn, 18/304m, Most Widely Used) Sonobuoy -  
+Depth Charge [Aerial] - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+ ZUNI 127mm HVAR Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk81 250lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm HVAR Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,S-2E Tracker - 1990, Maritime Patrol Aircraft (MPA),4,110,210,22.1,5.1,13.3,8310,0,11860,1990, 2x R-1820-82WA,"AN/APS-38 -  Radar -  Radar, Surface Search, Short-Range Max Range: 64.8 km
+Generic MAD -  MAD -  MAD Max Range: 1.9 km
+AN/ALD-2 DF -  ESM -  HF/DF Max Range: 926 km
+","Mk46 NEARTIP Mod 5 - -  (1984) Torpedo -  Subsurface Max: 7.4 km. 
+ AN/SSQ-47 Julie Active Range-Only - -  (1967-1995, SSQ-522, SSQ-947, HQS-31, A-Size, 12 Chn, 18/243m, 30min, Ranger Buoy, Exported) Sonobuoy -  
+AN/SSQ-41A Jezebel LOFAR - -  (1965, A-Size, 31 Chn, 18/304m, Most Widely Used) Sonobuoy -  
+Depth Charge [Aerial] - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+ ZUNI 127mm HVAR Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ Mk81 250lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+127mm HVAR Rocket - -   Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"S-92A - 2013, 3x", Search And Rescue (SAR),3,55,160,5.26,4.7,17.1,7030,0,12020,2013, 2x CT7-8A,"Star Safire 380 [FLIR] - (Group) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Star Safire 380 [CCD] - (Group) Visual -  LLTV, Surveillance Camera Max Range: 55.6 km
+Star Safire 380 [Laser Rangefinder] - (Group) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic Searchlight - (Group) Visual -  Visual, Searchlight Max Range: 0.9 km
+","225 USG Drop Tank - -   Drop Tank -  
+"
+韩国,"SA.316B Alouette III - 1975, 10x", Naval Utility,2,55,115,3,3,10,1143,750,2200,1975, 1x Astazou XIVA,,"Cargo [Air Drop, 0.5 tons] - -   Cargo -  
+"
+韩国,Searcher II UAV - 1999, Unmanned Aerial Vehicle (UAV),0,70,105,8.5,1.3,5.9,0,120,436,1999, 1x Limbach L 550,"Generic FLIR - (DEPRECATED - 2nd Gen, Surveillance, 8x Magnification) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+",
+韩国,"T-50 Golden Eagle - 2007, 50x", Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,4400,3084,9100,2007, 1x F404-GE-102,"AN/APG-67(V)4 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Short-Range Max Range: 74.1 km
+","150 USG Drop Tank - -   Drop Tank -  
+"
+韩国,TA-50 Golden Eagle - 2012, Multirole (Fighter/Attack),2,350,780,9.5,4.9,13.1,4400,3084,9100,2012, 1x F404-GE-102,"EL/M-2032 -  Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Medium-Range Max Range: 148.2 km
+","150 USG Drop Tank - -   Drop Tank -  
+AIM-9S Sidewinder - -  (1990) Guided Weapon -  Air Max: 18.5 km. 
+ Mk82 500lb LDGP - -  (1954) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AGM-65G2 Maverick IR - -  (1990s+) Guided Weapon -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+ Mk20 Rockeye II CB [247 x Mk118 Dual Purpose Bomblets] - -  (1969, Mk7 Dispenser) Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ GBU-38(V)1/B JDAM [Mk82] - -  (USAF, 2004) Guided Weapon -  Land Max: 24.1 km. 
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+韩国,"UH-1H Huey - 1965, Bell 205A-1", Transport,2,55,125,4.4,4.4,12.7,2255,0,4308,1965, 1x T53-L-13,"AN/ALQ-144 -  ECM -  IRCM Max Range: 0 km
+AN/APR-39(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Cargo [Air Drop, 1 ton] - -   Cargo -  
+Cargo [Air Drop, 1.5 tons] - -   Cargo -  
+"
+韩国,"UH-1N Huey - 1965, Bell 212", Transport,2,55,125,4.4,4.4,12.7,2720,2038,4763,1965, 1x T400-CP-400 Turbo Twin Pac,"AN/APR-39(V)2 - (USN/USMC) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/ALQ-144 - (USN/USMC) ECM -  IRCM Max Range: 0 km
+"," Commando - -   Troops -  
+Trooper - -   Troops -  
+Cargo [Air Drop, 1 ton] - -   Cargo -  
+ HYDRA 70mm Rocket - -  (Mk 66 Rocket, M229 Warhead, M423/7 Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Cargo [Air Drop, 1.5 tons] - -   Cargo -  
+"
+韩国,"UH-60P Blackhawk - 1991, 112x", Transport,4,55,155,2.4,5.1,15.3,5118,0,11113,1991, 2x T700-GE-701C,"AN/APR-39A(V)1 - (Army) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","450 USG Drop Tank - -   Drop Tank -  
+230 USG Drop Tank - -   Drop Tank -  
+Trooper - -   Troops -  
+Cargo [Air Drop, 1 ton] - -   Cargo -  
+Cargo [Air Drop, 4.5 tons] - -   Cargo -  
+"
+韩国,"VH-92 VVIP - 2007, 3x", Transport,3,55,160,5.26,4.7,17.1,7030,0,12020,2007, 2x CT7-8A,"Generic IRCM -  ECM -  IRCM Max Range: 0 km
+Generic MAWS -  Infrared -  MAWS, Missile Approach Warning System Max Range: 9.3 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+","225 USG Drop Tank - -   Drop Tank -  
+Passenger - -  (Incl luggage) Cargo -  
+"

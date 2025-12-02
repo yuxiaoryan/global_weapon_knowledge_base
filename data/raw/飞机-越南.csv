@@ -1,0 +1,210 @@
+国家/地区,装备型号,类型,机组,最小速度(kt),最大速度(kt),翼展(m),高度(m),长度(m),空重(kg),最大载荷(kg),最大重量(kg),服役时间,推进系统,传感器/电子战系统,武器/搭载
+越南,"F-5A Fresco [MiG-17PF Copy] - 1975, Export J-5A", Fighter,1,350,650,9.6,3.8,11.4,3930,650,5350,1975, 1x WP-5 [VK-1F Copy],"Scan Fix [RP-1 Izumrud] - (MiG-19S) Radar -  Radar, Range-Only (RO) Max Range: 7.4 km
+","400 liter Drop Tank - -   Drop Tank -  
+"
+越南,"Ka-28PL Helix A - 1990, 10x", Anti-Submarine Warfare (ASW),3,55,135,3.65,5.4,11.3,6500,12000,1800,1990, 2x TV3-117VK,"Splash Drop -  Radar -  Radar, Surface Search, Medium-Range Max Range: 166.7 km
+Hot Brick [L-166 Espanka] -  ECM -  IRCM Max Range: 0 km
+Lamb Tail [VGS-3 Ros-V] - (Helicopter) Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+MAD [APM-73B] - (Korshun System, Ka-27) MAD -  MAD Max Range: 1.9 km
+","APR-2 Orlan-M - -  (1982, Aircraft & Helos) Torpedo -  Subsurface Max: 0.9 km. 
+RGB-NM-1 [Passive Omni] - -  (Baku System, 1973, 20/40/100m, 6hr?) Sonobuoy -  
+PLAB-250 Depth Charge - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+"
+越南,"L-39NG - 2023, 12x, Stage II", Trainer,2,150,420,9.5,4.8,12.03,3100,1450,6300,2023, 1x FJ44-4M,"Generic Night Vision Goggles - (2nd Gen) Visual -  LLTV, Night Vision Goggles (NVG) Max Range: 27.8 km
+","285kg Drop Tank - -   Drop Tank -  
+"
+越南,Mi-14PL Haze A - 1989, Anti-Submarine Warfare (ASW),4,55,115,4.4,6.9,18.4,8800,2000,14000,1989, 2x TV3-117M,"Elk Tail [Oka-2] -  Dipping Sonar, Active/Passive -  Dipping Sonar, Active/Passive Search & Track Max Range: 5.6 km
+Mushroom [RPB-2M Initsiativa] - (Mi-14) Radar -  Radar, FCR, Air-to-Surface, Long-Range Max Range: 240.8 km
+Tie Rod - (Mi-14) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+MAD [APM-60] - (Berkut/Kalmar System, Ka-25, Mi-14, 1st Gen) MAD -  MAD Max Range: 1.9 km
+","AT-1M [NATO E45-75A] - -  (1973) Torpedo -  Subsurface Max: 1.9 km. 
+RGB-NM-1 [Passive Omni] - -  (Baku System, 1973, 20/40/100m, 6hr?) Sonobuoy -  
+PLAB-250 Depth Charge - -  (Aerial) Depth Charge -  Subsurface Max: 0.9 km. 
+"
+越南,Mi-17 Hip H - 1987, Transport,2,55,135,5.7,5.7,18.2,7160,0,12000,1987, 2x TV3-117MT,,"Trooper - -   Troops -  
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Cargo [Air Drop, 4 tons] - -   Cargo -  
+900 liter Ferry Tank - -   Ferry Tank -  
+"
+越南,Mi-25 Hind D - 1983, Attack,2,55,180,1.7,4.4,17.5,8200,1480,11500,1983, 2x TV3-117V,"Generic LLTV - (1st Gen, Weapon Director & Target Search, Tracking and Identification) Visual -  LLTV, Weapon Director & Target Search, Tracking and Identification Max Range: 55.6 km
+Hot Brick [L-166 Espanka] - (1st Gen, Weapon Director & Target Search, Tracking and Identification) ECM -  IRCM Max Range: 0 km
+SPO-10 Sirena-3M - (1st Gen, Weapon Director & Target Search, Tracking and Identification) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic FLIR - (DEPRECATED - 1st Gen, Weapon Director & Target Search, Tracking and Identification FLIR) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+","AT-2 Swatter C [9M17P Skorpion-P] - -   Guided Weapon -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+Trooper - -   Troops -  
+1250 liter Ferry Tank - -   Drop Tank -  
+"
+越南,"MiG-21MF Fishbed J - 1979, 60x, Delivered 1970", Fighter,1,350,920,7.2,4.1,14.1,5350,0,9661,1979, 1x R-13F-300,"Jay Bird [RP-22M Sapfir-21] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+490 liter Drop Tank - -   Drop Tank -  
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+越南,"MiG-21PFM Fishbed F - 1975, 100x, Delivered 1966", Fighter,1,350,920,7.2,4.1,14.1,5383,0,9080,1975, 1x R-11F2S-300,"Spin Scan [RP-21M] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 19.8 km
+SPO-2 Sirena-2 -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","490 liter Drop Tank - -   Drop Tank -  
+ AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+23mm Gsh-23 Burst [GP-9 Pod, 40 rnds] - -  (Aircraft, Early MiG-21) Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+越南,"MiG-21bis Fishbed L - 2007, 15x, Ex-Polish", Fighter,1,350,920,7.2,4.1,14.1,5895,0,10420,2007, 1x R-25-300,"Jay Bird [RP-22M Sapfir-21] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-2c Advanced Atoll [R-13M] - -  (Mid-1970s) Guided Weapon -  Air Max: 7.4 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ AA-8 Aphid [R-60] - -  (1974) Guided Weapon -  Air Max: 9.3 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+490 liter Drop Tank - -   Drop Tank -  
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+越南,"MiG-21bis Fishbed N - 1980, Ukn Qty", Fighter,1,350,920,7.2,4.1,14.1,5895,0,10420,1980, 1x R-25-300,"Jay Bird [RP-22M Sapfir-21] -  Radar -  Radar, FCR, Air-to-Air, Short-Range Max Range: 29.6 km
+SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-2c Advanced Atoll [R-13M] - -  (Mid-1970s) Guided Weapon -  Air Max: 7.4 km. 
+800 liter Drop Tank - -   Drop Tank -  
+ AA-8 Aphid [R-60] - -  (1974) Guided Weapon -  Air Max: 9.3 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+490 liter Drop Tank - -   Drop Tank -  
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+越南,ScanEagle UAV - 2019, Unmanned Aerial Vehicle (UAV),0,45,80,3.11,0,1.71,18,5,26,2019, N20 Engine Module,"Alticam Vision -  Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+MWIR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 83.3 km
+",
+越南,Su-22M Fitter F - 1980, Attack,1,350,920,13.7,5.1,17.3,10880,0,19500,1980, 1x AL-21F-3,"SPO-10 Sirena-3M -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AS-9 Kyle [Kh-28] - -  (1974) Guided Weapon -  Surface Max: 120.4 km. Land Max: 120.4 km. 
+820 liter Drop Tank - -   Drop Tank -  
+Metel [Emitter Locator] - -  (AS-9, Su-17) Sensor Pod -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+越南,Su-22M-3K Fitter J - 1990, Attack,1,350,920,13.7,5.1,17.3,10880,0,19500,1990, 1x AL-21F-3,"Laser Designator [Klen-PS] - (Su-22M3/4, Su-25) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 9.3 km
+SPO-15 Beryoza [L-006] - (Su-22M3/4, Su-25) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+SPS-141MVG-E Gvozdika DECM Pod - -  (Export) Sensor Pod -  
+ AS-10 Karen [Kh-25L] - -  (1974, Laser) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+820 liter Drop Tank - -   Drop Tank -  
+ AS-9 Kyle [Kh-28] - -  (1974) Guided Weapon -  Surface Max: 120.4 km. Land Max: 120.4 km. 
+Metel [Emitter Locator] - -  (AS-9, Su-17) Sensor Pod -  
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+越南,Su-22M-4K Fitter K - 1992, Attack,1,350,920,13.7,5.1,17.3,10880,0,19500,1992, 1x AL-21F-3,"SPS-162 Geran-F [L-102] - (Su-24M, BKO-2 Karpaty EW Suite) ECM -  DECM, Defensive ECM Max Range: 0 km
+Laser Designator [Klen-PS] - (Su-22M3/4, Su-25) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 9.3 km
+SPO-15 Beryoza [L-006] - (Su-22M3/4, Su-25) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+"," AA-8 Aphid [R-60M] - -  (1983) Guided Weapon -  Air Max: 9.3 km. 
+820 liter Drop Tank - -   Drop Tank -  
+ AS-12 Kegler [Kh-25MP, ARM] - -  (1975) Guided Weapon -  Surface Max: 37 km. Land Max: 37 km. 
+L-086 Viyuga [Emitter Locator] - -  (AS-11/12) Sensor Pod -  
+SPS-141MVG-E Gvozdika DECM Pod - -  (Export) Sensor Pod -  
+ AA-2a Atoll [R-3S] - -  (1963) Guided Weapon -  Air Max: 7.4 km. 
+ AS-10 Karen [Kh-25L] - -  (1974, Laser) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ AS-9 Kyle [Kh-28] - -  (1974) Guided Weapon -  Surface Max: 120.4 km. Land Max: 120.4 km. 
+Metel [Emitter Locator] - -  (AS-9, Su-17) Sensor Pod -  
+"
+越南,Su-27SK Flanker B - 1998, Fighter,1,350,920,14.7,5.9,21.9,16300,8000,30450,1998, 2x AL-31F,"OLS-27 [IRST] - (Izdeliye 36Sh) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 100 km
+Slot Back [N-001E Mech] - (Su-27SK, Early J-11) Radar -  Radar, FCR, Air-to-Air, Medium-Range Max Range: 166.7 km
+SPS-171/172 Sorbtsiya [L-005] - (Su-27SK, Early J-11) ECM -  DECM, Defensive ECM Max Range: 0 km
+SPO-15 Beryoza [L-006] - (Su-27SK, Early J-11) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OLS-27 [Laser Rangefinder] - (Su-27SK, Early J-11) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+"," AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ AA-10 Alamo A [R-27R1, MR TSARH] - -  (Export) Guided Weapon -  Air Max: 59.3 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+越南,Su-30MK2V Flanker G - 2011, Multirole (Fighter/Attack),2,350,920,14.7,5.9,22.2,16300,8000,30450,2011, 2x AL-31F,"Slot Back [N-001VE Mech] - (RLPK-27VE, Su-30MKK, Late J-11) Radar -  Radar, FCR, Air-to-Air & Air-to-Surface, Long-Range Max Range: 296.3 km
+SPO-29 Pastel [L-150] - (RLPK-27VE, Su-30MKK, Late J-11) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+OEPS-31E-MK [IRST] - (Optronics System) Infrared -  IRST, Imaging Infrared Search and Track Max Range: 185.2 km
+L-203IE Gardeniya-1FUE - (Optronics System) ECM -  DECM, Defensive ECM Max Range: 0 km
+OEPS-31E-MK [Laser Rangefinder] - (Optronics System) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+OEPS-31E-MK [Laser Designator] - (Surface Only) Laser Designator -  Laser Target Designator Max Range: 7.4 km
+"," AA-10 Alamo A [R-27R1, MR TSARH] - -  (Export) Guided Weapon -  Air Max: 59.3 km. 
+ AS-14 Kedge [Kh-29T] - -  (1985) Guided Weapon -  Surface Max: 11.1 km. Land Max: 11.1 km. 
+ AA-11 Archer [R-73M1] - -  (1998, HMS, Export) Guided Weapon -  Air Max: 18.5 km. 
+ AS-17 Krypton A [Kh-31A, ASM] - -   Guided Weapon -  Surface Max: 111.1 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+ AA-10 Alamo C [R-27ER1, LR TSARH] - -  (Export) Guided Weapon -  Air Max: 92.6 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-5K 57mm Rocket - -  (OOS ~2014, Superseded by S-8) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"
+越南,"T-6C Texan II - 2023, 3x", Trainer,1,220,325,10.19,3.25,10.16,2336,250,3130,2023, 1x PT6A-68,,"425 USG Drop Tank - -   Drop Tank -  
+"
+越南,Yak-130 Mitten - 2019, Trainer,2,280,560,9.7,4.76,11.49,4600,3000,10290,2019, 2x AI-222-25,"Generic RWR -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","450 liter Drop Tank - -   Drop Tank -  
+RBK-500-BetAB CB [12 x BetAB-20 Anti-Runway Penetrator Bomblets] - -   Bomb -  Land Max: 1.9 km. 
+ AA-11 Archer [R-73] - -  (1986) Guided Weapon -  Air Max: 18.5 km. 
+23mm Gsh-23L Burst [40 rnds] - -  (Aircraft) Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+FAB-100M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-250M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-54 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ FAB-500M-62 GPB - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ KAB-500Kr TV/EO - -  (1984) Guided Weapon -  Surface Max: 9 km. Land Max: 9 km. 
+ OFAB-100-120 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ OFAB-250-270 Frag - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-250-PTAB CB [30 x PTAB-2.5 Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBK-500-PTAB [268 x PTAB-1M Anti-Tank Bomblets] - -   Bomb -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+S-13B 122mm Rocket [Penetrator] - -  (1984) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-24B 240mm Rocket - -  (V-24A Fuze) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+S-8KO 80mm Rocket [HEAT] - -  (1985) Rocket -  Surface Max: 3.7 km. Land Max: 3.7 km. 
+"

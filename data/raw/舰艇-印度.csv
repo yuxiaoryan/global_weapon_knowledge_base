@@ -1,0 +1,1203 @@
+国家/地区,装备型号,类型,船员数,最大速度(kt),长度(m),宽度(m),吃水(m),满载排水量(t),排水量(t),操作者,推进系统,服役时间,传感器/电子战系统,武器/搭载
+印度,42 Samar - 1997, OPV - Offshore Patrol Vessel,124,34,102.5,11.5,3.5,2005,1765, Coast Guard, 2x Kirloskar-SEMT-Pielstick 16 PA6 V280 diesels,1997,"PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Radamec 2400 [EO] - (Type 1245, Bharat) Visual -  Visual, Weapon Director & Target Search, Tracking and Identification TV Camera Max Range: 55.6 km
+Radamec 2400 [IR] - (Type 1245, Bharat) Infrared -  Infrared, Weapon Director & Target Search, Tracking and Identification Camera Max Range: 55.6 km
+Radamec 2400 [Laser Rangefinder] - (Type 1245, Bharat) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+Decca 2459 F/I - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+"
+印度,A 40 Dhruv - 2021, AGM - Missile Range Instrumentation Ship,300,21,175,22,6,0,15000, Navy, 2x Diesels,2021,"Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+Generic ESM [Advanced] - (2020s, DF/TDOA, Precise Emitter ID) ESM -  ELINT Max Range: 926 km
+Dhruv X-Band AESA Radar - (2020s, DF/TDOA, Precise Emitter ID) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 2778 km
+Dhruv S-Band AESA Radar - (2020s, DF/TDOA, Precise Emitter ID) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 1852 km
+",
+印度,A 41 Anvesh - 2022, AGM - Missile Range Instrumentation Ship,150,19,118.4,20,7.1,0,11300, Navy, 2x Diesels,2022,"Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Dhruv S-Band AESA Radar - (3rd Gen, Surveillance) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 1852 km
+Generic 2D Air Search Radar [Short-Range] - (3rd Gen, Surveillance) Radar -  Radar, Air Search, 2D Short-Range Max Range: 55.6 km
+"," - -  ()  -  
+"
+印度,A 50 Deepak - 1968, AOR - Replenishment Oiler ,169,18,168.4,23,9.1,15830,6785, Navy," Boilers, Steam Turbines",1968,"Telegon 4 - (AK 1200) ESM -  HF/DF Max Range: 926 km
+Decca 1226 - (AK 1200) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/80 Twin Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,A 50 Deepak - 1990, AOR - Replenishment Oiler ,169,18,168.4,23,9.1,15830,6785, Navy," Boilers, Steam Turbines",1990,"Telegon 4 - (AK 1200) ESM -  HF/DF Max Range: 926 km
+Decca 1226 - (AK 1200) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+20mm/80 Twin Oerlikon Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"A 50 Deepak - 2011, 2nd Class", AOR - Replenishment Oiler ,248,20,175,25,9.1,27500,12000, Navy, Diesels,2011,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+","AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+"
+印度,A 58 Jyoti [Komandarm Fedko Class] - 1997, AOE - Fast Combat Support Ship ,92,16,178.2,25.3,10.4,35900,35900, Navy, 1x Bryansk-Burmeister & Wain 6DKRN 74/160-3 Diesel,1997,"Decca 1226 -  Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+",
+印度,"Almaz [Pr.22800 Karakurt] - 2019, Proposed Export", FFL - Corvette,39,30,67,11,3.3,0,800, Navy, 3x M-507D-1 Diesels,2019,"Band Stand [Mineral-ME1, Active Element] - (SSM FCR, 3M82?) Radar -  Radar, Target Indicator, Surf-to-Surf Max Range: 250 km
+Band Stand [Mineral-ME2, Passive Element] - (SSM FCR, 3M82?) ESM -  ELINT w/ OTH Targeting Max Range: 444.5 km
+Band Stand [Mineral-ME3, Exchange & Orientation Element] - (SSM FCR, 3M82?) Radar -  Radar, Surface Search, Short-Range Max Range: 29.6 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+30mm Twin Gatling Gsh-6-30KD [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-22 Greyhound [57E6] - -   Guided Weapon -  Air Max: 18.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ SS-N-26 Strobile [P-800 Onyx] - -   Guided Weapon -  Surface Max: 601.9 km. Land Max: 601.9 km. 
+ SS-N-30A Sagaris [3M14 Kalibr] - -   Guided Weapon -  Land Max: 1389 km. 
+SS-N-27 Sizzler [3M54T Kalibr] - -   Guided Weapon -  Surface Max: 370.4 km. 
+SS-N-27 Sizzler [91RT Otvet, Paket-NK] - -  (Ship) Guided Weapon -  Subsurface Max: 55.6 km. 
+"
+印度,"C 60 Mysore [Crown Colony Class, Fiji Group] - 1958", CL - Light Cruiser,800,31,169.3,18.9,8,10725,8525, Navy," 4x Boilers, 4x Steam Turbines",1958,"FH-4 HF/DF -  ESM -  HF/DF Max Range: 926 km
+Type 293Q -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 46.3 km
+Type 277P HF -  Radar -  Radar, Height-Finder, Medium-Range Max Range: 166.7 km
+Type 275 [Radar] - (Group, 1945, GFC 114mm) Radar -  Radar, FCR, Weapon Director Max Range: 29.6 km
+Type 275 [Visual Camera] - (Group, 1945, GFC 114mm) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Type 274 - (FC for guns) Radar -  Radar, FCR, Weapon Director Max Range: 29.6 km
+Type 960 - (FC for guns) Radar -  Radar, Air Search, 2D Long-Range Max Range: 314.8 km
+Type 974 [Decca 12] - (FC for guns) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","152mm/50 Mk23 Triple CPBC Salvo [3 rnds] - -  (RN, 6-Inch) Gun -  Surface Max: 22.2 km. Land Max: 22.2 km. 
+152mm/50 Mk23 Triple HE Salvo [3 rnds] - -  (RN, 6-Inch) Gun -  Surface Max: 22.2 km. Land Max: 22.2 km. 
+102mm/45 Mk16 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+40mm/60 Mk7 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+40mm/60 Mk5 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+印度,D 51 Rajput [Pr.61ME Kashin II] - 1986, DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,1986,"Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Bull Nose [MG-312 Titan] - (SA-N-1 Search) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+ 53-65KE WH - -  (1972, Export, Ship, Widely Used) Torpedo -  Surface Max: 22.2 km. 
+SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,D 51 Rajput [Pr.61ME Kashin II] - 1994, DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,1994,"Bull Nose [MG-312 Titan] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SET-65M Enot-2 [NATO ET-80A[76]] - -  (1973, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,D 51 Rajput [Pr.61ME Kashin II] - 1981, DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,1981,"Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Bull Nose [MG-312 Titan] - (SA-N-1 Search) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+ 53-65KE WH - -  (1972, Export, Ship, Widely Used) Torpedo -  Surface Max: 22.2 km. 
+SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,D 51 Rajput [Pr.61ME Kashin II] - 2003, DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,2003,"Bull Nose [MG-312 Titan] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SET-65M Enot-2 [NATO ET-80A[76]] - -  (1973, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,"D 51 Rajput [Pr.61ME Kashin II] - 2011, BrahMos + Barak, INS Ranvir + INS Ranvijay", DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,2011,"Humsa-NG - (India, BEL) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Don Kay [Volga] - (India, BEL) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+EL/M-2238S 3D-STAR - (Large Antenna) Radar -  Radar, Air Search, 3D Long-Range Max Range: 351.9 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+"
+印度,"D 51 Rajput [Pr.61ME Kashin II] - 2008, BrahMos, Lead Ship Only", DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,2008,"Bull Nose [MG-312 Titan] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+"
+印度,"D 51 Rajput [Pr.61ME Kashin II] - 2018, BrahMos, Styx removed", DDG - Guided Missile Destroyer,312,35,146.2,15.8,4.82,4905,4025, Navy, 2x M-3EE Gas Turbines,2018,"Bull Nose [MG-312 Titan] -  Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Don Kay [Volga] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Top Hat A [Krab-11] - (Anti-Surface) ECM -  OECM, Offensive ECM Max Range: 0 km
+Top Hat B [Krab-12] - (Anti-Air) ECM -  OECM, Offensive ECM Max Range: 0 km
+Bell Slam [MPR-12] - (Assoc w Side Globes) ESM -  ELINT Max Range: 926 km
+Peel Group [4R90 Yatagan II, Radar] - (Group, SA-N-1, Volna-N/Volna-11) Radar -  Radar Illuminator, Medium-Range Max Range: 59.3 km
+Peel Group [4R90 Yatagan II, TV Camera] - (Group, SA-N-1, Volna-N/Volna-11) Visual -  Visual, Target Tracking and Identification TV Camera Max Range: 74.1 km
+Owl Screech [MR-114 Yakhond] - (76mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 33.3 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Big Net - (SA-N-1 Search) Radar -  Radar, Target Indicator, 2D Surface-to-Air Max Range: 370.4 km
+Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+","Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-1b Goa [M-1M/P Volna-M/P, 4K91 / V-601] - -  (1968/1976) Guided Weapon -  Air Max: 18.5 km. Surface Max: 16.7 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,D 61 Delhi [Pr.15] - 1997, DDG - Guided Missile Destroyer,360,30,163,17.6,6.4,6900,5500, Navy," 2x Garden Reach KVM-18 Diesels, 2x DN-50 Gas Turbines, CODOG",1997,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+TSM 2633 Spherion B - (RAWL-2, LAR-2, Type 1022, SPQ-502) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Kite Screech A [Radar] - (Group, AK-100 GFCR, Udaloy) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Kite Screech A [TV Camera] - (Group, AK-100 GFCR, Udaloy) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Half Plate [MR-760 Fregat MA] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Garden Reach Model 15-750 - (SLQ-747, Ajanta) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 29.6 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-7 Gadfly [9M38] - -  (1984, 3S-90 Uragan) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+AK-100 100mm/70 HE - -   Gun -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-100 100mm/70 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SET-65M Enot-2 [NATO ET-80A[76]] - -  (1973, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,"D 61 Delhi [Pr.15] - 2005, INS Mysore", DDG - Guided Missile Destroyer,360,30,163,17.6,6.4,6900,5500, Navy," 2x Garden Reach KVM-18 Diesels, 2x DN-50 Gas Turbines, CODOG",2005,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+TSM 2633 Spherion B - (RAWL-2, LAR-2, Type 1022, SPQ-502) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Kite Screech A [Radar] - (Group, AK-100 GFCR, Udaloy) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Kite Screech A [TV Camera] - (Group, AK-100 GFCR, Udaloy) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Half Plate [MR-760 Fregat MA] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Garden Reach Model 15-750 - (SLQ-747, Ajanta) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 29.6 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-7 Gadfly [9M38] - -  (1984, 3S-90 Uragan) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+AK-100 100mm/70 HE - -   Gun -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-100 100mm/70 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,"D 61 Delhi [Pr.15] - 2017, ACTAS", DDG - Guided Missile Destroyer,360,30,163,17.6,6.4,6900,5500, Navy," 2x Garden Reach KVM-18 Diesels, 2x DN-50 Gas Turbines, CODOG",2017,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+TSM 2633 Spherion B - (RAWL-2, LAR-2, Type 1022, SPQ-502) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Kite Screech A [Radar] - (Group, AK-100 GFCR, Udaloy) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Kite Screech A [TV Camera] - (Group, AK-100 GFCR, Udaloy) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Half Plate [MR-760 Fregat MA] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Garden Reach Model 15-750 - (SLQ-747, Ajanta) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 29.6 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+ASA 92 ACTAS - (Barak FCR) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-7 Gadfly [9M38] - -  (1984, 3S-90 Uragan) Guided Weapon -  Air Max: 46.3 km. Surface Max: 46.3 km. 
+AK-100 100mm/70 HE - -   Gun -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-100 100mm/70 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,D 63 Kolkata [Pr.15A] - 2014, DDG - Guided Missile Destroyer,360,32,163,17.4,5,6800,5500, Navy," 4x DT-59 Gas Turbines, COGAG",2014,"EL/M-2248 MF-STAR - (Frigate Version) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 518.6 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+DSBV 62C - (Anaconda) TASS, Passive-Only Towed Array Sonar System -  TASS, Passive-Only Towed Array Sonar System Max Range: 74.1 km
+HUS-003 - (Anaconda) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+KH Nucleus 2-6000 - (Anaconda) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Half Hat [MP-405] - (Assoc w Wine Glass) ESM -  ELINT Max Range: 926 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+Wine Glass [MP-407] - (Ex-Football B, Assoc w Half Hat or Bell Bash) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+AN/ALQ-178(V)5+ Rapport V [DECM] - (Ex-Football B, Assoc w Half Hat or Bell Bash) ECM -  DECM, Defensive ECM Max Range: 0 km
+","AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 8 - -   Guided Weapon -  Air Max: 64.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+ Super Barricade Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Super Barricade Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+RBU-6000 Salvo [R90, 12 rnds, Guided] - -   Rocket -  Subsurface Max: 4.3 km. 
+"
+印度,"D 66 Visakhapatnam [Pr.15B] - 2021, 4x", DDG - Guided Missile Destroyer,300,32,163,17.4,6.5,7300,5600, Navy," 2x Zorya M36E Gas Turbines, 2x Bergen/GRSE KVM Diesels, COGAG",2021,"Scanter 6002 -  Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 177.8 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+EL/M-2248 MF-STAR - (Frigate Version) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 518.6 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+Humsa-NG - (India, BEL) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Nagan - (India, BEL) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Shakti ESM - (ESM, DECM) ESM -  ELINT Max Range: 926 km
+Shakti DECM - (ESM, DECM) ECM -  DECM, Defensive ECM Max Range: 0 km
+Ellora OECM - (Ajanta) ECM -  OECM, Offensive ECM Max Range: 0 km
+Ellora ESM - (Ajanta) ESM -  ELINT Max Range: 926 km
+","127mm/62 Mk187 HE-MFF [Mk64 HiCap Body, Mk419 Fuse] - -  (2009, Land, ASuW, AAW, Multi-Function Fuze) Gun -  Air Max: 2.8 km. Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk176 Illum-ET [Cargo Body, Mk432 Fuse] - -  (2006) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+127mm/62 Mk186 HE-MOFN [Mk64 HiCap Body, Mk437 Fuse] - -  (2015, Land and ASuW, No AAW, Multi-Option Fuze Navy) Gun -  Surface Max: 22.2 km. Land Max: 24.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 8 - -   Guided Weapon -  Air Max: 64.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+Varunastra - -  (India, Heavyweight ASW Torpedo) Torpedo -  Subsurface Max: 37 km. 
+RBU-6000 Salvo [R90, 12 rnds, Guided] - -   Rocket -  Subsurface Max: 4.3 km. 
+Maareech Towed Torpedo Decoy - -  (India) Decoy (Towed) -  Surface Max: 1.9 km. 
+Kavach Chaff [Short Range] - -  (India) Decoy (Expendable) -  Surface Max: 0.9 km. 
+Kavach Chaff [Medium Range] - -  (India) Decoy (Expendable) -  Surface Max: 5 km. 
+Kavach Chaff [Long Range] - -  (India) Decoy (Expendable) -  Surface Max: 12.1 km. 
+"
+印度,F 20 Godavari - 1984, FFG - Guided Missile Frigate,313,27,125.6,14.4,4.1,4300,3700, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",1984,"LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 162M Cockshafer - (1972, PIN 515) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.3 km
+Pop Group [MPZ-301] - (Land Roll) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 44.4 km
+Muff Cobb [Radar] - (Group, 57mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Muff Cobb [TV Camera] - (Group, 57mm GFCR) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Oceanic - (India) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 9.3 km
+HUS-001 APSOH - (Type 184 Derivative) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 9.3 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+57mm/70 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 8.3 km. Land Max: 8.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-4b Gecko [9M33M3] - -  (1981, 9K33M Osa-2M, SSC) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+ Super Barricade Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Super Barricade Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,F 20 Godavari - 2003, FFG - Guided Missile Frigate,313,27,125.6,14.4,4.1,4300,3700, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",2003,"LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 162M Cockshafer - (1972, PIN 515) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.3 km
+Muff Cobb [Radar] - (Group, 57mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Muff Cobb [TV Camera] - (Group, 57mm GFCR) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Oceanic - (India) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 9.3 km
+HUS-001 APSOH - (Type 184 Derivative) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 9.3 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+RAN-1010 MBAT [SEWS] - (Rafael, RAN-1101, 1110 or Shark system) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+EL/M-2238S 3D-STAR - (Large Antenna) Radar -  Radar, Air Search, 3D Long-Range Max Range: 351.9 km
+C-Pearl - (Large Antenna) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+57mm/70 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 8.3 km. Land Max: 8.3 km. 
+Heatrap Flare - -  (115mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+BT-4 Chaff - -  (115mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,F 31 Brahmaputra [Mod Godavari] - 2000, FFG - Guided Missile Frigate,353,27,126.4,14.5,4.5,4450,3850, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",2000,"LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 162M Cockshafer - (1972, PIN 515) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.3 km
+Pop Group [MPZ-301] - (Land Roll) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 44.4 km
+Head Net C [MR-310U Angara-M] - (Back-to-Back) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Oceanic - (India) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 9.3 km
+HUS-001 APSOH - (Type 184 Derivative) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 9.3 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+Shikari TMX [Radar] - (Group, Seaguard TMX, 76mm FCR) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Shikari TMX [IR] - (Group, Seaguard TMX, 76mm FCR) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Shikari TMX [Laser Rangefinder] - (Group, Seaguard TMX, 76mm FCR) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-4b Gecko [9M33M3] - -  (1981, 9K33M Osa-2M, SSC) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+ Super Barricade Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Super Barricade Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,F 31 Brahmaputra [Mod Godavari] - 2004, FFG - Guided Missile Frigate,353,27,126.4,14.5,4.5,4450,3850, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",2004,"LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 162M Cockshafer - (1972, PIN 515) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.3 km
+Oceanic - (India) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 9.3 km
+HUS-001 APSOH - (Type 184 Derivative) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 9.3 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+RAN-1010 MBAT [SEWS] - (Rafael, RAN-1101, 1110 or Shark system) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+EL/M-2238S 3D-STAR - (Large Antenna) Radar -  Radar, Air Search, 3D Long-Range Max Range: 351.9 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+Shikari TMX [Radar] - (Group, Seaguard TMX, 76mm FCR) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Shikari TMX [IR] - (Group, Seaguard TMX, 76mm FCR) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Shikari TMX [Laser Rangefinder] - (Group, Seaguard TMX, 76mm FCR) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+C-Pearl - (Group, Seaguard TMX, 76mm FCR) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+LRCR Chaff - -  (179mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+SRCR Chaff - -  (Israel, 90mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,F 33 Nilgiri [Type 12I Leander Class] - 1974, FF - Frigate,250,28,109.7,12.5,4.2,2960,2500, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",1974,"CA/SQS-505(V)2 [SQA-502 Hoist] -  VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 29.6 km
+M.45 - (GFCS, M40) Radar -  Radar, FCR, Weapon Director Max Range: 29.6 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+CA/SQS-505(V)1 - (Limbo Director) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Mortar Fire Control Max Range: 29.6 km
+LW.04 - (Limbo Director) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+CA/SQS-501 [Type 162 Cockshafer] - (Limbo Director) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 0.7 km
+FH-5 HF/DF - (UA-13) ESM -  HF/DF Max Range: 926 km
+Type 904 [Radar] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+Type 904 [Visual Camera] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+UA-8/9 Porker - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk10 Limbo ASW Mortar Salvo [3 rnds] - -   Gun -  Subsurface Max: 0.9 km. 
+20mm/70 Oerlikon Mk7 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+114mm/45 Mk6 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 18.5 km. Land Max: 18.5 km. 
+Sea Cat Mod 1 - -   Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+"
+印度,F 33 Nilgiri [Type 12I Leander Class] - 1990, FF - Frigate,250,28,109.7,12.5,4.2,2960,2500, Navy," 2x Babcock & Wilcox Boilers, 2x Steam Turbines",1990,"CA/SQS-505(V)2 [SQA-502 Hoist] -  VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 29.6 km
+M.45 - (GFCS, M40) Radar -  Radar, FCR, Weapon Director Max Range: 29.6 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+CA/SQS-505(V)1 - (Limbo Director) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Mortar Fire Control Max Range: 29.6 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+LW.04 - (INS-3 Jammer/SLQ-747) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 222.2 km
+LW.05 - (INS-3 Jammer/SLQ-747) Radar -  Radar, Air Search, 2D Medium-Range Max Range: 259.3 km
+Type 162M Cockshafer - (INS-3 Jammer/SLQ-747) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.3 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk10 Limbo ASW Mortar Salvo [3 rnds] - -   Gun -  Subsurface Max: 0.9 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+20mm/70 Oerlikon Mk7 Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+ A.244S - -  (1986, NST58) Torpedo -  Subsurface Max: 5.6 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+114mm/45 Mk6 Twin HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 18.5 km. Land Max: 18.5 km. 
+"
+印度,"F 40 Talwar [Batch 1, Pr.1135.6] - 2003, Krivak", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2003,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MGK-335EM-02 Zarya-M] - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+TK-25E-5 ESM [ASOR-11356] - (Assoc w Wine Glass) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+30mm Twin Gatling Gsh-6-30K Burst [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-11a Grisom [9M311K] - -  (1988, Kashtan, 3M87 Kortik) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"F 44 Tabar [Talwar Class, Batch 1, Pr.1135.6] - 2004", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2004,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MGK-335EM-02 Zarya-M] - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+TK-25E-5 ESM [ASOR-11356] - (Assoc w Wine Glass) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+30mm Twin Gatling Gsh-6-30K Burst [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-11a Grisom [9M311K] - -  (1988, Kashtan, 3M87 Kortik) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"F 44 Tabar [Talwar Class, Batch 1, Pr.1135.6] - 2021, Radar/ESM Replaced, TASS Added", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2021,"Scanter 6002 -  Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 177.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MGK-335EM-02 Zarya-M] - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+ATAS(V)2 - (MR-201 Vay, Rashmi, Pal, Nyada) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Varuna - (MR-201 Vay, Rashmi, Pal, Nyada) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+30mm Twin Gatling Gsh-6-30K Burst [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-11a Grisom [9M311K] - -  (1988, Kashtan, 3M87 Kortik) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"F 45 Teg [Talwar Class, Batch 2, Pr.1135.6] - 2012", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2012,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+HUS-003 - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+TK-25E-5 ESM [ASOR-11356] - (Assoc w Wine Glass) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"F 45 Teg [Talwar Class, Batch 2, Pr.1135.6] - 2017, ACTAS", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2017,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+HUS-003 - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+TK-25E-5 ESM [ASOR-11356] - (Assoc w Wine Glass) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+ASA 92 ACTAS - (MAE-3/5) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ PJ-10 BrahMos - -  (2009, Yakhont, SSM) Guided Weapon -  Surface Max: 296.3 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,F 47 Shivalik [Pr.17] - 2009, FFG - Guided Missile Frigate,257,32,142.5,16.9,4.5,6200,5300, Navy," 2x Pielstick Diesels, General Electric LM-2500 Gas Turbines, CODOG",2009,"Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+EL/M-2238S 3D-STAR - (Large Antenna) Radar -  Radar, Air Search, 3D Long-Range Max Range: 351.9 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Navigation Radar - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Navigation Max Range: 37 km
+EON-51 [LLTV] - (MR-201 Vay, Rashmi, Pal, Nyada) Visual -  LLTV, Weapon Director Max Range: 46.3 km
+EON-51 [TV Camera] - (MR-201 Vay, Rashmi, Pal, Nyada) Visual -  Visual, Weapon Director TV Camera Max Range: 46.3 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Shikari TMX [Radar] - (Group, Seaguard TMX, 76mm FCR) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Shikari TMX [IR] - (Group, Seaguard TMX, 76mm FCR) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Shikari TMX [Laser Rangefinder] - (Group, Seaguard TMX, 76mm FCR) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Wine Glass [MP-407] - (Ex-Football B, Assoc w Half Hat or Bell Bash) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Half Hat [MP-405] - (Assoc w Wine Glass) ESM -  ELINT Max Range: 926 km
+Humsa-NG - (India, BEL) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+ATAS(V)2 - (India, BEL) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+ PJ-10 BrahMos - -  (2012, Yakhont, ASM) Guided Weapon -  Surface Max: 296.3 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+RBU-6000 Salvo [R90, 12 rnds, Guided] - -   Rocket -  Subsurface Max: 4.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+ Super Barricade Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Super Barricade Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,"F 52 Tushil [Talwar Class, Batch 3, Pr.1135.6] - 2022", FFG - Guided Missile Frigate,180,32,124.8,15.2,4.2,4035,3620, Navy, 2x M-7N1 Gas Turbines,2022,"Scanter 6002 -  Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 177.8 km
+Cross Round [MR-352 Positiv ME-1.2] - (CADS-N-1 Target Designator) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+TK-25E-5 ECM [ASOR-11356] - (CADS-N-1 Target Designator) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Front Dome [MR-90 Orekh] - (1981, Fire Dome?) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 74.1 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MGK-335EM-02 Zarya-M] - (MR-201 Vay, Rashmi, Pal, Nyada) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 9.3 km
+ATAS(V)2 - (MR-201 Vay, Rashmi, Pal, Nyada) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+Varuna - (MR-201 Vay, Rashmi, Pal, Nyada) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+KH Nucleus 2-6000 - (MAE-3/5) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+5P-10E Puma [Radar] - (GFCS) Radar -  Radar, FCR, Weapon Director Max Range: 60 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+","RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+30mm Twin Gatling Gsh-6-30K Burst [375 rnds] - -  (CADS-N-1) Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-11a Grisom [9M311K] - -  (1988, Kashtan, 3M87 Kortik) Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+100mm/59 A-190 Frag - -  (Anti-Aircraft) Gun -  Air Max: 2.8 km. Surface Max: 14.8 km. Land Max: 14.8 km. 
+ 100mm/59 A-190 HE - -   Gun -  Surface Max: 14.8 km. Land Max: 14.8 km. 
+KT-216 Chaff - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+KT-216 Flare - -  (120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+SA-N-12 Grizzly [9M317] - -  (1998, 9K37 Ezh) Guided Weapon -  Air Max: 74.1 km. Surface Max: 46.3 km. 
+SA-16 Gimlet [9M313] - -  (1988, 9K310 Igla-1) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,F XX Nilgiri [Pr.17A] - 2022, FFG - Guided Missile Frigate,226,32,149,17.8,5.22,6670,5770, Navy," 2x MAN Diesels, 2x General Electric LM-2500 Gas Turbines, CODOG",2022,"EL/M-2248 MF-STAR - (Frigate Version) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 518.6 km
+EL/M-2238S 3D-STAR - (Large Antenna) Radar -  Radar, Air Search, 3D Long-Range Max Range: 351.9 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+Palm Frond [MR-212 Nayada] - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Navigation Radar - (MR-201 Vay, Rashmi, Pal, Nyada) Radar -  Radar, Navigation Max Range: 37 km
+EON-51 [LLTV] - (MR-201 Vay, Rashmi, Pal, Nyada) Visual -  LLTV, Weapon Director Max Range: 46.3 km
+EON-51 [TV Camera] - (MR-201 Vay, Rashmi, Pal, Nyada) Visual -  Visual, Weapon Director TV Camera Max Range: 46.3 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Shikari TMX [Radar] - (Group, Seaguard TMX, 76mm FCR) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Shikari TMX [IR] - (Group, Seaguard TMX, 76mm FCR) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Shikari TMX [Laser Rangefinder] - (Group, Seaguard TMX, 76mm FCR) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+Wine Glass [MP-407] - (Ex-Football B, Assoc w Half Hat or Bell Bash) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Half Hat [MP-405] - (Assoc w Wine Glass) ESM -  ELINT Max Range: 926 km
+Humsa-NG - (India, BEL) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+ATAS(V)2 - (India, BEL) TASS, Active/Passive Towed Array Sonar System -  TASS, Active/Passive Towed Array Sonar System Max Range: 74.1 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 8 - -   Guided Weapon -  Air Max: 64.8 km. 
+ PJ-10 BrahMos - -  (2012, Yakhont, ASM) Guided Weapon -  Surface Max: 296.3 km. 
+ SS-N-27 Sizzler [3M54E1 Klub] - -  (Export) Guided Weapon -  Surface Max: 220 km. 
+RBU-6000 Salvo [R90, 12 rnds, Guided] - -   Rocket -  Subsurface Max: 4.3 km. 
+SET-65KE - -  (2008, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+Kavach Chaff [Short Range] - -  (India) Decoy (Expendable) -  Surface Max: 0.9 km. 
+Kavach Chaff [Medium Range] - -  (India) Decoy (Expendable) -  Surface Max: 5 km. 
+Kavach Chaff [Long Range] - -  (India) Decoy (Expendable) -  Surface Max: 12.1 km. 
+Maareech Towed Torpedo Decoy - -  (India) Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,"J 18 Sandhayak [GRSE Class] - 2022, 4x", AGOR - Oceanographic Research Ship ,231,18,110,16,4,0,3300, Navy, 2x Diesels,2022,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (48nm) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+",
+印度,"J 18 Sandhayak [GRSE Class] - 2022, Potential Armament", AGOR - Oceanographic Research Ship ,231,18,110,16,4,0,3300, Navy, 2x Diesels,2022,"Generic Navigation Radar -  Radar -  Radar, Navigation Max Range: 37 km
+Generic Surface Search Radar - (48nm) Radar -  Radar, Surface Search & Navigation Max Range: 88.9 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+"
+印度,"K 40 Veer [Tarantul I, Pr.1241RE] - 1987", PCFG - Fast Guided Missile Patrol Craft,41,36,56.1,10.2,2.25,469,392, Navy, 2x M-15 Gas Turbines,1987,"Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Mius - (Russia) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Plank Shave [3Ts-25 Garpun] - (SSM FCR, SS-N-2D) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Hood Wink [Kolonka] - (SSM FCR, SS-N-2D) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Cutlass E - (Small Ship) ESM -  ELINT Max Range: 926 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SS-N-2d Improved Styx [P-22, IR] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+"
+印度,"K 40 Veer [Tarantul I, Pr.1241RE] - 2002, 2x Mod Units", PCFG - Fast Guided Missile Patrol Craft,41,36,56.1,10.2,2.25,469,392, Navy, 2x M-15 Gas Turbines,2002,"Plank Shave [3Ts-25 Garpun-Bal] - (SSM FCR, SS-N-25) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Mius - (Russia) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+BEL Lynx - (India, 30mm FC) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Hood Wink [Kolonka] - (India, 30mm FC) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Cross Dome [MR-352 Positiv] - (India, 30mm FC) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+Cutlass E - (Small Ship) ESM -  ELINT Max Range: 926 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+"
+印度,K 71 Vijaydurg [Pr.1234E Nanuchka II] - 1977, PCFG - Fast Guided Missile Patrol Craft,49,34,59.3,11.8,2.7,675,560, Navy, 3x M-507A Diesels,1977,"Bell Tap -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Bell Nest -  ESM -  ELINT Max Range: 926 km
+Pop Group [MPZ-301] - (Land Roll, Including Air-Search Element) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 44.4 km
+Muff Cobb [Radar] - (Group, 57mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Muff Cobb [TV Camera] - (Group, 57mm GFCR) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Square Tie [MR-331 Rangout] - (SS-N-2 FCR) Radar -  Radar, FCR, Surface-to-Surface Max Range: 74.1 km
+Don 2 - (SS-N-2 FCR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-725 57mm/80 Twin HE Burst [6 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 8.3 km. Land Max: 8.3 km. 
+AK-725 57mm/80 Twin Frag Burst [6 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 8.3 km. Land Max: 8.3 km. 
+ SS-N-2c Improved Styx [P-20] - -  (1973, P-15M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+ SA-N-4b Gecko [9M33M3] - -  (1981, 9K33M Osa-2M, SSC) Guided Weapon -  Air Max: 14.8 km. Surface Max: 14.8 km. 
+"
+印度,"K 80 Veer [Pr.205 Osa I, Vidyut Class] - 1971, 8x", PCFG - Fast Guided Missile Patrol Craft,28,35,38.6,7.6,1.7,209,171, Navy, 3x M-503G Diesels,1971,"Bell Tap -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Square Tie [MR-331 Rangout] - (SS-N-2 FCR) Radar -  Radar, FCR, Surface-to-Surface Max Range: 74.1 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2a Styx [P-15] - -  (1961) Guided Weapon -  Surface Max: 46.3 km. Land Max: 46.3 km. 
+"
+印度,K 90 Prachand [Pr.205ER Osa II] - 1988, PCFG - Fast Guided Missile Patrol Craft,30,35,38.6,7.6,1.8,235,192, Navy, 3x M-504B Diesels,1988,"Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Square Tie [MR-331 Rangout] - (SS-N-2 FCR) Radar -  Radar, FCR, Surface-to-Surface Max Range: 74.1 km
+Cygnus [ESM] - (Anaren) ESM -  ELINT Max Range: 926 km
+Cygnus [ECM] - (Anaren) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Cutlass E - (Small Ship) ESM -  ELINT Max Range: 926 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2b Styx [P-15U] - -  (1966) Guided Weapon -  Surface Max: 46.3 km. Land Max: 46.3 km. 
+"
+印度,"K 90 Prachand [Pr.205ER Osa II] - 1977, 8x", PCFG - Fast Guided Missile Patrol Craft,30,35,38.6,7.6,1.8,235,192, Navy, 3x M-504B Diesels,1977,"Bell Tap -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Square Tie [MR-331 Rangout] - (SS-N-2 FCR) Radar -  Radar, FCR, Surface-to-Surface Max Range: 74.1 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2b Styx [P-15U] - -  (1966) Guided Weapon -  Surface Max: 46.3 km. Land Max: 46.3 km. 
+"
+印度,"L 14 Ghorpad [Pr.773 Polnochny C] - 1974, 4x", LSM - Medium Landing Ship,45,16,81.3,9.3,2.3,1192,920, Navy, 2x 40DM-5 Diesels,1974,"Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Don 2 - (25mm & 30mm GFCR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","WM-18 140mm Rocket - -   Rocket -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,L 16 Shardul - 2007, LST - Tank Landing Ship,136,16,124.5,17.5,4,5665,3200, Navy, 2x Kirloskar SEMT-Pielstick 12 PA6 STC Diesels,2007,"Telegon 4 - (AK 1200) ESM -  HF/DF Max Range: 926 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+WM-18 140mm Rocket - -   Rocket -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+"
+印度,"L 18 Cheetah [Pr.773 Polnochny D] - 1985, 4x", LSM - Medium Landing Ship,45,16,81.3,9.3,2.3,1192,920, Navy, 2x 40DM-5 Diesels,1985,"Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Spin Trough [Vyaga] - (25mm & 30mm GFCR) Radar -  Radar, Surface Search, Short-Range Max Range: 83.3 km
+","WM-18 140mm Rocket - -   Rocket -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,L 20 Magar - 1988, LST - Tank Landing Ship,136,16,124.5,17.5,4,5665,3200, Navy, 2x SEMT-Pielstick 8 PC2 V400 Mk3 Diesels,1988,"Telegon 4 - (AK 1200) ESM -  HF/DF Max Range: 926 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","40mm/60 Twin Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+WM-18 140mm Rocket - -   Rocket -  Surface Max: 9.3 km. Land Max: 9.3 km. 
+"
+印度,"L 41 Jalashwa [Austin Class] - 2007, Ex- LPD 14 Trenton", LPD - Amphibious Transport Dock Vessel,420,21,173.8,26,8,16914,9201, Navy," 2x Boilers, 2x Steam Turbines",2007,"AN/SLQ-32(V)1 [RWR] - (Group, 1980) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+AN/SPS-10F - (Group, 1980) Radar -  Radar, Surface Search & Navigation Max Range: 74.1 km
+AN/SPS-40 - (1963) Radar -  Radar, Air Search, 2D Long-Range Max Range: 407.4 km
+AN/SPS-64(V)9 [RM 1220 6X] - (20kW, USN, 1x antenna) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","25mm/75 Bushmaster Mod 1 Burst [12 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+ 20mm/85 Mk15 Phalanx Blk 1 Burst [300 rnds] - -   Gun -  Air Max: 1.5 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+ Mk214 Sea Gnat Chaff [Seduction] - -  (1987) Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Mk216 Sea Gnat Chaff [Distraction] - -  (1988) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Mk245 GIANT Flare - -  (1997, DM19A1) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,"L 51 [Mk4 LCU] - 2017, 8x", LCU - Utility Landing Craft,56,15,62.8,11,2.2,1001,830, Navy, 2x MTU 16V 4000 M53 Diesels,2017,"Sanket Mk3 - (BEL) ESM -  ELINT Max Range: 926 km
+ELK 7036 - (BEL) ESM -  COMINT/DF Max Range: 926 km
+MiniPOP [Laser Rangefinder] - (BEL) Laser Rangefinder -  Laser Rangefinder Max Range: 20 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+7.62mm MG Burst [20 rnds] - -  (Ship & Facility) Gun -  Surface Max: 0.4 km. Land Max: 0.4 km. 
+SA-N-24 Grinch [9M342] - -  (2005, 9K338 Igla-S, Anti-SSM Capable) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"LCM-8 - 2007, 4x, INS Jalashwa", LCM - Mechanized Landing Craft,5,12,22.5,6.4,1,107,102, Navy, 2x Detroit 12V-71 Diesels,2007,,
+印度,M 62 Porbandar [Pr.266M Natya I] - 1978, MCM - Mine Countermeasures Ship ,68,16,61,10.2,3,804,750, Navy, 2x M-503B-37 Diesels,1978,"Bell Tap -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Drum Tilt [MR-104 Rys] - (25mm & 30mm GFCR) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Don 2 - (25mm & 30mm GFCR) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Mine Avoidance [MG-69 Lan-2] - (1966, Minesweeper) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mine Avoidance Max Range: 0.9 km
+Generic Mechanical Cable Cutter Mine Sweep - (1966, Minesweeper) Mine Sweep, Mechanical Cable Cutter -  Mine Sweep, Mechanical Cable Cutter Max Range: 0 km
+Generic Mine Disposal Diver - (80m depth) Mine Neutralization, Diver-deployed Explosive Charge -  Mine Neutralization, Diver-deployed Explosive Charge Max Range: 0 km
+Generic Magnetic & Acoustic Mine Sweep - (80m depth) Mine Sweep, Magnetic & Acoustic Multi-Influence -  Mine Sweep, Magnetic & Acoustic Multi-Influence Max Range: 0 km
+","AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+25mm/80 Twin Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 2.8 km. Land Max: 2.8 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+RSL-12 ASW Rocket Salvo [5 rnds] - -  (1963, RBU-1200) Rocket -  Subsurface Max: 1.9 km. 
+"
+印度,"Nistar - 2022, Diving Support Vessel, 2x", ASR - Submarine Rescue Ship,80,20,118.4,22.8,5,0,9350, Navy, 2x Diesels,2022,"Generic Surface Search Radar - (96nm) Radar -  Radar, Surface Search, Medium-Range Max Range: 177.8 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+",
+印度,"P 11 Samarth [Flight I] - 2015, 6x, Sankalp Class Flight II, Unarmed", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2015,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 11 Samarth [Flight I] - 2015, 6x, Sankalp Class Flight II, 40mm Bofors", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2015,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 12 Shoor [Samarth Class, Flight I] - 2016, 6x, Sankalp Class Flight II, CRN-91", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2016,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 18 Sachet [Samarth Class, Flight II] - 2020, 5x, Sankalp Class Flight III, Unarmed", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2020,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 18 Sachet [Samarth Class, Flight II] - 2020, 5x, Sankalp Class Flight III, 40mm Bofors", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2020,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 21 Sarthak [Samarth Class, Flight II] - 2021, 5x, Sankalp Class Flight III, CRN-91", OPV - Offshore Patrol Vessel,126,23,105,13.6,3.6,2450,2200, Coast Guard, 2x MTU 20V 8000 M71L Diesels,2021,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Sperry VisionMaster FT 250 [S Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,P 28 Kamorta [Pr.28] - 2015, DDG - Guided Missile Destroyer,180,30,109.1,13.7,4.5,3400,2800, Navy, 4x Pielstick 12PA6 STC Diesels,2015,"Humsa-NG - (India, BEL) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 14.8 km
+Sanket Mk3 - (BEL) ESM -  ELINT Max Range: 926 km
+Revathi [3D-CAR] - (Navy variant) Radar -  Radar, Air Search, 3D Medium-Range Max Range: 185.2 km
+Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Shikari TMX [Radar] - (Group, Seaguard TMX, 76mm FCR) Radar -  Radar, FCR, Weapon Director Max Range: 74.1 km
+Shikari TMX [IR] - (Group, Seaguard TMX, 76mm FCR) Infrared -  Infrared, Weapon Director Camera Max Range: 148.2 km
+Shikari TMX [Laser Rangefinder] - (Group, Seaguard TMX, 76mm FCR) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","Heatrap Flare - -  (115mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+BT-4 Chaff - -  (115mm, Israel) Decoy (Expendable) -  Surface Max: 1.9 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,P 33 Abhay [Pr.1241PE Pauk II] - 1989, PCF - Fast Patrol Craft,36,32,56.1,10.2,3.6,495,444, Navy, 3x M-521-TM5 Diesels,1989,"Bell Tap -  ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Pechora - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Brick Plug - (Group, 30mm GFCR, Pair of guns) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Hood Wink [Kolonka] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Cross Dome [MR-352 Positiv] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+Ox Tail [MGK-345 Bronza] - (Rat Tail) VDS, Active Only Sonar -  VDS, Active-Only Variable Depth Sonar Max Range: 14.8 km
+Ox Yoke [MGK-345 Bronza] - (Rat Tail) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search & Track Max Range: 29.6 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+RSL-12 ASW Rocket Salvo [5 rnds] - -  (1963, RBU-1200) Rocket -  Subsurface Max: 1.9 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,"P 33 Vikram - 2018, 6x, CRN-91", OPV - Offshore Patrol Vessel,121,26,97,15,3.6,0,2140, Coast Guard, 2x Diesels,2018,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 39 Vigraha [Vikram Class] - 2021, 40mm Bofors", OPV - Offshore Patrol Vessel,121,26,97,15,3.6,0,2140, Coast Guard, 2x Diesels,2021,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"P 46 Sankalp - 2008, 2x", OPV - Offshore Patrol Vessel,128,24,105,12.9,3.6,2320,2150, Coast Guard, 2x SEMT Pielstick 20 PA6B STC Diesels,2008,"Raytheon - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+Generic Laser Designator - (Surface Only) Laser Designator -  Laser Target Designator & Ranger (LTD/R) Max Range: 18.5 km
+Generic IR Camera - (3rd Gen, Surveillance, Surface Only) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance, Surface Only) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,P 49 Khukri [Pr.25] - 1990, FFL - Corvette,79,25,91.1,10.5,2.5,1350,1100, Navy, 2x Kirloskar-SEMT-Pielstick 18 PA6 V280 Diesels,1990,"Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Cross Dome [MR-352 Positiv] - (Type 1245, Bharat) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SS-N-2d Improved Styx [P-22, IR] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,"P 49 Khukri [Pr.25] - 2021, Varuna", FFL - Corvette,79,25,91.1,10.5,2.5,1350,1100, Navy, 2x Kirloskar-SEMT-Pielstick 18 PA6 V280 Diesels,2021,"Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Varuna - (Group, 30mm GFCR, Pair of guns) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Cross Dome [MR-352 Positiv] - (Type 1245, Bharat) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+PIN 521 APARNA [Garpun-Bal] - (India) Radar -  Radar, Surface Search w/ OTH Max Range: 140.8 km
+","PK-16 Chaff [TSP-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-16 Flare [TST-60U] - -  (1971, 82mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ SS-N-2d Improved Styx [P-21] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SS-N-2d Improved Styx [P-22, IR] - -  (P-20M) Guided Weapon -  Surface Max: 83.3 km. Land Max: 83.3 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,P 50 Sukanya - 1990, PB - Patrol Boat,140,21,101.1,11.5,4.4,1890,1750, Navy, 2x SEMT-Pielstick 16 PA6 V 280 Diesels,1990,"Decca 2459 F/I -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+BEL 1245 -  Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","40mm/60 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,P 54 Saryu - 2013, PB - Patrol Boat,113,25,105,12.9,3.9,2300,2150, Navy, 2x SEMT-Pielstick Diesels,2013,"Generic Surface Search Radar - (25nm) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Generic Gun Director [IR] - (3rd Gen, Anti-Air & Surface) Infrared -  Infrared, Weapon Director Camera Max Range: 185.2 km
+Generic Gun Director [TV Camera] - (3rd Gen, Anti-Air & Surface) Visual -  Visual, Weapon Director TV Camera Max Range: 185.2 km
+Generic Laser Rangefinder for Gun Director - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 7.4 km
+Sanket Mk3 - (BEL) ESM -  ELINT Max Range: 926 km
+EL/K-7036 - (BEL) ESM -  COMINT Max Range: 926 km
+","76mm/62 Super Rapido HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Generic Chaff Rocket - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Generic Flare Rocket [Single Spectral] - -  (Ship-only) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,P 61 Kora [Pr.25A Khukri] - 1999, PGM - Missile Gunboat,79,25,91.1,10.5,2.5,1400,1150, Navy, 2x Kirloskar-SEMT-Pielstick 18 PA6 V280 Diesels,1999,"Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Plank Shave [3Ts-25 Garpun] - (SSM FCR, SS-N-2D) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Dome [MR-352 Positiv] - (SSM FCR, SS-N-2D) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-10 Chaff [SR-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-10 Flare [SO-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,"P 61 Kora [Pr.25A Khukri] - 2021, Varuna", PGM - Missile Gunboat,79,25,91.1,10.5,2.5,1400,1150, Navy, 2x Kirloskar-SEMT-Pielstick 18 PA6 V280 Diesels,2021,"Bass Tilt [Radar] - (Group, 30mm GFCR, Pair of guns) Radar -  Radar, FCR, Surface-to-Air, Short-Range Max Range: 22.2 km
+Bass Tilt [Laser Rangefinder] - (Group, 30mm GFCR, Pair of guns) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 9.3 km
+Bass Tilt [TV Camera] - (Group, 30mm GFCR, Pair of guns) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Varuna - (Group, 30mm GFCR, Pair of guns) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+PIN 515 Rani - (Type 1245, Bharat) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Plank Shave [3Ts-25 Garpun] - (SSM FCR, SS-N-2D) Radar -  Radar, FCR, Surface-to-Surface w/ OTH Max Range: 140.8 km
+Cross Dome [MR-352 Positiv] - (SSM FCR, SS-N-2D) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 129.6 km
+"," SS-N-25 Switchblade [Kh-35 Uran] GLONASS - -   Guided Weapon -  Surface Max: 148.2 km. 
+PK-10 Chaff [SR-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-10 Flare [SO-50] - -  (1990, 120mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-176 76mm/60 HE Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-176 76mm/60 Frag Burst [2 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+SA-N-5 Grail [9M32M] - -  (9K32M Strela-2M, MANPADS) Guided Weapon -  Air Max: 3.7 km. 
+G738 [Type 182] Towed Torpedo Decoy - -   Decoy (Towed) -  Surface Max: 1.9 km. 
+"
+印度,P 68 Arnala [ASW-SWC Class] - 2023, FFL - Corvette,57,25,77.6,10.5,2.7,0,900, Navy, 2x Water-Jet Propulsion,2023,"Generic Surface Search Radar - (96nm) Radar -  Radar, Surface Search, Medium-Range Max Range: 177.8 km
+Generic Active/Passive Attack Sonar - (Ship, MF, Short Range) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Attack Max Range: 5.6 km
+Generic Echo Sounder - (Multi Beam) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Bottom Profiler Max Range: 1.9 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+RBU-6000 Salvo [R90, 12 rnds, Guided] - -   Rocket -  Subsurface Max: 4.3 km. 
+Advanced Light Torpedo Shyena - -  (2012) Torpedo -  Subsurface Max: 18.5 km. 
+"
+印度,P 68 Arnala [Pr.159AE Petya III] - 1973, FFL - Corvette,106,29,82.3,9.2,2.9,1140,1000, Navy, 2x M-2BE Gas Turbines,1973,"Wolf Paw [MG-311 Vychegda] - (RBU-6000 Attack, Assoc w Bull Nose (MG-312)) Hull Sonar, Active-Only -  Hull Sonar, Active-Only Mortar Fire Control Max Range: 3.7 km
+Watch Dog B [Bizan] - (Jug Pair, adds omni) ESM -  RWR, Radar Warning Receiver Max Range: 222.2 km
+Hawk Screech [Fut-B] - (GFCR, 45mm, 57mm, 76mm, 100mm) Radar -  Radar, FCR, Weapon Director Max Range: 22.2 km
+Generic TV Camera - (1st Gen, Weapon Director) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+Slim Net [Fut-N] - (1st Gen, Weapon Director) Radar -  Radar, Air & Surface Search, 3D Medium-Range Max Range: 148.2 km
+Don 2 - (1st Gen, Weapon Director) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Bull Nose [MG-312 Titan] - (1st Gen, Weapon Director) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Mare Tail [MG-325 Vega] - (Assoc w Bull Nose (Orion) & Bull Nose (Titan-2)) VDS, Active/Passive Sonar -  VDS, Active/Passive Variable Depth Sonar Max Range: 14.8 km
+","Depth Charge [Generic] - -   Depth Charge -  Subsurface Max: 0.2 km. 
+RBU-6000 Salvo [12 rnds] - -  (1961) Rocket -  Subsurface Max: 5.6 km. 
+AK-726 76mm/60 Twin HE Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-726 76mm/60 Twin Frag Burst [2 rnds] - -  (Ex-AK-276) Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+SET-65E Enot [NATO ET-80A[67]] - -  (1968, Export, Ship) Torpedo -  Subsurface Max: 7.4 km. 
+"
+印度,R 11 Vikrant [Majestic] - 1983, CV - Aircraft Carrier,1335,24,212,24,5.6,18000,13200, Navy," 4x Admiralty Boilers, 4x Parsons Geared Steam Turbines",1983,"FH-5 HF/DF - (UA-13) ESM -  HF/DF Max Range: 926 km
+Type 184M - (Solid State) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+DA.05 [RAWS-3] - (Solid State) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 237.1 km
+LW.08 - (RAWL-2, LAR-2, Type 1022, SPQ-502) Radar -  Radar, Air Search, 2D Long-Range Max Range: 333.4 km
+ZW.06 - (1972, PIN 515) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+","40mm/70 Single Bofors Burst [4 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+印度,R 22 Viraat [Hermes] - 1989, CV - Aircraft Carrier,2100,28,224.6,39.6,8.7,28700,22000, Navy," 4x Admiralty Boilers, 2x Steam Turbines",1989,"FH-5 HF/DF - (UA-13) ESM -  HF/DF Max Range: 926 km
+DA.05 [RAWS-3] - (UA-13) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 237.1 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Type 184M - (Solid State) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Decca 1006 - (INS-3 Jammer/SLQ-747) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 965M Single Bedstead [MTI Mod] - (Type 966M, Post-Falklands MTI Mod) Radar -  Radar, Air Search, 2D Long-Range Max Range: 370.4 km
+Type 904 [Radar] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+Type 904 [Visual Camera] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Sea Cat Mod 1 - -   Guided Weapon -  Air Max: 7.4 km. Surface Max: 7.4 km. 
+Generic GMTR [Guided Missile Training Round] - -  (Aka Drill Round) Training Round -  
+"
+印度,R 22 Viraat [Hermes] - 2003, CV - Aircraft Carrier,2100,28,224.6,39.6,8.7,28700,22000, Navy," 4x Admiralty Boilers, 2x Steam Turbines",2003,"DA.05 [RAWS-3] -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 237.1 km
+Type 184M - (Solid State) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Decca 1006 - (Solid State) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 965M Single Bedstead [MTI Mod] - (Type 966M, Post-Falklands MTI Mod) Radar -  Radar, Air Search, 2D Long-Range Max Range: 370.4 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+RAN-1010 MBAT [SEWS] - (Rafael, RAN-1101, 1110 or Shark system) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+C-Pearl - (Rafael, RAN-1101, 1110 or Shark system) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+40mm/60 Mk3 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+"
+印度,R 22 Viraat [Hermes] - 1996, CV - Aircraft Carrier,2100,28,224.6,39.6,8.7,28700,22000, Navy," 4x Admiralty Boilers, 2x Steam Turbines",1996,"FH-5 HF/DF - (UA-13) ESM -  HF/DF Max Range: 926 km
+DA.05 [RAWS-3] - (UA-13) Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 237.1 km
+INS-3 - (SLQ-747, Ajanta) ESM -  ELINT Max Range: 926 km
+Type 184M - (Solid State) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+TQN-2 - (INS-3 Jammer/SLQ-747) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+Decca 1006 - (INS-3 Jammer/SLQ-747) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 965M Single Bedstead [MTI Mod] - (Type 966M, Post-Falklands MTI Mod) Radar -  Radar, Air Search, 2D Long-Range Max Range: 370.4 km
+Type 904 [Radar] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Radar -  Radar, FCR, Weapon Director Max Range: 27.8 km
+Type 904 [Visual Camera] - (Group, Sea Cat, Leander, Rothesay, County Batch 2, Hermes) Visual -  Visual, Weapon Director TV Camera Max Range: 74.1 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+40mm/60 Mk3 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+"
+印度,R 22 Viraat [Hermes] - 2009, CV - Aircraft Carrier,2100,28,224.6,39.6,8.7,28700,22000, Navy," 4x Admiralty Boilers, 2x Steam Turbines",2009,"DA.05 [RAWS-3] -  Radar -  Radar, Target Indicator, 2D Surface-to-Air & Surface-to-Surface Max Range: 237.1 km
+Type 184M - (Solid State) Hull Sonar, Active/Passive -  Hull Sonar, Active/Passive Search Max Range: 5.6 km
+Decca 1006 - (Solid State) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+Type 965M Single Bedstead [MTI Mod] - (Type 966M, Post-Falklands MTI Mod) Radar -  Radar, Air Search, 2D Long-Range Max Range: 370.4 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+RAN-1010 MBAT [SEWS] - (Rafael, RAN-1101, 1110 or Shark system) ECM -  OECM & DECM, Offensive & Defensive ECM Max Range: 0 km
+C-Pearl - (Rafael, RAN-1101, 1110 or Shark system) ESM -  ELINT w/ OTH Targeting Max Range: 926 km
+","Corvus Chaff [Seduction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+Corvus Chaff [Distraction] - -  (102mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+AK-230 30mm/65 Twin Burst [50 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+40mm/60 Mk3 Single Bofors Burst [2 rnds] - -   Gun -  Air Max: 2.2 km. Surface Max: 5.6 km. Land Max: 5.6 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+"
+印度,R 33 Vikramaditya [Gorshkov] - 2014, CV - Aircraft Carrier,2045,30,273.1,31,11.5,44490,33440, Navy," 8x Boilers, 4x Steam Turbines",2014,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+MR-650 Podberezovik - (MAE-3/5) Radar -  Radar, Air Search, 3D Long-Range Max Range: 500 km
+Cake Stand TACAN - (MAE-3/5) Radar -  Radar, Air Traffic Control (ATC) Max Range: 74.1 km
+Tin Man - (MAE-3/5) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,"R 33 Vikramaditya [Gorshkov] - 2015, AK-630, Barak 1", CV - Aircraft Carrier,2045,30,273.1,31,11.5,44490,33440, Navy," 8x Boilers, 4x Steam Turbines",2015,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+MR-650 Podberezovik - (MAE-3/5) Radar -  Radar, Air Search, 3D Long-Range Max Range: 500 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+Cake Stand TACAN - (Barak FCR) Radar -  Radar, Air Traffic Control (ATC) Max Range: 74.1 km
+Tin Man - (Barak FCR) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 1 - -  (1997) Guided Weapon -  Air Max: 11.1 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,"R 33 Vikramaditya [Gorshkov] - 2025, Barak 8", CV - Aircraft Carrier,2045,30,273.1,31,11.5,44490,33440, Navy," 8x Boilers, 4x Steam Turbines",2025,"BridgeMaster E [X-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+BridgeMaster E [S-Band] -  Radar -  Radar, Surface Search & Navigation Max Range: 177.8 km
+Top Plate [MR-710 Fregat M2EM] - (MAE-3/5) Radar -  Radar, Air & Surface Search, 3D Long-Range Max Range: 296.3 km
+MR-650 Podberezovik - (MAE-3/5) Radar -  Radar, Air Search, 3D Long-Range Max Range: 500 km
+EL/M-2221-GM STGR - (Barak FCR) Radar -  Radar, Target Indicator, 3D Surface-to-Air & Surface-to-Surface Max Range: 111.1 km
+Cake Stand TACAN - (Barak FCR) Radar -  Radar, Air Traffic Control (ATC) Max Range: 74.1 km
+Tin Man - (Barak FCR) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+","AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+Barak 8 - -   Guided Weapon -  Air Max: 64.8 km. 
+PK-2 Chaff [TSP-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+PK-2 Flare [TST-47] - -  (1970, 140mm) Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
+印度,T 69 Car Nicobar - 2009, OPV - Offshore Patrol Vessel,49,35,48.9,8,4,325,300, Navy," 3x MTU 16V 4000 M90 Diesels, 3x HamiltonJet HM811 Waterjets",2009,"Furuno - (Generic) Radar -  Radar, Surface Search & Navigation Max Range: 37 km
+","30mm CRN-91 Burst [20 rnds] - -  (India) Gun -  Surface Max: 2.8 km. Land Max: 2.8 km. 
+12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+SA-18 Grouse [9M39] - -  (1984, 9K38 Igla) Guided Weapon -  Air Max: 5.6 km. 
+"
+印度,"T 80 [Super Dvora MkI] - 1999, 7x", PCF - Fast Patrol Craft,12,52,25.4,5.7,1.1,60,56, Navy, 2x Diesels,1999,"Decca 1229 - (BPS-02) Radar -  Radar, Surface Search & Navigation Max Range: 46.3 km
+MSIS [IR] - (Group, 1991) Infrared -  Infrared, Weapon Director Camera Max Range: 37 km
+MSIS [EO] - (Group, 1991) Visual -  Visual, Weapon Director TV Camera Max Range: 37 km
+MSIS [Laser Rangefinder] - (Group, 1991) Laser Rangefinder -  Laser Rangefinder for Weapon Director Max Range: 0 km
+","12.7mm/50 MG Burst [10 rnds] - -  (Facility/Ship, No Anti-Air Capability) Gun -  Surface Max: 1.9 km. Land Max: 1.9 km. 
+20mm Single Burst [20 rnds] - -   Gun -  Air Max: 1.5 km. Surface Max: 1.9 km. Land Max: 1.9 km. 
+"
+印度,"Vikrant - 2022, IAC-1", CV - Aircraft Carrier,1645,28,262,62,8.4,45000,40000, Navy, 4x General Electric LM-2500+ Gas Turbines,2022,"RAN-40L - (Type 1850M VSR, RAT-31DL) Radar -  Radar, Air Search, 3D Long-Range Max Range: 398.2 km
+EL/M-2248 MF-STAR - (Frigate Version) Radar -  Radar, FCR, Surface-to-Air, Long-Range Max Range: 518.6 km
+Generic TV Camera - (3rd Gen, Surveillance) Visual -  Visual, Surveillance TV Camera Max Range: 55.6 km
+Generic IR Camera - (3rd Gen, Surveillance) Infrared -  Infrared, Surveillance Camera Max Range: 55.6 km
+Generic Laser Rangefinder - (Anti-Air & Surface) Laser Rangefinder -  Laser Rangefinder Max Range: 7.4 km
+Shakti ESM - (ESM, DECM) ESM -  ELINT Max Range: 926 km
+Shakti DECM - (ESM, DECM) ECM -  DECM, Defensive ECM Max Range: 0 km
+","Barak 8 - -   Guided Weapon -  Air Max: 64.8 km. 
+76mm/62 Compact HE Burst [4 rnds] - -   Gun -  Air Max: 2.8 km. Surface Max: 11.1 km. Land Max: 11.1 km. 
+AK-630M 30mm/65 Gatling Burst [400 rnds] - -   Gun -  Air Max: 1.9 km. Surface Max: 2.8 km. 
+ Super Barricade Chaff - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+ Super Barricade Flare - -   Decoy (Expendable) -  Surface Max: 1.9 km. 
+"
