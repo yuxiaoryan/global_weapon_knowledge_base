@@ -33,7 +33,6 @@ SQL：SELECT id,  FROM ship_table WHERE commission_date >= '2020' ORDER BY full_
 ----------------
 自然语言查询：{user_query}
 SQL：
-
 """
 )
 

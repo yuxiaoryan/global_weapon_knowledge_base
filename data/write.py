@@ -1,4 +1,4 @@
-from db_conn import non_query_op
+from data.db_conn_async import non_query_op
 import pandas as pd
 import os
 

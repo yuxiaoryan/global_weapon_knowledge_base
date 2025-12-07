@@ -1,5 +1,79 @@
 import React, { useState, useEffect } from 'react';
 import FrontHeader from '../shared/front.jsx'
+import { api } from '../api/http.jsx';
+import JsonDataPanel from './JsonDataPanel.jsx'
+
+
+
+const WeaponCard = ({ weapon }) => {
+    const [isExpanded, setIsExpanded] = useState(false);
+    const [details, setDetails] = useState(null);
+    const [isLoading, setIsLoading] = useState(false);
+    const [error, setError] = useState(null);
+
+    const handleToggleExpand = async () => {
+        if (!isExpanded && !details) {
+            // 第一次展开，自动查询详情
+            setIsLoading(true);
+            setError(null);
+            try {
+                const weaponDetails = await api.getWeaponDetailApi(weapon.id);
+                setDetails(weaponDetails);
+                console.log('a', weaponDetails)
+                console.log('b', details)
+            } catch (err) {
+                setError(err.message || '获取详情失败');
+            } finally {
+                setIsLoading(false);
+            }
+        }
+        setIsExpanded(!isExpanded);
+        console.log('c', details)
+    };
+    return (
+        <div key={weapon.id} className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+            <div className="flex items-start justify-between mb-4">
+                <div>
+                    <h3 className="text-2xl font-bold text-gray-800 mb-2">{weapon.platform_name}</h3>
+                    <div className="flex gap-3">
+                        <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
+                            {weapon.category}
+                        </span>
+                        <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">
+                            {weapon.district}
+                        </span>
+                        {weapon.commission_year &&
+                            <span className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium">
+                                {weapon.commission_year}
+                            </span>
+                        }
+                    </div>
+                </div>
+                <button
+                    className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition flex items-center gap-2"
+                    onClick={handleToggleExpand}
+                >
+                    {isExpanded ? '收起' : '详情'}
+                    <svg
+                        className={`w-4 h-4 transition-transform ${isExpanded ? 'rotate-180' : ''}`}
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                    >
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+            </div>
+
+            {/* 可展开的详情区域 */}
+            {isExpanded && (
+                <JsonDataPanel data={[details]} title="" />
+            )}
+        </div>
+
+    );
+};
+
 export default function WeaponsDataShow() {
     const [weaponsData, setWeaponsData] = useState([]);
     const [searchTerm, setSearchTerm] = useState('');
@@ -10,24 +84,13 @@ export default function WeaponsDataShow() {
     const [categoryEnums, setCategoryEnums] = useState(['全部']);
     const [districtEnums, setDistrictEnums] = useState(['全部']);
 
-
-    // 模拟武器装备数据
-    // const weaponsData = [
-    //     {
-    //         id: 1,
-    //         name: 'F-35闪电II',
-    //         category: '战斗机',
-    //         district: '美国',
-    //     },
-    // ];
     useEffect(() => {
         let ignore = false; // 防止组件卸载后还 setState
 
         async function loadData() {
 
-            const res = await fetch('http://localhost:8000/weapons_data_get/all_meta');
-            if (!res.ok) throw new Error(res.statusText);
-            const data = await res.json();
+            const data = await api.allWeaponMetaQueryApi();
+
             const uniqueCategories = ['全部', ...new Set(data.map(d => d.category))];
             const uniqueDistricts = ['全部', ...new Set(data.map(d => d.district))];
             if (!ignore) { setWeaponsData(data); setDistrictEnums(uniqueDistricts); setCategoryEnums(uniqueCategories); }
@@ -143,6 +206,7 @@ export default function WeaponsDataShow() {
                                 setSelectedCountry('全部');
                                 setSelectedType('全部');
                                 setSortBy('name');
+
                             }}
                             className="px-6 py-2 bg-gray-200 hover:bg-gray-300 text-gray-700 rounded-lg transition font-medium"
                         >
@@ -152,93 +216,16 @@ export default function WeaponsDataShow() {
                 </div>
 
                 {/* Results Summary */}
-                <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
+                <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6 flex justify-between items-center">
                     <p className="text-blue-800 font-medium">
                         共找到 <span className="font-bold text-xl">{sortedWeapons.length}</span> 条装备记录
                     </p>
+
                 </div>
 
                 {/* Weapons List */}
                 <div className="space-y-4">
-                    {sortedWeapons.map(weapon => (
-                        <div key={weapon.id} className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
-                            <div className="flex items-start justify-between mb-4">
-                                <div>
-                                    <h3 className="text-2xl font-bold text-gray-800 mb-2">{weapon.platform_name}</h3>
-                                    <div className="flex gap-3">
-                                        <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
-                                            {weapon.category}
-                                        </span>
-                                        <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">
-                                            {weapon.district}
-                                        </span>
-                                        {weapon.commission_year &&
-                                            <span className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium">
-                                                {weapon.commission_year}
-                                            </span>
-                                        }
-                                    </div>
-                                </div>
-                                <button className="px-4 py-2 bg-blue-900 text-white rounded-lg hover:bg-blue-800 transition">
-                                    查看详情
-                                </button>
-                            </div>
-
-                            {/* Parameters Grid */}
-                            {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-t pt-4">
-                                <div>
-                                    <p className="text-sm text-gray-500 mb-1">制造商</p>
-                                    <p className="font-semibold text-gray-800">{weapon.manufacturer}</p>
-                                </div>
-                                <div>
-                                    <p className="text-sm text-gray-500 mb-1">首飞/服役年份</p>
-                                    <p className="font-semibold text-gray-800">{weapon.firstFlight}</p>
-                                </div>
-                                {weapon.maxSpeed && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">最大速度</p>
-                                        <p className="font-semibold text-gray-800">{weapon.maxSpeed}</p>
-                                    </div>
-                                )}
-                                {weapon.range && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">航程/续航</p>
-                                        <p className="font-semibold text-gray-800">{weapon.range}</p>
-                                    </div>
-                                )}
-                                {weapon.ceiling && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">升限</p>
-                                        <p className="font-semibold text-gray-800">{weapon.ceiling}</p>
-                                    </div>
-                                )}
-                                {weapon.weight && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">重量</p>
-                                        <p className="font-semibold text-gray-800">{weapon.weight}</p>
-                                    </div>
-                                )}
-                                {weapon.displacement && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">排水量</p>
-                                        <p className="font-semibold text-gray-800">{weapon.displacement}</p>
-                                    </div>
-                                )}
-                                {weapon.length && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">长度</p>
-                                        <p className="font-semibold text-gray-800">{weapon.length}</p>
-                                    </div>
-                                )}
-                                {weapon.armament && (
-                                    <div>
-                                        <p className="text-sm text-gray-500 mb-1">武器系统</p>
-                                        <p className="font-semibold text-gray-800">{weapon.armament}</p>
-                                    </div>
-                                )}
-                            </div> */}
-                        </div>
-                    ))}
+                    {sortedWeapons.map(weapon => <WeaponCard key={weapon.id} weapon={weapon} />)}
                 </div>
 
                 {/* No Results */}

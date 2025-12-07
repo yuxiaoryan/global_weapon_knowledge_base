@@ -2,6 +2,9 @@ import React, { useState } from 'react';
 import { ChevronDown, ChevronRight, Plus, Trash2 } from 'lucide-react';
 import FrontHeader from '../shared/front.jsx'
 import '../intelligent/IntelligentQuery.css';
+import { api } from '../api/http.jsx';
+import JsonDataPanel from '../datashow/JsonDataPanel.jsx';
+import SimpleDownloadButton from '../download/DownloadButton.jsx';
 export default function IntelligentQuery() {
     const [inputValue, setInputValue] = useState('');
     const [textContent, setTextContent] = useState('');
@@ -19,19 +22,8 @@ export default function IntelligentQuery() {
         setQueryExecuting(true)
 
         try {
-            const res = await fetch('http://localhost:8000/intelligent/query', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    q: inputValue.trim(),
-                    user_id: "aaa",
-                    user_pwd: "1"
-                })
-            });
+            const data = await api.intelligentQueryApi(inputValue.trim())
 
-            if (!res.ok) throw new Error(res.statusText);
-
-            const data = await res.json();
             // await sleep(4000);
             setTextContent("生成sql:\n" + data['sql'] + "\n\n" + "思考过程:\n" + data['reasoning'])
             setIsExpanded(true)
@@ -108,7 +100,7 @@ export default function IntelligentQuery() {
                             </div>
                         )}
                     </div>}
-                {jsonData.length > 0 &&
+                {/* {jsonData.length > 0 &&
                     <div className="space-y-4 bg-white rounded-lg shadow-md p-6 mb-6">
                         <h2 className="text-xl font-semibold text-blue-900 flex-1">
                             数据
@@ -118,9 +110,7 @@ export default function IntelligentQuery() {
                                 key={item.id}
                                 className="bg-gray-50 border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow"
                             >
-                                {/* <div className="flex justify-between items-center mb-3">
-                                <span className="font-bold text-gray-600">数据块 {item.id}</span>
-                            </div> */}
+                               
                                 <div className="flex flex-wrap gap-x-4 gap-y-2">
                                     {Object.entries(item).map(([key, value]) => (
                                         <div key={key} className="flex items-baseline gap-1">
@@ -132,8 +122,15 @@ export default function IntelligentQuery() {
                             </div>
                         ))}
                     </div>
-                }
-
+                } */}
+                {jsonData && jsonData.length > 0 ? <div className="bg-white rounded-lg shadow-md p-6 mb-6">
+                    <SimpleDownloadButton
+                        data={jsonData}
+                        buttonText='下载数据'
+                        className="px-4 py-2 bg-blue-900 text-white rounded hover:bg-blue-1000 transition-colors flex items-center gap-2 mb-4"
+                    />
+                    <JsonDataPanel data={jsonData} title='' />
+                </div> : null}
             </div>
         </div>
     );
