@@ -206,7 +206,6 @@ export default function WeaponsDataShow() {
                                 setSelectedCountry('全部');
                                 setSelectedType('全部');
                                 setSortBy('name');
-
                             }}
                             className="px-6 py-2 bg-gray-200 hover:bg-gray-300 text-gray-700 rounded-lg transition font-medium"
                         >
